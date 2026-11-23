@@ -2,6 +2,10 @@
 
 [All 32 teams](teams.md) · [Player questions](players.md) · [Research issue directory](../../research-directory.md)
 
+## Coaching schemes and player opportunity
+
+[Explore all 32 staffs, the scheme-family comparison and the Rams–Cardinals pilot](coaching-schemes/README.md). The November 22 study tracks who calls each unit and tests whether similar coaching tendencies help explain player targets.
+
 ## Weeks
 
 [Week 11 intake and follow-up decisions](week-11.md) opens the current week. Earlier boards include [Week 3](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/24), [Week 7](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/64), [the post–Week 8 check-in](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/122) and [Week 9](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/99).
