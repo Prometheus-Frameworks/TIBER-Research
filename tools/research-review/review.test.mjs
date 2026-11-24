@@ -60,7 +60,7 @@ test('a modified study can span multiple hunks with context lines', async () => 
   const data = setup();
   data.files[0] = {
     filename, status: 'modified', additions: 2, deletions: 1,
-    patch: '@@ -1,2 +1,2 @@\n # Study\n-Old claim\n+New claim\n@@ -12 +12,2 @@\n Closing paragraph\n+Source',
+    patch: '@@ -1,2 +1,2 @@\n # Study\n-Old claim\n+New claim\n@@ -12 +12,2 @@\n Closing paragraph\n+Source\n\\ No newline at end of file',
   };
   assert.equal((await run(data)).receipt.status, 'queued');
 });
@@ -98,6 +98,14 @@ for (const [label, change] of [
 for (const [label, change] of [
   ['missing patch', files => { delete files[0].patch; }],
   ['truncated patch', files => { files[0].patch = '@@ -0,0 +1,2 @@\n+# Study'; }],
+  ['truncated context despite complete additions', files => {
+    files[0].status = 'modified';
+    files[0].patch = '@@ -1,2 +1,4 @@\n First line\n+First addition\n+Second addition';
+  }],
+  ['new hunk before previous context is complete', files => {
+    files[0].status = 'modified';
+    files[0].patch = '@@ -1,2 +1,3 @@\n First line\n+First addition\n@@ -10 +11,2 @@\n Another line\n+Second addition';
+  }],
   ['mixed paths', files => { files.push({ ...files[0], filename: 'src/other.mjs' }); }],
   ['renamed file', files => { files[0].status = 'renamed'; }],
   ['duplicate file', files => { files.push({ ...files[0] }); }],
