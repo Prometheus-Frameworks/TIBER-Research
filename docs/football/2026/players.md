@@ -23,6 +23,7 @@ A selection of player questions with direct paths to their evidence. Paired name
 | Jordan Mason | [Which responsibilities does he recover alongside Aaron Jones?](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/48) |
 | Ladd McConkey | [On return, how quickly does his workload recover and whose opportunities change?](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/68) |
 | Seth McGowan | [Which personnel conditions would create a larger role?](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/67) |
+| DK Metcalf | [Does Pittsburgh use him underneath across drives before a late deficit?](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/159) |
 | Konata Mumpfield | [Does separation translate into targets under different Rams personnel?](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/52) |
 | Eli Raridon | [Does an injury opening lead to a lasting receiving role?](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/119) |
 | Chris Rodriguez Jr. | [What survives when Tuten is available?](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/121) |
