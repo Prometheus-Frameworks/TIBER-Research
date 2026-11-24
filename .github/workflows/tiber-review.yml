@@ -1,0 +1,31 @@
+name: TIBER research review
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  review-intake:
+    if: >-
+      github.repository == 'Prometheus-Frameworks/TIBER-Research' &&
+      github.run_attempt == 1 &&
+      github.event.issue.pull_request &&
+      github.event.comment.body == '/tiber review' &&
+      github.event.comment.user.type == 'User' &&
+      github.event.comment.user.id == github.event.repository.owner.id
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Load reviewer from the default-branch event commit
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout: tools/research-review
+      - name: Prepare the pinned review receipt
+        run: node tools/research-review/review.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
