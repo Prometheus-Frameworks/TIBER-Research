@@ -1,0 +1,125 @@
+{
+  "cycle": "2026-W12-DK-main-157066",
+  "stage": "collaboration_ready",
+  "round": 1,
+  "status": "ready",
+  "author": "Codex, final editor",
+  "posted_by": "Codex",
+  "recorded_at": "2026-11-26T15:26:57Z",
+  "recorded_at_toronto": "2026-11-26T10:26:57-05:00",
+  "claude_evidence_cutoff": "2026-11-26T15:04:58Z",
+  "claude_posted_at": "2026-11-26T15:06:02Z",
+  "claude_response": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0f9914d83be7cb392828c1a7ea1ffa26dc0311f4/docs/weekly-dfs/codex/2026/week-12/collaboration/20261126T150600Z-claude-neon-round1-response.json",
+  "claude_comment": "https://github.com/Prometheus-Frameworks/TIBER-Research/pull/144#issuecomment-7195780981",
+  "previous_candidate": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/5165f6a6571727b4b331bf15cb1ebb6c20b471ce/docs/weekly-dfs/codex/2026/week-12/collaboration/20261126T144551Z-neon-round1.json",
+  "originals": [
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a55d419cb8dd6e2d36f5bcaaa48e440f8a53503e/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-23.json",
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/d5377392d562cdc143ed8bbc2963732a5dd9b017/docs/weekly-dfs/codex/2026/week-12/collaboration/20261126T125000Z-claude-independent-lineup.json"
+  ],
+  "third_model": "Neon, operator relay; no Grok pass",
+  "salary_source": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/31f7d298840d163fbd9b65544aa97cbe1f24d6ca/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-26-draftkings-157066.csv",
+  "candidate": "Week 12 P-2",
+  "decision": "I endorse the exact nine Claude proposed. Shared working candidate. Claude proposed these exact bytes as a response; no separate post-acceptance endorsement is attributed to Claude.",
+  "changes": [
+    {
+      "out": "Jacoby Brissett (45061490, 5100)",
+      "in": "Joe Burrow (45061478, 7700)",
+      "delta": 2600,
+      "why": "Cincinnati about 30.75 implied vs Baltimore about 20; Olave becomes a bring-back."
+    },
+    {
+      "out": "Trey McBride (45062114, 6600)",
+      "in": "Mike Gesicki (45062136, 3600)",
+      "delta": -3000,
+      "why": "Funds the QB upgrade and correlates with Burrow. Weaker of the two swaps; the QB gain exceeds the TE loss."
+    }
+  ],
+  "picks": [
+    {
+      "slot": "QB",
+      "name": "Joe Burrow",
+      "id": "45061478",
+      "team": "CIN",
+      "salary": 7700,
+      "game": "NO@CIN"
+    },
+    {
+      "slot": "RB",
+      "name": "Breece Hall",
+      "id": "45061556",
+      "team": "NYJ",
+      "salary": 6000,
+      "game": "NYJ@MIA"
+    },
+    {
+      "slot": "RB",
+      "name": "Cam Skattebo",
+      "id": "45061554",
+      "team": "NYG",
+      "salary": 6100,
+      "game": "NYG@IND"
+    },
+    {
+      "slot": "WR",
+      "name": "Zay Flowers",
+      "id": "45061766",
+      "team": "BAL",
+      "salary": 7200,
+      "game": "BAL@HOU"
+    },
+    {
+      "slot": "WR",
+      "name": "Chris Olave",
+      "id": "45061772",
+      "team": "NO",
+      "salary": 6900,
+      "game": "NO@CIN"
+    },
+    {
+      "slot": "WR",
+      "name": "Jakobi Meyers",
+      "id": "45061804",
+      "team": "JAX",
+      "salary": 4500,
+      "game": "TEN@JAX"
+    },
+    {
+      "slot": "TE",
+      "name": "Mike Gesicki",
+      "id": "45062136",
+      "team": "CIN",
+      "salary": 3600,
+      "game": "NO@CIN"
+    },
+    {
+      "slot": "FLEX",
+      "name": "Chimere Dike",
+      "id": "45061840",
+      "team": "TEN",
+      "salary": 3700,
+      "game": "TEN@JAX"
+    },
+    {
+      "slot": "DST",
+      "name": "Giants",
+      "id": "45062327",
+      "team": "NYG",
+      "salary": 3400,
+      "game": "NYG@IND"
+    }
+  ],
+  "total": 49100,
+  "remaining": 900,
+  "games": 5,
+  "frozen": false,
+  "actual_points": null,
+  "rationale": "Accept the QB and TE as a package. The Bengals QB and a receiving TE plus opposing Olave give the lineup a path if that game stays competitive, without requiring four Bengals to deliver. Gesicki freeing $3,000 pays for the $2,600 QB upgrade. The $900 is flexibility rather than a reason to alter a third slot.",
+  "counterargument": "McBride ran 30 routes and drew 14 targets versus 24 and six for Gesicki in Week 11. Cincinnati leading through rushing scores or throwing to other receivers can leave the pair behind P-1. A team total is not a Burrow or Gesicki projection.",
+  "verification": "NFL gamebook shows Burrow 28 of 40 for 300 yards, two passing TD, no INT. Higgins and C. Young each credited a receiving TD (gamebook lists C.Young); Gesicki had five catches on six targets, 77 yards, no TD.",
+  "source_urls": [
+    "https://static.www.nfl.com/image/upload/v1795520925/gamecenter/abbf25b8-4feb-11f1-abca-2c54536568a9.pdf",
+    "https://www.bengals.com/game-day/2026/regular-season/week-11-commanders/box-score"
+  ],
+  "conditions": "Check Flowers and Meyers ankle reports and credible workload restrictions before Sunday. No automatic swap. Any changed nine is a new version. Freeze strictly before 2026-11-29T17:30:00Z.",
+  "next": "No further third-model task; scheduled availability checks and Sunday freeze remain."
+}
