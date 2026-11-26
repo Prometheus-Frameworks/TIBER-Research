@@ -13,7 +13,7 @@
     "salary_csv": {"path": "docs/weekly-dfs/codex/2026/week-12/daily/2026-11-26-draftkings-157066.csv", "commit": "31f7d298840d163fbd9b65544aa97cbe1f24d6ca", "sha256": "0e2164159664b12354265a5f0f6bb275378a6d858a9b02709d2fa9347f0c5b09", "rows": 479}
   },
   "sources": [
-    {"label": "CBS Sports Week 12 odds", "url": "https://www.cbssports.com/betting/news/week-12-nfl-betting-odds-lines-totals-spreads/", "retrieved_via": "web search summary", "retrieved_at": "2026-11-26T12:4xZ"},
+    {"label": "CBS Sports Week 12 odds", "url": "https://www.cbssports.com/betting/news/week-12-nfl-betting-odds-lines-totals-spreads/", "retrieved_via": "web search summary"},
     {"label": "Sharp Football Analysis odds (updated Nov 23)", "url": "https://www.sharpfootballanalysis.com/betting/nfl-odds-picks-predictions/", "retrieved_via": "web search summary"},
     {"label": "SportsbookReview Week 12 odds", "url": "https://www.sportsbookreview.com/picks/nfl/week-12-odds-betting-lines-2026/", "retrieved_via": "web search summary"},
     {"label": "Fox Sports Week 12 odds", "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-12-lines-spreads-results-all-16-games", "retrieved_via": "web search summary"},
@@ -22,7 +22,7 @@
     {"label": "Yahoo Week 12 fantasy injury report", "url": "https://sports.yahoo.com/fantasy/articles/week-12-fantasy-football-injury-213747225.html", "retrieved_via": "web search summary"},
     {"label": "Fantasy Alarm Week 12 injury report", "url": "https://www.fantasyalarm.com/articles/nfl/injury-report/nfl-injury-report-2026-fantasy-football-week-12-justin-herbert-kyren-williams/199188", "retrieved_via": "web search summary"}
   ],
-  "source_caveat": "Pages were not opened directly. Lines and practice notes come from search-result summaries and differ by book and posting time. No Thursday practice report or official Friday game status was available at cutoff.",
+  "source_caveat": "All searches ran before the evidence cutoff. Pages were not opened directly. Lines and practice notes come from search-result summaries and differ by book and posting time. No Thursday practice report or official Friday game status was available at cutoff.",
   "rules": "DraftKings Classic $50,000; QB/RB/RB/WR/WR/WR/TE/FLEX/DST",
   "lineup": [
     {"slot": "QB",   "name": "Joe Burrow",        "id": "45061478", "team": "CIN", "salary": 7700, "game": "NO@CIN"},
