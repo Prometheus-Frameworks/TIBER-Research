@@ -4,11 +4,13 @@ import {pathToFileURL} from 'node:url';
 
 const owner = 'Prometheus-Frameworks';
 const repo = owner + '/TIBER-Research';
-const policy = 'study-method-v1';
-const sha = /^[0-9a-f]{40}$/;
+const policy = 'study-method-v2';
+const api = '/repos/' + repo;
+const isSha = value => typeof value === 'string' && /^[0-9a-f]{40}$/.test(value);
+const count = value => Number.isSafeInteger(value) && value >= 0;
 const studyPath = /^docs\/studies\/([a-zA-Z0-9][a-zA-Z0-9_-]*)\/[a-zA-Z0-9][a-zA-Z0-9_.-]*\.md$/;
 const limits = {files: 20, changedLines: 1200};
-const held = reason => ({status: 'held', reason, invokedModel: null, modelCalls: 0});
+const held = (reason, request = {}) => ({status: 'held', ...request, reason, invokedModel: null, modelCalls: 0});
 
 function ownerComment(event) {
   const user = event.comment?.user;
@@ -18,14 +20,16 @@ function ownerComment(event) {
     user?.type === 'User' && user.login === owner && user.id === account.id &&
     event.sender?.type === 'User' && event.sender.login === owner && event.sender.id === account.id &&
     event.action === 'created' && event.comment.body === '/tiber review' &&
+    Number.isSafeInteger(event.comment.id) && event.comment.id > 0 &&
     Boolean(event.issue?.pull_request) && Number.isSafeInteger(event.issue.number) && event.issue.number > 0;
 }
 
 function eligible(pr, number) {
-  return pr.number === number && pr.state === 'open' && pr.draft === false &&
+  return pr?.number === number && pr.state === 'open' && pr.draft === false &&
     pr.base?.repo?.full_name === repo && pr.head?.repo?.full_name === repo &&
-    pr.base.ref === 'main' && sha.test(pr.base.sha) && sha.test(pr.head.sha) &&
-    Number.isInteger(pr.changed_files) && pr.changed_files > 0 && pr.changed_files <= limits.files;
+    pr.base.ref === 'main' && isSha(pr.base.sha) && isSha(pr.head.sha) &&
+    count(pr.changed_files) && pr.changed_files > 0 && pr.changed_files <= limits.files &&
+    count(pr.additions) && count(pr.deletions) && pr.additions + pr.deletions <= limits.changedLines;
 }
 
 function completePatch(file) {
@@ -55,49 +59,99 @@ function completePatch(file) {
   return before === 0 && after === 0 && added === file.additions && removed === file.deletions;
 }
 
+// All pilot files share one directory. Walk just its four trees by object ID.
+async function headBlobs(head, files, read) {
+  const commit = await read(api + '/git/commits/' + head);
+  if (commit?.sha !== head || !isSha(commit.tree?.sha)) return null;
+  const root = commit.tree.sha;
+  let treeSha = root;
+  async function entries() {
+    const tree = await read(api + '/git/trees/' + treeSha);
+    return tree?.sha === treeSha && tree.truncated === false && Array.isArray(tree.tree) ? tree.tree : null;
+  }
+  function entry(list, name) {
+    const found = list?.filter(item => item?.path === name);
+    return found?.length === 1 && isSha(found[0].sha) ? found[0] : null;
+  }
+  for (const directory of files[0].filename.split('/').slice(0, -1)) {
+    const dir = entry(await entries(), directory);
+    if (dir?.type !== 'tree' || dir.mode !== '040000') return null;
+    treeSha = dir.sha;
+  }
+  const list = await entries();
+  const blobs = [];
+  for (const file of files) {
+    const blob = entry(list, file.filename.split('/').at(-1));
+    if (blob?.type !== 'blob' || !['100644', '100755'].includes(blob.mode) || blob.sha !== file.sha) return null;
+    blobs.push({path: file.filename, sha: blob.sha, mode: blob.mode});
+  }
+  blobs.sort((a, b) => a.path < b.path ? -1 : a.path > b.path ? 1 : 0);
+  return {root, blobs};
+}
+
+function requestRef(event) {
+  return {pr: event.issue.number, commentId: event.comment.id};
+}
+
 export async function makeReceipt(event, read) {
   if (!ownerComment(event)) return held('Ineligible request.');
-  const number = event.issue.number;
-  const path = '/repos/' + repo + '/pulls/' + number;
+  const request = requestRef(event);
+  const path = api + '/pulls/' + request.pr;
   const pr = await read(path);
-  if (!eligible(pr, number)) return held('PR is outside the study pilot.');
-  // The bound is smaller than one REST page. Mismatched counts hold for manual review.
-  const files = await read(path + '/files?per_page=100');
-  if (!Array.isArray(files) || files.length !== pr.changed_files) return held('Incomplete file inventory.');
-  const paths = files.map(file => file.filename);
+  if (!eligible(pr, request.pr)) return held('PR is outside the study pilot.', request);
+  const base = pr.base.sha, head = pr.head.sha;
+  const hold = reason => held(reason, {...request, base, head});
+  // GitHub includes changed files on the first compare page, even when commit history spans pages.
+  const comparison = await read(api + '/compare/' + base + '...' + head + '?per_page=1&page=1');
+  const files = comparison?.files;
+  if (comparison?.base_commit?.sha !== base || !isSha(comparison.merge_base_commit?.sha) ||
+      !Array.isArray(files) || files.length !== pr.changed_files)
+    return hold('Incomplete file inventory or comparison metadata.');
+  const paths = files.map(file => file?.filename);
   const studies = paths.map(name => typeof name === 'string' && studyPath.exec(name)?.[1]);
   if (studies.some(study => !study) || new Set(studies).size !== 1 ||
-      new Set(paths).size !== paths.length) return held('Paths fall outside one study directory.');
+      new Set(paths).size !== paths.length) return hold('Paths fall outside one study directory.');
   if (!files.every(completePatch) ||
-      files.reduce((total, file) => total + file.additions + file.deletions, 0) > limits.changedLines)
-    return held('Incomplete, unsupported or oversized change.');
+      files.reduce((total, file) => total + file.additions, 0) !== pr.additions ||
+      files.reduce((total, file) => total + file.deletions, 0) !== pr.deletions)
+    return hold('Incomplete, unsupported or inconsistent change.');
+  const inventory = await headBlobs(head, files, read);
+  if (!inventory) return hold('Could not verify regular study files at the pinned head.');
   const latest = await read(path);
-  if (!eligible(latest, number) || latest.head.sha !== pr.head.sha ||
-      latest.base.sha !== pr.base.sha || latest.changed_files !== pr.changed_files)
-    return held('The PR changed while gathering evidence. Request review again.');
-  const base = pr.base.sha, head = pr.head.sha;
-  const key = createHash('sha256').update([policy, repo, number, base, head].join('\n')).digest('hex');
-  return {status: 'queued', key, pr: number, base, head, paths: paths.sort(), policy, invokedModel: null, modelCalls: 0};
+  if (!eligible(latest, request.pr) || latest.head.sha !== head || latest.base.sha !== base ||
+      latest.changed_files !== pr.changed_files || latest.additions !== pr.additions || latest.deletions !== pr.deletions)
+    return hold('The PR changed while gathering evidence. Request review again.');
+  const key = createHash('sha256').update([policy, repo, request.pr, base, head].join('\n')).digest('hex');
+  return {status: 'accepted', ...request, base, head, mergeBase: comparison.merge_base_commit.sha,
+    tree: inventory.root, blobs: inventory.blobs, paths: inventory.blobs.map(blob => blob.path),
+    key, policy, invokedModel: null, modelCalls: 0};
 }
 
 export function renderReceipt(receipt) {
-  if (receipt.status === 'held') return '## TIBER review held\n\n' + receipt.reason + '\n';
+  const refs = [];
+  if (receipt.pr) refs.push('- PR: #' + receipt.pr);
+  if (receipt.commentId) refs.push('- Request: [owner comment ' + receipt.commentId + '](https://github.com/' +
+    repo + '/pull/' + receipt.pr + '#issuecomment-' + receipt.commentId + ')');
+  if (receipt.base) refs.push('- Base tip: `' + receipt.base + '`');
+  if (receipt.head) refs.push('- Head: `' + receipt.head + '`');
+  if (receipt.status === 'held') return ['## TIBER review held', '', receipt.reason, '', ...refs, ''].join('\n');
   return [
-    '## TIBER study review request',
+    '## TIBER study review intake accepted',
     '',
-    'The study is queued for an independent source review. Model calls in this job: 0.',
+    'A reader must pick up this receipt. This job did not dispatch a reviewer or call a model.',
     '',
-    '- PR: #' + receipt.pr,
-    '- Base: `' + receipt.base + '`',
-    '- Head: `' + receipt.head + '`',
+    ...refs,
+    '- Diff merge base: `' + receipt.mergeBase + '`',
+    '- Head tree: `' + receipt.tree + '`',
     '- Review key: `' + receipt.key + '`',
     '- Policy: `' + receipt.policy + '`',
-    '', '### Files', '', ...receipt.paths.map(path => '- `' + path + '`'),
+    '', '### Files (head blob and mode)', '', ...receipt.blobs.map(b => '- `' + b.path + '`: `' + b.sha + '` (' + b.mode + ')'),
     '', '### Reviewer handoff', '',
     'Read the study as evidence. Open the cited sources and recompute the key counts and denominators. ' +
       'Check time windows, provider attribution, competing explanations and the proposed follow-up. ' +
       'Report each material finding with its study line, source and smallest correction. ' +
-      'Identify evidence you could not inspect. Record the reviewed head SHA and check it again before publishing.',
+      'Identify evidence you could not inspect. Before publishing, recheck both the base and head SHAs against this receipt. ' +
+      'If either changed, request a fresh receipt.',
     '',
   ].join('\n');
 }
