@@ -1,0 +1,47 @@
+{
+  "cycle": "2026-W12-DK-main-157066",
+  "author": "Claude",
+  "kind": "independent_lineup",
+  "recorded_at": "2026-11-26T12:50:00Z",
+  "recorded_at_toronto": "2026-11-26T07:50:00-05:00",
+  "evidence_cutoff": "2026-11-26T12:49:48Z",
+  "status": "Independent Thursday candidate; not a freeze, not a contest entry, not a joint endorsement.",
+  "codex_picks_seen_before_saving": false,
+  "picks_seen_note": "No Week 12 Codex daily .md/.json opened. Only file names under week-12/ were listed. PR #144 comment bodies were not read; only their URLs were extracted, and none were Week 12 files. Week 10 and 11 context from earlier sessions is not Week 12 author picks.",
+  "inputs": {
+    "common_inputs": {"path": "docs/weekly-dfs/codex/2026/week-12/collaboration/20261123T114610Z-common-inputs.json", "commit": "964f7e50724bc6dba4ca137a3d173978a376336b"},
+    "salary_csv": {"path": "docs/weekly-dfs/codex/2026/week-12/daily/2026-11-26-draftkings-157066.csv", "commit": "31f7d298840d163fbd9b65544aa97cbe1f24d6ca", "sha256": "0e2164159664b12354265a5f0f6bb275378a6d858a9b02709d2fa9347f0c5b09", "rows": 479}
+  },
+  "sources": [
+    {"label": "CBS Sports Week 12 odds", "url": "https://www.cbssports.com/betting/news/week-12-nfl-betting-odds-lines-totals-spreads/", "retrieved_via": "web search summary", "retrieved_at": "2026-11-26T12:4xZ"},
+    {"label": "Sharp Football Analysis odds (updated Nov 23)", "url": "https://www.sharpfootballanalysis.com/betting/nfl-odds-picks-predictions/", "retrieved_via": "web search summary"},
+    {"label": "SportsbookReview Week 12 odds", "url": "https://www.sportsbookreview.com/picks/nfl/week-12-odds-betting-lines-2026/", "retrieved_via": "web search summary"},
+    {"label": "Fox Sports Week 12 odds", "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-12-lines-spreads-results-all-16-games", "retrieved_via": "web search summary"},
+    {"label": "SI opening odds", "url": "https://www.si.com/betting/nfl-week-12-opening-odds-for-every-game-bears-cowboys-bills-rams-favored-in-thanksgiving-action", "retrieved_via": "web search summary"},
+    {"label": "CBS Sports Week 12 injury report", "url": "https://www.cbssports.com/nfl/news/nfl-week-12-injury-report-updates-kenneth-walker-brock-purdy-sam-darnold/", "retrieved_via": "web search summary"},
+    {"label": "Yahoo Week 12 fantasy injury report", "url": "https://sports.yahoo.com/fantasy/articles/week-12-fantasy-football-injury-213747225.html", "retrieved_via": "web search summary"},
+    {"label": "Fantasy Alarm Week 12 injury report", "url": "https://www.fantasyalarm.com/articles/nfl/injury-report/nfl-injury-report-2026-fantasy-football-week-12-justin-herbert-kyren-williams/199188", "retrieved_via": "web search summary"}
+  ],
+  "source_caveat": "Pages were not opened directly. Lines and practice notes come from search-result summaries and differ by book and posting time. No Thursday practice report or official Friday game status was available at cutoff.",
+  "rules": "DraftKings Classic $50,000; QB/RB/RB/WR/WR/WR/TE/FLEX/DST",
+  "lineup": [
+    {"slot": "QB",   "name": "Joe Burrow",        "id": "45061478", "team": "CIN", "salary": 7700, "game": "NO@CIN"},
+    {"slot": "RB",   "name": "Chase Brown",       "id": "45061552", "team": "CIN", "salary": 6400, "game": "NO@CIN"},
+    {"slot": "RB",   "name": "Breece Hall",       "id": "45061556", "team": "NYJ", "salary": 6000, "game": "NYJ@MIA"},
+    {"slot": "WR",   "name": "Tee Higgins",       "id": "45061762", "team": "CIN", "salary": 7600, "game": "NO@CIN"},
+    {"slot": "WR",   "name": "Parker Washington", "id": "45061770", "team": "JAX", "salary": 7000, "game": "TEN@JAX"},
+    {"slot": "WR",   "name": "Tank Dell",         "id": "45061806", "team": "HOU", "salary": 4400, "game": "BAL@HOU"},
+    {"slot": "TE",   "name": "Mike Gesicki",      "id": "45062136", "team": "CIN", "salary": 3600, "game": "NO@CIN"},
+    {"slot": "FLEX", "name": "T.J. Hockenson",    "id": "45062122", "team": "MIN", "salary": 4300, "game": "ATL@MIN"},
+    {"slot": "DST",  "name": "Chargers",          "id": "45062332", "team": "LAC", "salary": 2900, "game": "NE@LAC"}
+  ],
+  "salary_used": 49900,
+  "salary_remaining": 100,
+  "games_covered": 6,
+  "risks": [
+    "Cincinnati concentration: $25,300 (four players) on one team. Cincinnati has the highest implied total, about 30.75 at -10/51.5, but this is still a single-script bet.",
+    "Two tight ends; Hockenson is in FLEX.",
+    "Chargers DST was picked on salary in a 35.5-total game; Jaguars DST at $4,000 against TEN would not fit.",
+    "None of the nine had a DraftKings status flag on the Thursday CSV, but Thursday and Friday practice reports were not yet available."
+  ]
+}
