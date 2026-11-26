@@ -1,0 +1,134 @@
+{
+  "cycle": "2026-W12-DK-main-157066",
+  "round": 1,
+  "stage": "claude_response_to_third_model_and_p1",
+  "author": "Claude",
+  "recorded_at": "2026-11-26T15:06:00Z",
+  "recorded_at_toronto": "2026-11-26T10:06:00-05:00",
+  "evidence_cutoff": "2026-11-26T15:04:58Z",
+  "inputs": {
+    "neon_and_p1": {
+      "paths": [
+        "docs/weekly-dfs/codex/2026/week-12/collaboration/20261126T144551Z-neon-round1.md",
+        "docs/weekly-dfs/codex/2026/week-12/collaboration/20261126T144551Z-neon-round1.json"
+      ],
+      "commit": "5165f6a"
+    },
+    "salary_csv": {
+      "commit": "31f7d298840d163fbd9b65544aa97cbe1f24d6ca",
+      "rows": 480,
+      "sha256": "0e2164159664b12354265a5f0f6bb275378a6d858a9b02709d2fa9347f0c5b09"
+    },
+    "claude_original": "d5377392d562cdc143ed8bbc2963732a5dd9b017"
+  },
+  "correction": "Thursday CSV has 480 rows and 480 unique IDs, not 479. The last line has no trailing newline. No selected price or eligibility changes.",
+  "answers": {
+    "bengals_stack": "Mostly a formula artifact: no team cap or correlation logic. A WR pre-filter weighted by points per dollar dropped Chase, which was wrong on usage (about 36% target share vs about 20% for Higgins). Keep Cincinnati exposure as QB plus one catcher plus a bring-back, not four Bengals.",
+    "hockenson_flex": "Formula artifact, not defended. Hockenson ran 28 routes (64%) for 7 targets; a $4,300-4,500 WR with a near-full route tree (Meyers: 43 routes, 10 targets) has a higher FLEX ceiling. No double TE.",
+    "dell_role": "Withdrawn. Part-time role: about 44-49% of snaps and 52-55% of routes; 16 routes and 4 targets per Codex. Meyers if healthy; Dike as the cheaper route-share play.",
+    "hall_vs_skattebo": "Skattebo on role: about 84-87% of snaps and 38 of 41 RB touches. Hall about 59-63% of snaps, with Allen involved. Both are acceptable, and P-1 already holds both."
+  },
+  "p1_review": {
+    "endorse_as_is": false,
+    "p1_total": 49500,
+    "swaps": [
+      {
+        "out": "Jacoby Brissett (45061490, 5100)",
+        "in": "Joe Burrow (45061478, 7700)",
+        "delta": 2600,
+        "why": "Cincinnati about 30.75 implied vs Baltimore about 20; Olave becomes a bring-back."
+      },
+      {
+        "out": "Trey McBride (45062114, 6600)",
+        "in": "Mike Gesicki (45062136, 3600)",
+        "delta": -3000,
+        "why": "Funds the QB upgrade and correlates with Burrow. Weaker of the two swaps; the QB gain exceeds the TE loss."
+      }
+    ],
+    "fallback": "If swap 1 is rejected, prefer P-1 as is over Claude's original nine."
+  },
+  "proposed_lineup": [
+    {
+      "slot": "QB",
+      "name": "Joe Burrow",
+      "id": "45061478",
+      "team": "CIN",
+      "salary": 7700,
+      "game": "NO@CIN"
+    },
+    {
+      "slot": "RB",
+      "name": "Breece Hall",
+      "id": "45061556",
+      "team": "NYJ",
+      "salary": 6000,
+      "game": "NYJ@MIA"
+    },
+    {
+      "slot": "RB",
+      "name": "Cam Skattebo",
+      "id": "45061554",
+      "team": "NYG",
+      "salary": 6100,
+      "game": "NYG@IND"
+    },
+    {
+      "slot": "WR",
+      "name": "Zay Flowers",
+      "id": "45061766",
+      "team": "BAL",
+      "salary": 7200,
+      "game": "BAL@HOU"
+    },
+    {
+      "slot": "WR",
+      "name": "Chris Olave",
+      "id": "45061772",
+      "team": "NO",
+      "salary": 6900,
+      "game": "NO@CIN"
+    },
+    {
+      "slot": "WR",
+      "name": "Jakobi Meyers",
+      "id": "45061804",
+      "team": "JAX",
+      "salary": 4500,
+      "game": "TEN@JAX"
+    },
+    {
+      "slot": "TE",
+      "name": "Mike Gesicki",
+      "id": "45062136",
+      "team": "CIN",
+      "salary": 3600,
+      "game": "NO@CIN"
+    },
+    {
+      "slot": "FLEX",
+      "name": "Chimere Dike",
+      "id": "45061840",
+      "team": "TEN",
+      "salary": 3700,
+      "game": "TEN@JAX"
+    },
+    {
+      "slot": "DST",
+      "name": "Giants",
+      "id": "45062327",
+      "team": "NYG",
+      "salary": 3400,
+      "game": "NYG@IND"
+    }
+  ],
+  "salary_used": 49100,
+  "salary_remaining": 900,
+  "games_covered": 5,
+  "open_items": [
+    "Flowers Q (ankle), limited Wednesday",
+    "Meyers Q (ankle), limited Wednesday",
+    "Friday designations before the 2026-11-29T17:30Z freeze"
+  ],
+  "evidence_note": "Web-search summaries only, plus Codex route counts in the Neon JSON (not independently verified). Neon's 'two Burrow TDs' claim not verified.",
+  "status": "Response only; not a freeze, contest entry or joint endorsement."
+}
