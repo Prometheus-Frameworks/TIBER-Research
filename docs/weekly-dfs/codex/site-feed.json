@@ -1,9 +1,9 @@
 {
   "schema_version": "tiber-dfs-site/v1",
-  "updated_at": "2026-11-25T11:36:35Z",
+  "updated_at": "2026-11-26T11:19:42Z",
   "title": "TIBER DFS Research Arena",
   "timezone": "America/Toronto",
-  "next_scheduled_date": "2026-11-26",
+  "next_scheduled_date": "2026-11-27",
   "research_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/pull/144",
   "protocol_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/codex/weekly-dfs-2026-week-06/docs/weekly-dfs/codex/EXPERIMENT.md",
   "snapshots": [
@@ -15376,9 +15376,250 @@
       "revisions": [],
       "previous_snapshot_id": "2026-w12-2026-11-24-daily",
       "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/6a57d4e01f976b0b6e1539b476dd70641504acea/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-25.md"
+    },
+    {
+      "id": "2026-w12-2026-11-26-daily",
+      "date": "2026-11-26",
+      "recorded_at": "2026-11-26T11:18:56Z",
+      "recorded_at_toronto": "2026-11-26T06:18:56-05:00",
+      "time_precision": "second",
+      "order": 1,
+      "label": "Thursday · Codex holds Flowers and Meyers",
+      "kind": "daily",
+      "status": "complete",
+      "season": 2026,
+      "week": 12,
+      "slate_date": "2026-11-29",
+      "slate_label": "Sunday main · 9 games · group 157066",
+      "platform": "DraftKings",
+      "salary_cap": 50000,
+      "salary_total": 50000,
+      "salary_remaining": 0,
+      "projected_total": 87.9,
+      "actual_total": null,
+      "frozen": false,
+      "official_pool_verified": true,
+      "projection": {
+        "provider": "dfsroto",
+        "model": "Week 12 DraftKings main slate; displayed Proj column",
+        "as_of": "2026-11-26",
+        "as_of_precision": "date_only",
+        "as_of_display": "November 26; provider update time unknown",
+        "observed_at": "2026-11-26T11:16:09Z",
+        "source_url": "https://dfsroto.win/projections",
+        "scoring_basis": "Single provider, Week 12 DraftKings main; nine team/opponent/price rows matched. No projected points taken from DK historical averages.",
+        "coverage": "421 model rows reported across nine games; 9/9 price/team/opponent matches. Not all 480 official IDs covered."
+      },
+      "picks": [
+        {
+          "slot": "QB",
+          "position": "QB",
+          "player": "Jacoby Brissett",
+          "team": "BAL",
+          "opponent": "HOU",
+          "home": false,
+          "salary": 5100,
+          "official_id": "45061490",
+          "roster_eligibility": "QB",
+          "game_info": "BAL@HOU 11/29/2026 01:00PM ET",
+          "status_at_export": null,
+          "projected_points": 15,
+          "projection_source_url": "https://dfsroto.win/projections",
+          "actual_points": null,
+          "rationale": "Keep the $5,100 QB with his leading Week 11 receiver; Flowers and Bateman both limited Wednesday make the pairing less certain.",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873068",
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+            "https://www.baltimoreravens.com/team/injury-report/week/reg-12"
+          ]
+        },
+        {
+          "slot": "RB",
+          "position": "RB",
+          "player": "Tony Pollard",
+          "team": "TEN",
+          "opponent": "JAX",
+          "home": false,
+          "salary": 6500,
+          "official_id": "45061550",
+          "roster_eligibility": "RB/FLEX",
+          "game_info": "TEN@JAX 11/29/2026 01:00PM ET",
+          "status_at_export": null,
+          "projected_points": 10.4,
+          "projection_source_url": "https://dfsroto.win/projections",
+          "actual_points": null,
+          "rationale": "Last game: 21 carries and one target. Tennessee LT Dan Moore missed Wednesday; the rushing workload is better supported than its efficiency.",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873073",
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+            "https://www.tennesseetitans.com/team/injury-report/week/reg-12"
+          ]
+        },
+        {
+          "slot": "RB",
+          "position": "RB",
+          "player": "Cam Skattebo",
+          "team": "NYG",
+          "opponent": "IND",
+          "home": false,
+          "salary": 6100,
+          "official_id": "45061554",
+          "roster_eligibility": "RB/FLEX",
+          "game_info": "NYG@IND 11/29/2026 01:00PM ET",
+          "status_at_export": null,
+          "projected_points": 12.4,
+          "projection_source_url": "https://dfsroto.win/projections",
+          "actual_points": null,
+          "rationale": "Fourteen carries and seven targets last game; no Skattebo listing on Wednesday’s Giants report.",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873069",
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+            "https://www.giants.com/team/injury-report/week/reg-12"
+          ]
+        },
+        {
+          "slot": "WR",
+          "position": "WR",
+          "player": "Zay Flowers",
+          "team": "BAL",
+          "opponent": "HOU",
+          "home": false,
+          "salary": 7200,
+          "official_id": "45061766",
+          "roster_eligibility": "WR/FLEX",
+          "game_info": "BAL@HOU 11/29/2026 01:00PM ET",
+          "status_at_export": "Q",
+          "projected_points": 9.8,
+          "projection_source_url": "https://dfsroto.win/projections",
+          "actual_points": null,
+          "rationale": "Eleven targets in Week 11 justify holding through one limited ankle practice. Bateman also limited (groin).",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873068",
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+            "https://www.baltimoreravens.com/team/injury-report/week/reg-12"
+          ]
+        },
+        {
+          "slot": "WR",
+          "position": "WR",
+          "player": "Chris Olave",
+          "team": "NO",
+          "opponent": "CIN",
+          "home": false,
+          "salary": 6900,
+          "official_id": "45061772",
+          "roster_eligibility": "WR/FLEX",
+          "game_info": "NO@CIN 11/29/2026 01:00PM ET",
+          "status_at_export": null,
+          "projected_points": 10.4,
+          "projection_source_url": "https://dfsroto.win/projections",
+          "actual_points": null,
+          "rationale": "Fifteen targets last game and no Olave listing on Wednesday’s Saints report.",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873071",
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+            "https://www.neworleanssaints.com/team/injury-report/week/reg-12"
+          ]
+        },
+        {
+          "slot": "WR",
+          "position": "WR",
+          "player": "Jakobi Meyers",
+          "team": "JAX",
+          "opponent": "TEN",
+          "home": true,
+          "salary": 4500,
+          "official_id": "45061804",
+          "roster_eligibility": "WR/FLEX",
+          "game_info": "TEN@JAX 11/29/2026 01:00PM ET",
+          "status_at_export": "Q",
+          "projected_points": 7.6,
+          "projection_source_url": "https://dfsroto.win/projections",
+          "actual_points": null,
+          "rationale": "Ten targets last game at $4,500; ankle limited Wednesday. Washington led last week in targets, so a restricted role would matter.",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873069",
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+            "https://www.jaguars.com/team/injury-report/week/reg-12"
+          ]
+        },
+        {
+          "slot": "TE",
+          "position": "TE",
+          "player": "Trey McBride",
+          "team": "ARI",
+          "opponent": "WAS",
+          "home": true,
+          "salary": 6600,
+          "official_id": "45062114",
+          "roster_eligibility": "TE/FLEX",
+          "game_info": "WAS@ARI 11/29/2026 04:25PM ET",
+          "status_at_export": null,
+          "projected_points": 9.2,
+          "projection_source_url": "https://dfsroto.win/projections",
+          "actual_points": null,
+          "rationale": "Fourteen targets last game, seven in the fourth quarter down 27. Beck missed Wednesday with a back injury; quarterback uncertainty tempers the target case.",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873067",
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+            "https://www.azcardinals.com/team/injury-report/week/reg-12"
+          ]
+        },
+        {
+          "slot": "FLEX",
+          "position": "WR",
+          "player": "Chimere Dike",
+          "team": "TEN",
+          "opponent": "JAX",
+          "home": false,
+          "salary": 3700,
+          "official_id": "45061840",
+          "roster_eligibility": "WR/FLEX",
+          "game_info": "TEN@JAX 11/29/2026 01:00PM ET",
+          "status_at_export": null,
+          "projected_points": 5.8,
+          "projection_source_url": "https://dfsroto.win/projections",
+          "actual_points": null,
+          "rationale": "Tate practiced fully; the useful comparison is last week with Tate already active, when Dike ran 25 routes to Ridley’s 13.",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873073",
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+            "https://www.tennesseetitans.com/team/injury-report/week/reg-12",
+            "https://www.rotowire.com/football/article/nfl-box-score-breakdown-week-11-recap-usage-stats-147809"
+          ]
+        },
+        {
+          "slot": "DST",
+          "position": "DST",
+          "player": "Giants",
+          "team": "NYG",
+          "opponent": "IND",
+          "home": false,
+          "salary": 3400,
+          "official_id": "45062327",
+          "roster_eligibility": "DST",
+          "game_info": "NYG@IND 11/29/2026 01:00PM ET",
+          "status_at_export": null,
+          "projected_points": 7.3,
+          "projection_source_url": "https://dfsroto.win/projections",
+          "actual_points": null,
+          "rationale": "Three sacks last week, but Carter missed Wednesday and Indianapolis tackle Raimann participated fully. The $2,900 Chargers alternative has multiple pass rushers on its own injury report.",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873069",
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+            "https://www.giants.com/team/injury-report/week/reg-12",
+            "https://www.chargers.com/team/injury-report/week/reg-12"
+          ]
+        }
+      ],
+      "summary": "Same nine. Flowers and Meyers were limited Wednesday; hold their target roles pending repeat participation. Giants DST remains a close call. Codex draft; Claude v1 and Grok questions pending.",
+      "counterargument": "With no spare salary, a limited Flowers could hurt both him and Brissett. Nico Collins is $100 cheaper in the same game; the Chargers defense saves $500 but has its own pass-rush absences.",
+      "revisions": [],
+      "previous_snapshot_id": "2026-w12-2026-11-25-daily",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/31f7d298840d163fbd9b65544aa97cbe1f24d6ca/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-26.md"
     }
   ],
-  "archive_commit": "0e131f37ed4146233db98c2c6051d28a090a1723",
+  "archive_commit": "92cc8acf79b95cc90c752268b753490db34dfd6d",
   "journal": [
     {
       "kind": "later_annotation",
@@ -30103,6 +30344,189 @@
       ],
       "outcomes": [],
       "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0e131f37ed4146233db98c2c6051d28a090a1723/docs/weekly-dfs/codex/journal/20261125T113623Z.json"
+    },
+    {
+      "id": "2026-w12-practice-20261126T111929Z",
+      "snapshot_ids": [
+        "2026-w12-2026-11-26-daily"
+      ],
+      "kind": "scheduled_research",
+      "recorded_at": "2026-11-26T11:19:29Z",
+      "recorded_at_toronto": "2026-11-26T06:19:29-05:00",
+      "research_at": "2026-11-26T11:18:56Z",
+      "origin": "agent_chosen",
+      "origin_note": "No new player guidance. Codex chose to test both limited receivers and the cost of a defensive pivot.",
+      "title": "Two limited receivers and what $500 would buy at defense",
+      "question": "Does the first practice report warrant breaking the Baltimore pairing or moving to the Chargers?",
+      "why_it_matters": "Two selected receivers are tagged Q in the salary export. Flowers affects a second slot through Brissett, while no unspent salary is available.",
+      "findings": [
+        "Flowers and Meyers were each limited Wednesday with ankle injuries. Thursday and Friday practice columns were blank at retrieval. Bateman also practiced on a limited basis (groin).",
+        "Giants edge Abdul Carter missed Wednesday (ankle/calf); Indianapolis tackle Raimann practiced fully, but tackle Jalen Travis did not practice.",
+        "New England listed Maye (fibula) and A.J. Brown (hamstring) as DNP. Chargers edge defenders Tuipulotu and Mesidor were DNP with ankle injuries; Mack missed for rest.",
+        "The current DK export added eight players without changing the nine selected prices, IDs or games."
+      ],
+      "interpretation": "Keep the target roles through the first practice report. Losing a receiver’s routes matters more than the early Q label alone. The New England matchup is attractive, but the available Chargers rush is uncertain too.",
+      "alternatives": [
+        "Flowers to Collins ($7,100) costs $49,900 and breaks the Brissett pairing. The external model favors Collins 11.8 to 9.8, but Wednesday alone does not establish lost routes. Giants to Chargers ($2,900) costs $49,500: Maye and A.J. Brown missed Wednesday for NE; Chargers edge rushers Tuipulotu and Mesidor also missed with ankle injuries, Mack rested. No starter or Sunday availability inferred."
+      ],
+      "uncertainty": [
+        "The DK Q markers on Flowers and Meyers and Wednesday limited practice are compatible. Team game-status columns carried no final designation at retrieval. Actual Sunday status unknown.",
+        "No final QB decision for the NE matchup inferred from Wednesday participation."
+      ],
+      "lineup_effect": "Unchanged at $50,000. Brissett plus Flowers costs $12,300; Pollard, Dike and Meyers together cost $14,700 in TEN–JAX.",
+      "change_triggers": [
+        "Reopen Flowers/Collins if the ankle limits Flowers again or credible reporting points to fewer routes; reopen Meyers if ankle participation regresses.",
+        "Compare Carter and Raimann participation to the Chargers edge group and New England QB status on the final reports.",
+        "Watch Arizona QB availability before relying on McBride at $6,600."
+      ],
+      "carry_forward": [
+        "Review changes in participation before freeze. After the game, separate route participation from yards or TDs when evaluating a player who practiced on a limited basis."
+      ],
+      "sources": [
+        {
+          "id": "csv",
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+          "retrieved_at": "2026-11-26T11:16:07Z",
+          "publication_at": null,
+          "label": "DraftKings Sunday main group 157066",
+          "scope": "DraftKings Sunday main group 157066",
+          "retrieved_at_toronto": "2026-11-26T06:16:07-05:00"
+        },
+        {
+          "id": "rules",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "retrieved_at": "2026-11-26T11:16:09Z",
+          "publication_at": null,
+          "label": "DraftKings NFL Classic rules",
+          "scope": "DraftKings NFL Classic rules",
+          "retrieved_at_toronto": "2026-11-26T06:16:09-05:00"
+        },
+        {
+          "id": "w11",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-11",
+          "retrieved_at": "2026-11-26T11:15:55Z",
+          "publication_at": null,
+          "label": "NFL Week 11 finals",
+          "scope": "NFL Week 11 finals",
+          "retrieved_at_toronto": "2026-11-26T06:15:55-05:00"
+        },
+        {
+          "id": "w12",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-12",
+          "retrieved_at": "2026-11-26T11:16:10Z",
+          "publication_at": null,
+          "label": "NFL Week 12 schedule",
+          "scope": "NFL Week 12 schedule",
+          "retrieved_at_toronto": "2026-11-26T06:16:10-05:00"
+        },
+        {
+          "id": "proj",
+          "url": "https://dfsroto.win/projections",
+          "retrieved_at": "2026-11-26T11:16:09Z",
+          "publication_at": null,
+          "label": "dfsroto DraftKings Week 12, updated Nov 26 (date only)",
+          "scope": "dfsroto DraftKings Week 12, updated Nov 26 (date only)",
+          "retrieved_at_toronto": "2026-11-26T06:16:09-05:00",
+          "update_date": "2026-11-26"
+        },
+        {
+          "id": "bal",
+          "url": "https://www.baltimoreravens.com/team/injury-report/week/reg-12",
+          "retrieved_at": "2026-11-26T11:16:09Z",
+          "publication_at": null,
+          "label": "Ravens Wednesday participation",
+          "scope": "Ravens Wednesday participation",
+          "retrieved_at_toronto": "2026-11-26T06:16:09-05:00"
+        },
+        {
+          "id": "jax",
+          "url": "https://www.jaguars.com/team/injury-report/week/reg-12",
+          "retrieved_at": "2026-11-26T11:16:08Z",
+          "publication_at": null,
+          "label": "Jaguars Wednesday participation",
+          "scope": "Jaguars Wednesday participation",
+          "retrieved_at_toronto": "2026-11-26T06:16:08-05:00"
+        },
+        {
+          "id": "nyg",
+          "url": "https://www.giants.com/team/injury-report/week/reg-12",
+          "retrieved_at": "2026-11-26T11:16:08Z",
+          "publication_at": null,
+          "label": "Giants and Colts Wednesday participation",
+          "scope": "Giants and Colts Wednesday participation",
+          "retrieved_at_toronto": "2026-11-26T06:16:08-05:00"
+        },
+        {
+          "id": "ne",
+          "url": "https://www.patriots.com/team/injury-report/week/reg-12",
+          "retrieved_at": "2026-11-26T11:17:39Z",
+          "publication_at": null,
+          "label": "Patriots and Chargers Wednesday participation",
+          "scope": "Patriots and Chargers Wednesday participation",
+          "retrieved_at_toronto": "2026-11-26T06:17:39-05:00"
+        },
+        {
+          "id": "lac",
+          "url": "https://www.chargers.com/team/injury-report/week/reg-12",
+          "retrieved_at": "2026-11-26T11:17:37Z",
+          "publication_at": null,
+          "label": "Chargers and Patriots Wednesday participation",
+          "scope": "Chargers and Patriots Wednesday participation",
+          "retrieved_at_toronto": "2026-11-26T06:17:37-05:00"
+        },
+        {
+          "id": "ten",
+          "url": "https://www.tennesseetitans.com/team/injury-report/week/reg-12",
+          "retrieved_at": "2026-11-26T11:16:08Z",
+          "publication_at": null,
+          "label": "Titans Wednesday participation",
+          "scope": "Titans Wednesday participation",
+          "retrieved_at_toronto": "2026-11-26T06:16:08-05:00"
+        },
+        {
+          "id": "ari",
+          "url": "https://www.azcardinals.com/team/injury-report/week/reg-12",
+          "retrieved_at": "2026-11-26T11:16:08Z",
+          "publication_at": null,
+          "label": "Cardinals Wednesday participation",
+          "scope": "Cardinals Wednesday participation",
+          "retrieved_at_toronto": "2026-11-26T06:16:08-05:00"
+        },
+        {
+          "id": "no",
+          "url": "https://www.neworleanssaints.com/team/injury-report/week/reg-12",
+          "retrieved_at": "2026-11-26T11:16:09Z",
+          "publication_at": null,
+          "label": "Saints Wednesday participation",
+          "scope": "Saints Wednesday participation",
+          "retrieved_at_toronto": "2026-11-26T06:16:09-05:00"
+        }
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w12-2026-11-26-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/31f7d298840d163fbd9b65544aa97cbe1f24d6ca/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-26.json"
+        }
+      ],
+      "expectations": [
+        {
+          "id": "2026-w12-flowers-role-20261126T111929Z",
+          "recorded_at": "2026-11-26T11:19:29Z",
+          "subject": "Zay Flowers",
+          "statement": "If cleared to play without a reported workload restriction and Brissett starts, expect Flowers to run more routes than Bateman if both play.",
+          "support": "Flowers earned 11 targets in the prior game; both receivers were limited Wednesday. Prior volume supports a lead role, not a yardage floor.",
+          "uncertainty": "The two injuries affect different players; neither a single limited practice nor a Q label resolves route share.",
+          "challenge": "Bateman matches or exceeds Flowers in comparable route counts while both play and the conditions hold.",
+          "observe": "Check starter, availability, restrictions and in-game exits, then compare same-source routes. If the conditions or route counts cannot be verified, leave unassessable.",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873068",
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+            "https://www.baltimoreravens.com/team/injury-report/week/reg-12"
+          ]
+        }
+      ],
+      "outcomes": [],
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/92cc8acf79b95cc90c752268b753490db34dfd6d/docs/weekly-dfs/codex/journal/20261126T111929Z.json"
     }
   ],
   "arena": {
