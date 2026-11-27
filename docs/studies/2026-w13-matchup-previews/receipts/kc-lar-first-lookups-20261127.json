@@ -1,0 +1,190 @@
+{
+  "schema": "research.first_public_lookup.v1",
+  "freeze": {
+    "commit": "633050be603505bcc44c2613ad892e3700c2929d",
+    "repository": "Prometheus-Frameworks/TIBER-Research",
+    "path": "docs/studies/2026-w13-matchup-previews/kc-lar-question-selection-v1.md",
+    "blob_sha": "d11cdf8c5c20686d97efbcce6840d2d361565da8",
+    "ack_issue": 189,
+    "ack_comment_id": 7226847283,
+    "ack_created_at_utc": "2026-11-27T19:45:49Z",
+    "ack_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/issues/189#issuecomment-7226847283",
+    "validation": "Read immutable file and commit via GitHub connector and independently read issue comment via connector and GitHub REST; ID, SHA and three question IDs agreed. REST confirmed issue URL and creation time. All completed before football requests.",
+    "ack_rest": {
+      "url": "https://api.github.com/repos/Prometheus-Frameworks/TIBER-Research/issues/comments/7226847283",
+      "start_utc": "2026-11-27T19:46:25.435044Z",
+      "end_utc": "2026-11-27T19:46:31.245303Z",
+      "status": 200,
+      "response_bytes": 4313,
+      "response_sha256": "d3095132af7a30c64e9a53ed1ec45559ce786ca04d57462f8c074d6c29c26319",
+      "provider_date": "Fri, 27 Nov 2026 19:46:31 GMT"
+    }
+  },
+  "retrieval": {
+    "tool": "Python 3.12.14 urllib.request.urlopen; standard certificate/hostname verification; GET, timeout 15 seconds",
+    "headers": {
+      "Accept": "application/json",
+      "User-Agent": "TIBER-Research-public-baseline/1.0"
+    },
+    "clock": "host datetime.now(timezone.utc), with provider HTTP Date where returned",
+    "hash": "SHA-256 of raw HTTP response body prior to JSON decode"
+  },
+  "requests": [
+    {
+      "request_id": "KC-BUF-scoreboard",
+      "question_ids": [
+        "KC-LAR-01",
+        "KC-LAR-03"
+      ],
+      "purpose": "game identifier and status discovery",
+      "method": "GET",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261126",
+      "host": "site.api.espn.com",
+      "path": "/apis/site/v2/sports/football/nfl/scoreboard",
+      "params": {
+        "dates": [
+          "20261126"
+        ]
+      },
+      "start_utc": "2026-11-27T19:47:03.586796Z",
+      "end_utc": "2026-11-27T19:47:07.476416Z",
+      "status": 200,
+      "response_bytes": 57605,
+      "response_sha256": "7d33ae912f226e02bb4be36d9fae29455ab55ffe4f44488deceb0a7b4ca649b0",
+      "provider_date": "Fri, 27 Nov 2026 19:47:07 GMT",
+      "final_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261126"
+    },
+    {
+      "request_id": "KC-BUF-summary",
+      "question_ids": [
+        "KC-LAR-01",
+        "KC-LAR-03"
+      ],
+      "purpose": "detailed game summary",
+      "method": "GET",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873082",
+      "host": "site.api.espn.com",
+      "path": "/apis/site/v2/sports/football/nfl/summary",
+      "params": {
+        "event": [
+          "401873082"
+        ]
+      },
+      "start_utc": "2026-11-27T19:47:07.478145Z",
+      "end_utc": "2026-11-27T19:47:11.462896Z",
+      "status": 200,
+      "response_bytes": 614951,
+      "response_sha256": "423d9e4cf93e32970da271e947c8997d8958e666d84a57fe4d8a75d7f19e8962",
+      "provider_date": "Fri, 27 Nov 2026 19:47:11 GMT",
+      "final_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873082"
+    },
+    {
+      "request_id": "GB-LAR-scoreboard",
+      "question_ids": [
+        "KC-LAR-02"
+      ],
+      "purpose": "game identifier and status discovery",
+      "method": "GET",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261125",
+      "host": "site.api.espn.com",
+      "path": "/apis/site/v2/sports/football/nfl/scoreboard",
+      "params": {
+        "dates": [
+          "20261125"
+        ]
+      },
+      "start_utc": "2026-11-27T19:47:11.478731Z",
+      "end_utc": "2026-11-27T19:47:14.419873Z",
+      "status": 200,
+      "response_bytes": 22711,
+      "response_sha256": "8c5f061d748a10c3f1867a9c185408db12fa98959da5d785b649bf4499ccd695",
+      "provider_date": "Fri, 27 Nov 2026 19:47:14 GMT",
+      "final_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261125"
+    },
+    {
+      "request_id": "GB-LAR-summary",
+      "question_ids": [
+        "KC-LAR-02"
+      ],
+      "purpose": "detailed game summary",
+      "method": "GET",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873079",
+      "host": "site.api.espn.com",
+      "path": "/apis/site/v2/sports/football/nfl/summary",
+      "params": {
+        "event": [
+          "401873079"
+        ]
+      },
+      "start_utc": "2026-11-27T19:47:14.421521Z",
+      "end_utc": "2026-11-27T19:47:17.416719Z",
+      "status": 200,
+      "response_bytes": 634408,
+      "response_sha256": "652b2a7e762fc397d7a4ec4e48659e8b7b3a799d4dd80d9911b3e687a6a9c50a",
+      "provider_date": "Fri, 27 Nov 2026 19:47:17 GMT",
+      "final_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873079"
+    }
+  ],
+  "first_request_by_id": {
+    "KC-LAR-01": "KC-BUF-scoreboard",
+    "KC-LAR-03": "KC-BUF-scoreboard",
+    "KC-LAR-02": "GB-LAR-scoreboard"
+  },
+  "first_detailed_request_by_id": {
+    "KC-LAR-01": "KC-BUF-summary",
+    "KC-LAR-03": "KC-BUF-summary",
+    "KC-LAR-02": "GB-LAR-summary"
+  },
+  "baseline": {
+    "KC-BUF": {
+      "event_id": "401873082",
+      "event": "Kansas City Chiefs at Buffalo Bills",
+      "status": "Final",
+      "receiving_targets_full_game": {
+        "Rashee Rice": 5,
+        "Josh Downs": 4
+      },
+      "sum_all_credited_player_targets_full_game": 28,
+      "rice_target_drive_ids_full_game": [
+        "40187308210",
+        "40187308212",
+        "40187308218"
+      ],
+      "first_half_offensive_possessions": {
+        "eligible": 5,
+        "with_first_down": 3,
+        "kc_points": 3,
+        "first_down_by_drive": {
+          "4018730822": false,
+          "4018730824": false,
+          "4018730826": true,
+          "4018730828": true,
+          "40187308210": true
+        }
+      }
+    },
+    "GB-LAR": {
+      "event_id": "401873079",
+      "event": "Green Bay Packers at Los Angeles Rams",
+      "status": "Final",
+      "carries_full_game": {
+        "Blake Corum": 32,
+        "Kyren Williams": 12,
+        "Xavier Smith": 2,
+        "Matthew Stafford": 1
+      },
+      "rb_carries_first_half": {
+        "Blake Corum": 7,
+        "Kyren Williams": 2,
+        "total": 9
+      },
+      "count_note": "First-half rush and rushing-TD plays for the two credited RB rushers. Excluded the nullified Corum run and his recovery of Stafford’s fumble. Their half splits reconcile with full-game official box-score carry totals."
+    }
+  },
+  "scope": "This records the request sequence of this fresh reading pass after verification of the pinned freeze and board comment. It cannot establish an earlier reader’s or session’s history, guarantee provider immutability, or grade the Week 13 game. The freeze already discloses recaps, snippets and the inherited receiver study.",
+  "validation": {
+    "all_four_requests_succeeded": true,
+    "retry_count": 0,
+    "sequence_verified": true
+  }
+}
