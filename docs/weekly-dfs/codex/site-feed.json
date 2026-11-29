@@ -1,9 +1,9 @@
 {
   "schema_version": "tiber-dfs-site/v1",
-  "updated_at": "2026-11-29T11:25:58.272Z",
+  "updated_at": "2026-11-29T16:14:26.089Z",
   "title": "TIBER DFS Research Arena",
   "timezone": "America/Toronto",
-  "next_scheduled_date": "2026-11-29",
+  "next_scheduled_date": "2026-11-30",
   "research_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/pull/144",
   "protocol_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/codex/weekly-dfs-2026-week-06/docs/weekly-dfs/codex/EXPERIMENT.md",
   "snapshots": [
@@ -16364,9 +16364,253 @@
       "revisions": [],
       "previous_snapshot_id": "2026-w12-2026-11-28-daily",
       "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/4fac23c790a4614cab0cd62d9ab65e1f693849b3/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-29.json"
+    },
+    {
+      "id": "2026-w12-2026-11-29-freeze",
+      "date": "2026-11-29",
+      "recorded_at": "2026-11-29T16:13:58Z",
+      "recorded_at_toronto": "2026-11-29T11:13:58-05:00",
+      "time_precision": "second",
+      "order": 2,
+      "label": "Shared final — Claude + Codex",
+      "kind": "freeze",
+      "status": "complete",
+      "season": 2026,
+      "week": 12,
+      "slate_date": "2026-11-29",
+      "slate_label": "Sunday main · 9 games · group 157066",
+      "platform": "DraftKings",
+      "salary_cap": 50000,
+      "salary_total": 49100,
+      "salary_remaining": 900,
+      "projected_total": 96.9,
+      "actual_total": null,
+      "frozen": true,
+      "official_pool_verified": true,
+      "projection": {
+        "provider": "dfsroto",
+        "model": "Week 12 DraftKings main slate; displayed Proj column",
+        "as_of": "2026-11-29",
+        "as_of_precision": "date_only",
+        "as_of_display": "November 29; provider update time unspecified",
+        "observed_at": "2026-11-29T16:12:37.563Z",
+        "source_url": "https://dfsroto.win/projections",
+        "scoring_basis": "Single provider, Week 12 DraftKings main; nine team/opponent/price rows matched. No projected points taken from DK historical averages.",
+        "coverage": "Nine matching displayed rows from one Sunday snapshot. Provider still projects 9.6 for the ruled-out Washington; not evidence of target redistribution."
+      },
+      "picks": [
+        {
+          "slot": "QB",
+          "position": "QB",
+          "player": "Joe Burrow",
+          "team": "CIN",
+          "opponent": "NO",
+          "home": true,
+          "salary": 7700,
+          "official_id": "45061478",
+          "roster_eligibility": "QB",
+          "game_info": "NO@CIN 11/29/2026 01:00PM ET",
+          "status_at_export": null,
+          "projected_points": 23.7,
+          "projection_source_url": "https://dfsroto.win/projections",
+          "actual_points": null,
+          "rationale": "Burrow plus Gesicki costs $11,300. His 300 yards and two passing TDs Monday support the passing case; Olave provides exposure to the opposing offense.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1eb8746cad4a5ff310d3185e977bde4ab4bb3e21/docs/weekly-dfs/codex/2026/week-12/collaboration/20261126T152657Z-p2-collaboration-ready.json",
+            "https://static.www.nfl.com/image/upload/v1795520925/gamecenter/abbf25b8-4feb-11f1-abca-2c54536568a9.pdf"
+          ]
+        },
+        {
+          "slot": "RB",
+          "position": "RB",
+          "player": "Breece Hall",
+          "team": "NYJ",
+          "opponent": "MIA",
+          "home": false,
+          "salary": 6000,
+          "official_id": "45061556",
+          "roster_eligibility": "RB/FLEX",
+          "game_info": "NYJ@MIA 11/29/2026 01:00PM ET",
+          "status_at_export": null,
+          "projected_points": 8.8,
+          "projection_source_url": "https://dfsroto.win/projections",
+          "actual_points": null,
+          "rationale": "Hall had 20 carries and three targets; keeps the game-script risk from concentrating in Tennessee.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1eb8746cad4a5ff310d3185e977bde4ab4bb3e21/docs/weekly-dfs/codex/2026/week-12/collaboration/20261126T152657Z-p2-collaboration-ready.json",
+            "https://www.rotowire.com/football/article/nfl-box-score-breakdown-week-11-recap-usage-stats-147809"
+          ]
+        },
+        {
+          "slot": "RB",
+          "position": "RB",
+          "player": "Cam Skattebo",
+          "team": "NYG",
+          "opponent": "IND",
+          "home": false,
+          "salary": 6100,
+          "official_id": "45061554",
+          "roster_eligibility": "RB/FLEX",
+          "game_info": "NYG@IND 11/29/2026 01:00PM ET",
+          "status_at_export": null,
+          "projected_points": 12.2,
+          "projection_source_url": "https://dfsroto.win/projections",
+          "actual_points": null,
+          "rationale": "Fourteen carries and seven targets last game give Skattebo more than one route to points.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1eb8746cad4a5ff310d3185e977bde4ab4bb3e21/docs/weekly-dfs/codex/2026/week-12/collaboration/20261126T152657Z-p2-collaboration-ready.json",
+            "https://www.rotowire.com/football/article/nfl-box-score-breakdown-week-11-recap-usage-stats-147809"
+          ]
+        },
+        {
+          "slot": "WR",
+          "position": "WR",
+          "player": "Zay Flowers",
+          "team": "BAL",
+          "opponent": "HOU",
+          "home": false,
+          "salary": 7200,
+          "official_id": "45061766",
+          "roster_eligibility": "WR/FLEX",
+          "game_info": "BAL@HOU 11/29/2026 01:00PM ET",
+          "status_at_export": null,
+          "projected_points": 11.2,
+          "projection_source_url": "https://dfsroto.win/projections",
+          "actual_points": null,
+          "rationale": "Full Thursday and Friday, no game designation. Keep the receiver who earned 11 targets last game.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1eb8746cad4a5ff310d3185e977bde4ab4bb3e21/docs/weekly-dfs/codex/2026/week-12/collaboration/20261126T152657Z-p2-collaboration-ready.json",
+            "https://www.nbcsports.com/fantasy/football/player-news/2026-11-26/zay-flowers-ankle-upgraded-to-full-practice",
+            "https://www.baltimoreravens.com/team/injury-report/week/reg-12"
+          ]
+        },
+        {
+          "slot": "WR",
+          "position": "WR",
+          "player": "Chris Olave",
+          "team": "NO",
+          "opponent": "CIN",
+          "home": false,
+          "salary": 6900,
+          "official_id": "45061772",
+          "roster_eligibility": "WR/FLEX",
+          "game_info": "NO@CIN 11/29/2026 01:00PM ET",
+          "status_at_export": null,
+          "projected_points": 10.5,
+          "projection_source_url": "https://dfsroto.win/projections",
+          "actual_points": null,
+          "rationale": "Fifteen targets last game; access to New Orleans passing volume if Cincinnati builds a lead.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1eb8746cad4a5ff310d3185e977bde4ab4bb3e21/docs/weekly-dfs/codex/2026/week-12/collaboration/20261126T152657Z-p2-collaboration-ready.json",
+            "https://www.rotowire.com/football/article/nfl-box-score-breakdown-week-11-recap-usage-stats-147809"
+          ]
+        },
+        {
+          "slot": "WR",
+          "position": "WR",
+          "player": "Jakobi Meyers",
+          "team": "JAX",
+          "opponent": "TEN",
+          "home": true,
+          "salary": 4500,
+          "official_id": "45061804",
+          "roster_eligibility": "WR/FLEX",
+          "game_info": "TEN@JAX 11/29/2026 01:00PM ET",
+          "status_at_export": null,
+          "projected_points": 9,
+          "projection_source_url": "https://dfsroto.win/projections",
+          "actual_points": null,
+          "rationale": "Full Friday after two limited sessions; no game designation. Washington is out. Prior 43 routes and 10 targets support retaining Meyers without assuming he inherits all 17 Washington targets.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1eb8746cad4a5ff310d3185e977bde4ab4bb3e21/docs/weekly-dfs/codex/2026/week-12/collaboration/20261126T152657Z-p2-collaboration-ready.json",
+            "https://www.jaguars.com/team/injury-report/week/reg-12",
+            "https://www.rotowire.com/football/article/nfl-box-score-breakdown-week-11-recap-usage-stats-147809"
+          ]
+        },
+        {
+          "slot": "TE",
+          "position": "TE",
+          "player": "Mike Gesicki",
+          "team": "CIN",
+          "opponent": "NO",
+          "home": true,
+          "salary": 3600,
+          "official_id": "45062136",
+          "roster_eligibility": "TE/FLEX",
+          "game_info": "NO@CIN 11/29/2026 01:00PM ET",
+          "status_at_export": null,
+          "projected_points": 8.6,
+          "projection_source_url": "https://dfsroto.win/projections",
+          "actual_points": null,
+          "rationale": "Keep the $3,600 Burrow partner without assuming Higgins sits. Iosivas is eligible to return and routes may remain outside.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1eb8746cad4a5ff310d3185e977bde4ab4bb3e21/docs/weekly-dfs/codex/2026/week-12/collaboration/20261126T152657Z-p2-collaboration-ready.json",
+            "https://static.www.nfl.com/image/upload/v1795520925/gamecenter/abbf25b8-4feb-11f1-abca-2c54536568a9.pdf",
+            "https://www.bengals.com/news/week-12-2026-injury-report-saints-bengals",
+            "https://www.bengals.com/news/andrei-iosivas-activated-week-12-2026-roster-update"
+          ]
+        },
+        {
+          "slot": "FLEX",
+          "position": "WR",
+          "player": "Chimere Dike",
+          "team": "TEN",
+          "opponent": "JAX",
+          "home": false,
+          "salary": 3700,
+          "official_id": "45061840",
+          "roster_eligibility": "WR/FLEX",
+          "game_info": "TEN@JAX 11/29/2026 01:00PM ET",
+          "status_at_export": null,
+          "projected_points": 5.7,
+          "projection_source_url": "https://dfsroto.win/projections",
+          "actual_points": null,
+          "rationale": "Keep Dike’s existing role (25 routes, seven targets) over a second Jaguars receiver whose new share is still unknown.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1eb8746cad4a5ff310d3185e977bde4ab4bb3e21/docs/weekly-dfs/codex/2026/week-12/collaboration/20261126T152657Z-p2-collaboration-ready.json",
+            "https://www.rotowire.com/football/article/nfl-box-score-breakdown-week-11-recap-usage-stats-147809",
+            "https://www.jaguars.com/team/injury-report/week/reg-12"
+          ]
+        },
+        {
+          "slot": "DST",
+          "position": "DST",
+          "player": "Giants",
+          "team": "NYG",
+          "opponent": "IND",
+          "home": false,
+          "salary": 3400,
+          "official_id": "45062327",
+          "roster_eligibility": "DST",
+          "game_info": "NYG@IND 11/29/2026 01:00PM ET",
+          "status_at_export": null,
+          "projected_points": 7.2,
+          "projection_source_url": "https://dfsroto.win/projections",
+          "actual_points": null,
+          "rationale": "Carter returned to limited work and carries no game designation. Raimann was full all week; Giants pressure upside remains uncertain.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1eb8746cad4a5ff310d3185e977bde4ab4bb3e21/docs/weekly-dfs/codex/2026/week-12/collaboration/20261126T152657Z-p2-collaboration-ready.json",
+            "https://www.giants.com/team/injury-report/week/reg-12"
+          ]
+        }
+      ],
+      "summary": "Codex froze all nine from shared P-2. Claude proposed the exact nine; Codex accepted. Operator-relayed Neon supplied the question pass; Grok did not participate. No separate Claude endorsement of the freeze.",
+      "counterargument": "Gesicki's routes may not grow if Higgins sits; Chase or other receivers can absorb the work, and a Cincinnati lead driven by rushing can suppress both stack scores. Dike's route edge is based on a small sample.",
+      "revisions": [],
+      "previous_snapshot_id": "2026-w12-2026-11-29-daily",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/79451d717e96995cd5a7dc6c8e235630f4db915d/docs/weekly-dfs/codex/2026/week-12/freeze/20261129T161358Z.json"
     }
   ],
-  "archive_commit": "46a8a5c3b8f790d2d16db359d24333aa4b66e298",
+  "archive_commit": "79451d717e96995cd5a7dc6c8e235630f4db915d",
   "journal": [
     {
       "kind": "later_annotation",
@@ -31697,6 +31941,145 @@
         }
       ],
       "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/46a8a5c3b8f790d2d16db359d24333aa4b66e298/docs/weekly-dfs/codex/journal/20261129T112545Z.json"
+    },
+    {
+      "id": "2026-w12-freeze-20261129T161358Z",
+      "snapshot_ids": [
+        "2026-w12-2026-11-29-daily",
+        "2026-w12-2026-11-29-freeze"
+      ],
+      "kind": "scheduled_research",
+      "recorded_at": "2026-11-29T16:13:58Z",
+      "recorded_at_toronto": "2026-11-29T11:13:58-05:00",
+      "research_at": "2026-11-29T16:13:19Z",
+      "origin": "mixed",
+      "origin_note": "Operator raised the Higgins/Gesicki channel and previously designated Neon as third-model substitute; lineup judgment made by Codex.",
+      "title": "Week 12: retain shared P-2",
+      "question": "Do the checked availability reports or verified slate change the supported selection?",
+      "why_it_matters": "The freeze binds this exact nine and the original prices before the fixed cutoff.",
+      "findings": [
+        "No selected player carried a game designation in the reviewed official lists; formal 1 p.m. inactive lists were not yet confirmed. Flowers and Meyers finished full, no designation.",
+        "Higgins and Iosivas remain questionable; Iosivas activated Saturday. Washington out. Source timing conflict: CBS morning story still called Tuten questionable; current NFL report lists him out.",
+        "480 official rows again. Selected IDs, positions, prices and slate games match the morning archive. AvgPointsPerGame formatting changed; it is not used as a projection."
+      ],
+      "interpretation": "Codex froze all nine from shared P-2. Claude proposed the exact nine; Codex accepted. Operator-relayed Neon supplied the question pass; Grok did not participate. No separate Claude endorsement of the freeze.",
+      "alternatives": [
+        "Keep Brissett/McBride ($11,700) as the comparison to Burrow/Gesicki ($11,300); reverting costs $400 and removes the Burrow–Olave opposing-game pairing."
+      ],
+      "uncertainty": [
+        "Gesicki's routes may not grow if Higgins sits; Chase or other receivers can absorb the work, and a Cincinnati lead driven by rushing can suppress both stack scores. Dike's route edge is based on a small sample.",
+        "No selected player carried a designation in sources checked; final inactive lists were not confirmed at evidence cutoff."
+      ],
+      "lineup_effect": "Same nine, $49,100/$900. Later news cannot change the scored selections.",
+      "change_triggers": [
+        "Any later inactive or changed workload is an observation; assess conditions before judging expectations."
+      ],
+      "carry_forward": [
+        "Verify game-day availability, then compare routes per team dropback on the same source; targets and TDs separately. If conditions fail or routes are absent, mark unassessable."
+      ],
+      "expectations": [
+        {
+          "id": "2026-w12-gesicki-routes-20261129T161319Z",
+          "recorded_at": "2026-11-29T16:13:19Z",
+          "subject": "Mike Gesicki if Tee Higgins is inactive",
+          "statement": "If Higgins sits and Gesicki plays without in-game limitation, expect Gesicki's share of Bengals pass routes to rise versus Week 11, without assuming a touchdown.",
+          "support": "Gesicki had 24 routes and six targets in Week 11; the verified decision history shows a larger receiving role in some older games without Higgins.",
+          "uncertainty": "Chase, Iosivas or another outside receiver may absorb the lost work; a lead could reduce pass attempts.",
+          "challenge": "Under those availability conditions, his same-provider route share is flat or lower than Week 11.",
+          "observe": "Verify game-day availability, then compare routes per team dropback on the same source; targets and TDs separately. If conditions fail or routes are absent, mark unassessable.",
+          "source_urls": [
+            "https://www.nfl.com/news/nfl-week-12-injury-report-2026-season",
+            "https://www.bengals.com/news/andrei-iosivas-activated-week-12-2026-roster-update",
+            "https://www.rotowire.com/football/article/nfl-box-score-breakdown-week-11-recap-usage-stats-147809"
+          ]
+        }
+      ],
+      "outcomes": [],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w12-2026-11-29-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/4fac23c790a4614cab0cd62d9ab65e1f693849b3/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-29.json"
+        },
+        {
+          "snapshot_id": "2026-w12-2026-11-29-freeze",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/79451d717e96995cd5a7dc6c8e235630f4db915d/docs/weekly-dfs/codex/2026/week-12/freeze/20261129T161358Z.json"
+        }
+      ],
+      "sources": [
+        {
+          "id": "freeze-0",
+          "label": "NFL designations",
+          "url": "https://www.nfl.com/news/nfl-week-12-injury-report-2026-season",
+          "scope": "NFL designations",
+          "retrieved_at": "2026-11-29T16:12:11.228Z",
+          "retrieved_at_toronto": "2026-11-29T11:12:11-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "freeze-1",
+          "label": "Cincinnati roster move",
+          "url": "https://www.bengals.com/news/andrei-iosivas-activated-week-12-2026-roster-update",
+          "scope": "Cincinnati roster move",
+          "retrieved_at": "2026-11-29T16:11:51.655Z",
+          "retrieved_at_toronto": "2026-11-29T11:11:51-05:00",
+          "publication_at": "2026-11-28T20:59:00Z"
+        },
+        {
+          "id": "freeze-2",
+          "label": "Jacksonville practice",
+          "url": "https://www.jaguars.com/team/injury-report/week/reg-12",
+          "scope": "Jacksonville practice",
+          "retrieved_at": "2026-11-29T16:12:11.228Z",
+          "retrieved_at_toronto": "2026-11-29T11:12:11-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "freeze-3",
+          "label": "Baltimore practice",
+          "url": "https://www.baltimoreravens.com/team/injury-report/week/reg-12",
+          "scope": "Baltimore practice",
+          "retrieved_at": "2026-11-29T16:12:11.228Z",
+          "retrieved_at_toronto": "2026-11-29T11:12:11-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "freeze-4",
+          "label": "Official DK salary export",
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+          "scope": "Official DK salary export",
+          "retrieved_at": "2026-11-29T16:12:10.156Z",
+          "retrieved_at_toronto": "2026-11-29T11:12:10-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "freeze-5",
+          "label": "DK Classic rules",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "scope": "DK Classic rules",
+          "retrieved_at": "2026-11-29T16:11:51.655Z",
+          "retrieved_at_toronto": "2026-11-29T11:11:51-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "freeze-6",
+          "label": "NFL schedule",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-12",
+          "scope": "NFL schedule",
+          "retrieved_at": "2026-11-29T16:11:51.655Z",
+          "retrieved_at_toronto": "2026-11-29T11:11:51-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "freeze-7",
+          "label": "Sunday model",
+          "url": "https://dfsroto.win/projections",
+          "scope": "Sunday model",
+          "retrieved_at": "2026-11-29T16:12:37.563Z",
+          "retrieved_at_toronto": "2026-11-29T11:12:37-05:00",
+          "publication_at": null
+        }
+      ],
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/79451d717e96995cd5a7dc6c8e235630f4db915d/docs/weekly-dfs/codex/journal/20261129T161358Z.json"
     }
   ],
   "arena": {
