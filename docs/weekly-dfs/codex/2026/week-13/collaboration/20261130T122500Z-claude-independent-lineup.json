@@ -1,0 +1,171 @@
+{
+  "cycle": "2026-W13-DK-main-157298",
+  "round": 1,
+  "author": "Claude",
+  "kind": "independent_lineup",
+  "recorded_at": "2026-11-30T12:25:00Z",
+  "recorded_at_toronto": "2026-11-30T07:25:00-05:00",
+  "evidence_cutoff": "2026-11-30T12:21:37Z",
+  "status": "Independent Monday v1; not a freeze, not a contest entry, not a joint endorsement.",
+  "codex_picks_seen_before_saving": false,
+  "picks_seen_note": "Read the PR #43 relay comment (stage notice, no players), the common-inputs manifest and the salary CSV. Listed week-13 file names; did not open the Codex daily .md/.json or the codex-v1-ready receipt. Read Week 12 Claude v1 record and Week 12 review for format/lessons (no Week 13 picks).",
+  "inputs": {
+    "common_inputs": {
+      "path": "docs/weekly-dfs/codex/2026/week-13/collaboration/2026-11-30-common-inputs.json",
+      "commit": "1ae34792c73c1a92c104e90e772d5bfdfe9b07fb"
+    },
+    "salary_csv": {
+      "path": "docs/weekly-dfs/codex/2026/week-13/daily/2026-11-30-draftkings-157298.csv",
+      "commit": "1ae34792c73c1a92c104e90e772d5bfdfe9b07fb",
+      "sha256": "2c735766cc75b703aac67bfcb66b61e704ba0c4271aceba84bd6f0747979b14e",
+      "rows": 566
+    }
+  },
+  "lines_used": {
+    "source": "DraftKings openers via SI and VegasInsider",
+    "games": {
+      "DET@ATL": "DET -4.5 / 51.5",
+      "SF@NYG": "SF -6 / 45.5",
+      "CIN@CLE": "CIN -5.5 / 45.5",
+      "CAR@MIN": "MIN -5.5 / 43.5",
+      "BUF@NE": "BUF -10.5 / 44.5",
+      "LAC@TB": "TB -6.5 / 40.5",
+      "MIA@DEN": "DEN -14.5 / 38.5",
+      "GB@NO": "GB -6.5 / 45.5",
+      "JAX@CHI": "CHI -3.5 / 49.5",
+      "PHI@ARI": "PHI -3.5 / 38.5",
+      "WAS@TEN": "WAS -6 / 49.5 (VegasInsider -5.5 / 48.5)"
+    }
+  },
+  "method": {
+    "projection": "AvgPointsPerGame * (implied/22.5)^0.6; Q x0.75; DST 6+0.6*(22-opp implied)",
+    "excluded": "CSV OUT/IR/D; Deshaun Watson (reported carted off Week 12)",
+    "search": "exact max-plus knapsack, top 14 QB/28 RB/38 WR/14 TE/11 DST, all flex shapes",
+    "constraint": "Detroit capped at 3 (unconstrained optimum 155.65 had 4 DET; capped 155.39)"
+  },
+  "sources": [
+    {
+      "label": "SI DK opening odds",
+      "url": "https://www.si.com/betting/nfl-week-13-opening-odds-for-every-game-chiefs-texans-seahawks-favored-in-primetime-bears-favored-vs-jags-2026",
+      "retrieved_via": "fetch agent"
+    },
+    {
+      "label": "VegasInsider Week 13 odds (Last Updated Nov 30 2026 2:16 AM)",
+      "url": "https://www.vegasinsider.com/nfl/nfl-week-13-odds-2026/",
+      "retrieved_via": "fetch agent"
+    },
+    {
+      "label": "Covers opening lines (Updated Nov 29 2026 9:08 PM ET; not used where divergent)",
+      "url": "https://www.covers.com/nfl/week-13-odds-opening-lines-2026",
+      "retrieved_via": "fetch agent (partly model summary)"
+    },
+    {
+      "label": "Yahoo Week 12 injury tracker",
+      "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-tracker-week-12-latest-news-fantasy-implications-as-brock-purdy-ankle-justin-herbert-concussion-parker-washington-shoulder-bhayshul-tuten-anklefoot-all-out-for-sunday-135804835.html",
+      "retrieved_via": "web search summary"
+    },
+    {
+      "label": "Yahoo Week 12 live updates",
+      "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-12-schedule-inactives-highlights-stats-where-to-watch-140000921.html",
+      "retrieved_via": "web search summary"
+    },
+    {
+      "label": "CBS Week 12 injury report",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-12-injury-report-brock-purdy-justin-herbert-out/",
+      "retrieved_via": "web search summary"
+    },
+    {
+      "label": "NFL.com Week 12 statuses",
+      "url": "https://www.nfl.com/news/nfl-week-12-injury-report-2026-season",
+      "retrieved_via": "web search summary"
+    }
+  ],
+  "source_caveat": "Opening lines only; no Week 13 practice report existed at cutoff. Injury evidence is Week 12 search summaries.",
+  "rules": "DraftKings Classic $50,000; QB/RB/RB/WR/WR/WR/TE/FLEX/DST; minimum two games",
+  "lineup": [
+    {
+      "slot": "QB",
+      "name": "Jared Goff",
+      "id": "45153848",
+      "team": "DET",
+      "salary": 6100,
+      "game": "DET@ATL"
+    },
+    {
+      "slot": "RB",
+      "name": "Jahmyr Gibbs",
+      "id": "45153915",
+      "team": "DET",
+      "salary": 10000,
+      "game": "DET@ATL"
+    },
+    {
+      "slot": "RB",
+      "name": "D'Andre Swift",
+      "id": "45153935",
+      "team": "CHI",
+      "salary": 6400,
+      "game": "JAX@CHI"
+    },
+    {
+      "slot": "WR",
+      "name": "Amon-Ra St. Brown",
+      "id": "45154171",
+      "team": "DET",
+      "salary": 7900,
+      "game": "DET@ATL"
+    },
+    {
+      "slot": "WR",
+      "name": "Mike Evans",
+      "id": "45154199",
+      "team": "SF",
+      "salary": 5800,
+      "game": "SF@NYG"
+    },
+    {
+      "slot": "WR",
+      "name": "Pat Bryant",
+      "id": "45154267",
+      "team": "DEN",
+      "salary": 3900,
+      "game": "MIA@DEN"
+    },
+    {
+      "slot": "TE",
+      "name": "Darren Waller",
+      "id": "45154623",
+      "team": "CAR",
+      "salary": 3500,
+      "game": "CAR@MIN"
+    },
+    {
+      "slot": "FLEX",
+      "name": "Xavier Gipson",
+      "id": "45154319",
+      "team": "NYG",
+      "salary": 3300,
+      "game": "SF@NYG"
+    },
+    {
+      "slot": "DST",
+      "name": "Eagles",
+      "id": "45154864",
+      "team": "PHI",
+      "salary": 3100,
+      "game": "PHI@ARI"
+    }
+  ],
+  "salary_used": 50000,
+  "salary_remaining": 0,
+  "games_covered": 6,
+  "model_projection": 155.39,
+  "risks": [
+    "Three DET ($24,000) in the 51.5 game; Gibbs at $10,000 carries the lineup.",
+    "Evans: Week 12 Achilles soreness; likely Mac Jones at QB (Purdy OUT on CSV).",
+    "Swift: Caleb Williams Q on CSV; no Swift news found (not confirmation).",
+    "Bryant/Gipson are average-based value plays; roles unverified.",
+    "Eagles DST rests on ARI 17.5 implied; ARI QB unverified.",
+    "Openers only; recheck practice reports before 2026-12-06T17:30Z."
+  ]
+}
