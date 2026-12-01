@@ -1,0 +1,567 @@
+{
+  "freeze": "6d8372df7ced7870f11be874f184597aa2feefb6",
+  "github_readback": "https://github.com/Prometheus-Frameworks/TIBER-Research/issues/189#issuecomment-7313256312",
+  "github_created_at": "2026-12-01T13:50:12Z",
+  "reader": "Separate evidence pass in same session after byte-for-byte pinned selection readback. Prior exposure disclosed in selection. UTC request and return times captured at execution. Source publication times unknown.",
+  "discovery_notes": "The selection pass also attempted a date-range scoreboard for the compact baseline (HTTP 400); it yielded no player evidence. After the searches, diagnostic curl probes read a Nov 29 scoreboard prefix and a previously inspected Chiefs event prefix. Full follow-up requests and hashes are below.",
+  "first_requests": {
+    "CHI-DET": {
+      "ids": [
+        "DET-ATL-01",
+        "DET-ATL-03",
+        "JAX-CHI-02",
+        "JAX-CHI-03"
+      ],
+      "request_utc": "2026-12-01T13:50:37.647Z",
+      "returned_utc": "2026-12-01T13:50:38.002Z",
+      "query": "site:espn.com/nfl/boxscore Bears Lions November 2026 week 12 box score",
+      "returned": [
+        "ESPN NFL Pick'em - Picks (https://fantasy.espn.com/games/nfl-pickem-2026/picks?id=0cbb8fe0-a8bd-11f1-a52a-abdbce07edf5)",
+        "2026 Ranking & Projections - Last minute PPR - ESPN Fantasy Football (https://fantasy.espn.com/football/players/projections?leagueId=2030484)"
+      ],
+      "assessment": "Discovery search returned no verified Week 12 box. Retained as first attempt.",
+      "detailed_lookup": {
+        "start": "2026-12-01T13:51:18.270382+00:00",
+        "end": "2026-12-01T13:51:21.514808+00:00",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873081",
+        "status": "200",
+        "sha256": "09a22efa3eaac0001282dc0c0d649811098b5d37ee7984c951d947f38b030875",
+        "bytes": 643790
+      },
+      "box": "https://www.espn.com/nfl/boxscore/_/gameId/401873081"
+    },
+    "ATL-MIN": {
+      "ids": [
+        "DET-ATL-02",
+        "DET-ATL-03",
+        "CAR-MIN-02",
+        "CAR-MIN-03"
+      ],
+      "request_utc": "2026-12-01T13:50:37.648Z",
+      "returned_utc": "2026-12-01T13:50:38.113Z",
+      "query": "site:espn.com/nfl/boxscore Falcons Vikings November 2026 week 12 box score",
+      "returned": [
+        "2026 Ranking & Projections - ESPN Division - ESPN Fantasy Football (https://fantasy.espn.com/football/players/projections?leagueId=1363114)",
+        "2026 Ranking & Projections - National Fantasy Football League - ESPN Fantasy Football (https://fantasy.espn.com/football/players/projections?leagueId=2579)"
+      ],
+      "assessment": "Discovery search returned no verified Week 12 box. Retained as first attempt.",
+      "detailed_lookup": {
+        "start": "2026-12-01T13:51:18.273934+00:00",
+        "end": "2026-12-01T13:51:21.571176+00:00",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873084",
+        "status": "200",
+        "sha256": "8cf2688d8ef1be8e04a0fa010f7bc4e28d42c207bc4dba9199d24276312049c7",
+        "bytes": 611401
+      },
+      "box": "https://www.espn.com/nfl/boxscore/_/gameId/401873084"
+    },
+    "JAX-TEN": {
+      "ids": [
+        "JAX-CHI-01",
+        "JAX-CHI-03",
+        "WAS-TEN-02",
+        "WAS-TEN-03"
+      ],
+      "request_utc": "2026-12-01T13:50:37.648Z",
+      "returned_utc": "2026-12-01T13:50:38.110Z",
+      "query": "site:espn.com/nfl/boxscore Jaguars Titans November 2026 week 12 box score",
+      "returned": [
+        "ESPN.com: NFL Playoffs 99 (https://assets.espn.com/nfl/playoffs99/conf/index.html)",
+        "2026 Ranking & Projections - Last minute PPR - ESPN Fantasy Football (https://fantasy.espn.com/football/players/projections?leagueId=2030484)"
+      ],
+      "assessment": "Discovery search returned no verified Week 12 box. Retained as first attempt.",
+      "detailed_lookup": {
+        "start": "2026-12-01T13:51:18.275929+00:00",
+        "end": "2026-12-01T13:51:21.416290+00:00",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873090",
+        "status": "200",
+        "sha256": "dab4862317d6e13dbe01bdef12af20f922a75d8f803e66df11b14d0951ef229b",
+        "bytes": 627945
+      },
+      "box": "https://www.espn.com/nfl/boxscore/_/gameId/401873090"
+    },
+    "CIN-NO": {
+      "ids": [
+        "CIN-CLE-01",
+        "CIN-CLE-03",
+        "GB-NO-02",
+        "GB-NO-03"
+      ],
+      "request_utc": "2026-12-01T13:50:37.648Z",
+      "returned_utc": "2026-12-01T13:50:37.986Z",
+      "query": "site:espn.com/nfl/boxscore Bengals Saints November 2026 week 12 box score",
+      "returned": [
+        "2026 Ranking & Projections - DIRTY SOUTH DIRTY BIRD FANTASY! - ESPN Fantasy Football (https://fantasy.espn.com/football/players/projections?leagueId=486104)",
+        "2026 Ranking & Projections - The Legends - ESPN Fantasy Football (https://fantasy.espn.com/football/players/projections?leagueId=82561206)"
+      ],
+      "assessment": "Discovery search returned no verified Week 12 box. Retained as first attempt.",
+      "detailed_lookup": {
+        "start": "2026-12-01T13:51:18.271524+00:00",
+        "end": "2026-12-01T13:51:21.631227+00:00",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873087",
+        "status": "200",
+        "sha256": "00262c3ca87a3f3c2b8bb80e5a56adee150159dc6001b6ae8356ee73d47518e7",
+        "bytes": 604623
+      },
+      "box": "https://www.espn.com/nfl/boxscore/_/gameId/401873087"
+    },
+    "CLE-LV": {
+      "ids": [
+        "CIN-CLE-02",
+        "CIN-CLE-03"
+      ],
+      "request_utc": "2026-12-01T13:50:37.648Z",
+      "returned_utc": "2026-12-01T13:50:37.971Z",
+      "query": "site:espn.com/nfl/boxscore Browns Raiders November 2026 week 12 box score",
+      "returned": [
+        "2026 Ranking & Projections - King's League - Spade 2026 - ESPN Fantasy Football (https://fantasy.espn.com/football/players/projections?leagueId=534981886)",
+        "2026 Ranking & Projections - Gridiron Gods XXII - ESPN Fantasy Football (https://fantasy.espn.com/football/players/projections?leagueId=203232)"
+      ],
+      "assessment": "Discovery search returned no verified Week 12 box. Retained as first attempt.",
+      "detailed_lookup": {
+        "start": "2026-12-01T13:51:18.283904+00:00",
+        "end": "2026-12-01T13:51:21.430099+00:00",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873086",
+        "status": "200",
+        "sha256": "c911481b143c25c00d4fd59a7040ee49d49f5f30612b5de5903d89bb51e1b1f9",
+        "bytes": 621745
+      },
+      "box": "https://www.espn.com/nfl/boxscore/_/gameId/401873086"
+    },
+    "GB-LAR": {
+      "ids": [
+        "GB-NO-01",
+        "GB-NO-03"
+      ],
+      "request_utc": "2026-12-01T13:50:37.648Z",
+      "returned_utc": "2026-12-01T13:50:37.956Z",
+      "query": "site:espn.com/nfl/boxscore Packers Rams November 2026 week 12 box score",
+      "returned": [
+        "ESPN NFL Pick'em - Picks (https://fantasy.espn.com/games/nfl-pickem-2026/picks?id=0cbb8fe0-a8bd-11f1-a52a-abdbce07edf5)",
+        "ESPN.com - NFL - Week 1 stats leaders (https://assets.espn.com/nfl/stats/week1.html)"
+      ],
+      "assessment": "Discovery search returned no verified Week 12 box. Retained as first attempt.",
+      "detailed_lookup": {
+        "start": "2026-12-01T13:51:18.270213+00:00",
+        "end": "2026-12-01T13:51:21.501805+00:00",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873079",
+        "status": "200",
+        "sha256": "547454f019056206cd7258bbaed88ef77856b9789d485f23d8390b7e1d34fccb",
+        "bytes": 591245
+      },
+      "box": "https://www.espn.com/nfl/boxscore/_/gameId/401873079"
+    },
+    "SEA-SF": {
+      "ids": [
+        "SF-NYG-01",
+        "SF-NYG-03",
+        "DAL-SEA-02",
+        "DAL-SEA-03"
+      ],
+      "request_utc": "2026-12-01T13:50:37.648Z",
+      "returned_utc": "2026-12-01T13:50:37.976Z",
+      "query": "site:espn.com/nfl/boxscore Seahawks 49ers November 2026 week 12 box score",
+      "returned": [
+        "ESPN - Serving Sports Fans. Anytime. Anywhere. (https://assets.espn.com/nfl/profiles/profile/4002.html)",
+        "ESPN - Serving Sports Fans. Anytime. Anywhere. (https://assets.espn.com/nfl/profiles/profile/4405.html)"
+      ],
+      "assessment": "Discovery search returned no verified Week 12 box. Retained as first attempt.",
+      "detailed_lookup": {
+        "start": "2026-12-01T13:51:18.283662+00:00",
+        "end": "2026-12-01T13:51:21.482500+00:00",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873091",
+        "status": "200",
+        "sha256": "36a95dcb80348ce8c26ffa2debe245524c6075def2c21159a4b484391c74d6b4",
+        "bytes": 656169
+      },
+      "box": "https://www.espn.com/nfl/boxscore/_/gameId/401873091"
+    },
+    "IND-NYG": {
+      "ids": [
+        "SF-NYG-02",
+        "SF-NYG-03"
+      ],
+      "request_utc": "2026-12-01T13:50:37.648Z",
+      "returned_utc": "2026-12-01T13:50:37.951Z",
+      "query": "site:espn.com/nfl/boxscore Colts Giants November 2026 week 12 box score",
+      "returned": [
+        "2026 Ranking & Projections - USAP - Past and Present - ESPN Fantasy Football (https://fantasy.espn.com/football/players/projections?leagueId=628236)",
+        "2026 Ranking & Projections - Weekend Warriors - ESPN Fantasy Football (https://fantasy.espn.com/football/players/projections?leagueId=275593425)"
+      ],
+      "assessment": "Discovery search returned no verified Week 12 box. Retained as first attempt.",
+      "detailed_lookup": {
+        "start": "2026-12-01T13:51:18.271667+00:00",
+        "end": "2026-12-01T13:51:21.549144+00:00",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873088",
+        "status": "200",
+        "sha256": "6d7f2af8a67c500ade620804c1a78a9195bbac06086818c310df0ecdf6652e04",
+        "bytes": 650545
+      },
+      "box": "https://www.espn.com/nfl/boxscore/_/gameId/401873088"
+    },
+    "LAC-NE": {
+      "ids": [
+        "LAC-TB-01",
+        "LAC-TB-03",
+        "BUF-NE-02",
+        "BUF-NE-03"
+      ],
+      "request_utc": "2026-12-01T13:50:37.648Z",
+      "returned_utc": "2026-12-01T13:50:38.053Z",
+      "query": "site:espn.com/nfl/boxscore Chargers Patriots November 2026 week 12 box score",
+      "returned": [
+        "ESPN.com - NFL New England Patriots Clubhouse (https://assets.espn.com/nfl/teamstats/nwe.html)",
+        "ESPN.com - NFL - Week 1 stats leaders (https://assets.espn.com/nfl/stats/week1.html)"
+      ],
+      "assessment": "Discovery search returned no verified Week 12 box. Retained as first attempt.",
+      "detailed_lookup": {
+        "start": "2026-12-01T13:51:18.279260+00:00",
+        "end": "2026-12-01T13:51:21.397138+00:00",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873093",
+        "status": "200",
+        "sha256": "b6b794de46b5548b57eb4d07951c71f2b798e3eb681090f4baa2c80a268db1eb",
+        "bytes": 654021
+      },
+      "box": "https://www.espn.com/nfl/boxscore/_/gameId/401873093"
+    },
+    "CAR-TB": {
+      "ids": [
+        "LAC-TB-02",
+        "LAC-TB-03",
+        "CAR-MIN-01",
+        "CAR-MIN-03"
+      ],
+      "request_utc": "2026-12-01T13:50:37.648Z",
+      "returned_utc": "2026-12-01T13:50:37.974Z",
+      "query": "site:espn.com/nfl/boxscore Panthers Buccaneers November 2026 week 12 box score",
+      "returned": [
+        "ESPN - Serving Sports Fans. Anytime. Anywhere. (https://assets.espn.com/nfl/profiles/profile/5309.html)",
+        "ESPN NFL Pick'em - Picks (https://fantasy.espn.com/games/nfl-pickem-2026/picks?id=6c99d250-a93f-11f1-8e00-a9c4cf535d36)"
+      ],
+      "assessment": "Discovery search returned no verified Week 12 box. Retained as first attempt.",
+      "detailed_lookup": {
+        "start": "2026-12-01T13:51:18.284746+00:00",
+        "end": "2026-12-01T13:51:21.548775+00:00",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873094",
+        "status": "200",
+        "sha256": "041e842c2bf39ec6223cae64f523aed7e5fbfb80296097583dfdd44835dacc02",
+        "bytes": 663001
+      },
+      "box": "https://www.espn.com/nfl/boxscore/_/gameId/401873094"
+    },
+    "ARI-WAS": {
+      "ids": [
+        "WAS-TEN-01",
+        "WAS-TEN-03",
+        "PHI-ARI-02",
+        "PHI-ARI-03"
+      ],
+      "request_utc": "2026-12-01T13:50:37.648Z",
+      "returned_utc": "2026-12-01T13:50:38.100Z",
+      "query": "site:espn.com/nfl/boxscore Cardinals Commanders November 2026 week 12 box score",
+      "returned": [
+        "2026 Ranking & Projections - ESPN Division - ESPN Fantasy Football (https://fantasy.espn.com/football/players/projections?leagueId=1363114)",
+        "2026 Ranking & Projections - The League - ESPN Fantasy Football (https://fantasy.espn.com/football/players/projections?leagueId=85333)"
+      ],
+      "assessment": "Discovery search returned no verified Week 12 box. Retained as first attempt.",
+      "detailed_lookup": {
+        "start": "2026-12-01T13:51:18.283321+00:00",
+        "end": "2026-12-01T13:51:21.529325+00:00",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873092",
+        "status": "200",
+        "sha256": "70f67cb88f4ef1610227f6d131c0594e9e4c0145cd0a815457e150937d5f700e",
+        "bytes": 648833
+      },
+      "box": "https://www.espn.com/nfl/boxscore/_/gameId/401873092"
+    },
+    "DAL-PHI": {
+      "ids": [
+        "PHI-ARI-01",
+        "PHI-ARI-03",
+        "DAL-SEA-01",
+        "DAL-SEA-03"
+      ],
+      "request_utc": "2026-12-01T13:50:37.648Z",
+      "returned_utc": "2026-12-01T13:50:37.926Z",
+      "query": "site:espn.com/nfl/boxscore Cowboys Eagles November 2026 week 12 box score",
+      "returned": [
+        "ESPN.com - NFL - Week 1 stats leaders (https://assets.espn.com/nfl/stats/week1.html)",
+        "2026 Ranking & Projections - ESPN Division - ESPN Fantasy Football (https://fantasy.espn.com/football/players/projections?leagueId=1363114)"
+      ],
+      "assessment": "Discovery search returned no verified Week 12 box. Retained as first attempt.",
+      "detailed_lookup": {
+        "start": "2026-12-01T13:51:18.270492+00:00",
+        "end": "2026-12-01T13:51:21.571277+00:00",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873080",
+        "status": "200",
+        "sha256": "57d92ee9d950f208bd55147b7952f6f8b63420f597a5055b14f259b545904fa5",
+        "bytes": 635343
+      },
+      "box": "https://www.espn.com/nfl/boxscore/_/gameId/401873080"
+    },
+    "MIA-NYJ": {
+      "ids": [
+        "MIA-DEN-01",
+        "MIA-DEN-03"
+      ],
+      "request_utc": "2026-12-01T13:50:37.648Z",
+      "returned_utc": "2026-12-01T13:50:38.059Z",
+      "query": "site:espn.com/nfl/boxscore Dolphins Jets November 2026 week 12 box score",
+      "returned": [
+        "2026 Ranking & Projections - League of Extraordinary Men! - ESPN Fantasy Football (https://fantasy.espn.com/football/players/projections?leagueId=869006)",
+        "2026 Ranking & Projections - National Goons League - ESPN Fantasy Football (https://fantasy.espn.com/football/players/projections?leagueId=1707014)"
+      ],
+      "assessment": "Discovery search returned no verified Week 12 box. Retained as first attempt.",
+      "detailed_lookup": {
+        "start": "2026-12-01T13:51:18.271999+00:00",
+        "end": "2026-12-01T13:51:21.624003+00:00",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873089",
+        "status": "200",
+        "sha256": "01dbc6c1797d6d81f5969ae811032e97c0cddc8f182921c71b91863ebe7d9b5d",
+        "bytes": 671429
+      },
+      "box": "https://www.espn.com/nfl/boxscore/_/gameId/401873089"
+    },
+    "DEN-PIT": {
+      "ids": [
+        "MIA-DEN-02",
+        "MIA-DEN-03",
+        "HOU-PIT-02",
+        "HOU-PIT-03"
+      ],
+      "request_utc": "2026-12-01T13:50:37.648Z",
+      "returned_utc": "2026-12-01T13:50:38.881Z",
+      "query": "site:espn.com/nfl/boxscore Broncos Steelers November 2026 week 12 box score",
+      "returned": [
+        "ESPN - Serving Sports Fans. Anytime. Anywhere. (https://assets.espn.com/nfl/profiles/profile/4536.html)",
+        "ESPN.com - NFL - Week 1 stats leaders (https://assets.espn.com/nfl/stats/week1.html)"
+      ],
+      "assessment": "Discovery search returned no verified Week 12 box. Retained as first attempt.",
+      "detailed_lookup": {
+        "start": "2026-12-01T13:51:18.270858+00:00",
+        "end": "2026-12-01T13:51:21.430557+00:00",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873083",
+        "status": "200",
+        "sha256": "73400c71c821d6e8dec59c46c1925b487cd03dce33f4f3d0f7362f590651f9f1",
+        "bytes": 583536
+      },
+      "box": "https://www.espn.com/nfl/boxscore/_/gameId/401873083"
+    },
+    "BUF-KC": {
+      "ids": [
+        "BUF-NE-01",
+        "BUF-NE-03"
+      ],
+      "request_utc": "2026-12-01T13:50:37.648Z",
+      "returned_utc": "2026-12-01T13:50:38.017Z",
+      "query": "site:espn.com/nfl/boxscore Bills Chiefs November 2026 week 12 box score",
+      "returned": [
+        "ESPN.com - NFL - Week 1 stats leaders (https://assets.espn.com/nfl/stats/week1.html)",
+        "2026 Ranking & Projections - Last minute PPR - ESPN Fantasy Football (https://fantasy.espn.com/football/players/projections?leagueId=2030484)"
+      ],
+      "assessment": "Discovery search returned no verified Week 12 box. Retained as first attempt.",
+      "detailed_lookup": {
+        "start": "2026-12-01T13:51:18.270699+00:00",
+        "end": "2026-12-01T13:51:21.378970+00:00",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873082",
+        "status": "200",
+        "sha256": "9dba73997c85c51688d4f50a9ae76a417e7f70abd65007c2d6134e4302f34f11",
+        "bytes": 573155
+      },
+      "box": "https://www.espn.com/nfl/boxscore/_/gameId/401873082"
+    },
+    "BAL-HOU": {
+      "ids": [
+        "HOU-PIT-01",
+        "HOU-PIT-03"
+      ],
+      "request_utc": "2026-12-01T13:50:37.648Z",
+      "returned_utc": "2026-12-01T13:50:37.986Z",
+      "query": "site:espn.com/nfl/boxscore Ravens Texans November 2026 week 12 box score",
+      "returned": [
+        "2026 Ranking & Projections - ESPN Division - ESPN Fantasy Football (https://fantasy.espn.com/football/players/projections?leagueId=1363114)",
+        "2026 Ranking & Projections - Gridiron Glory Rebooted - ESPN Fantasy Football (https://fantasy.espn.com/football/players/projections?leagueId=109523126)"
+      ],
+      "assessment": "Discovery search returned no verified Week 12 box. Retained as first attempt.",
+      "detailed_lookup": {
+        "start": "2026-12-01T13:51:18.276654+00:00",
+        "end": "2026-12-01T13:51:21.457847+00:00",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873085",
+        "status": "200",
+        "sha256": "33274bba0f125d49427b8d99d34a6fb99ab5f7fcc594cd74bcd433014a9fa7c3",
+        "bytes": 683968
+      },
+      "box": "https://www.espn.com/nfl/boxscore/_/gameId/401873085"
+    }
+  },
+  "follow_up_requests": [
+    {
+      "start": "2026-12-01T13:51:18.270213+00:00",
+      "end": "2026-12-01T13:51:21.501805+00:00",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873079",
+      "status": "200",
+      "sha256": "547454f019056206cd7258bbaed88ef77856b9789d485f23d8390b7e1d34fccb",
+      "bytes": 591245
+    },
+    {
+      "start": "2026-12-01T13:51:18.270492+00:00",
+      "end": "2026-12-01T13:51:21.571277+00:00",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873080",
+      "status": "200",
+      "sha256": "57d92ee9d950f208bd55147b7952f6f8b63420f597a5055b14f259b545904fa5",
+      "bytes": 635343
+    },
+    {
+      "start": "2026-12-01T13:51:18.270382+00:00",
+      "end": "2026-12-01T13:51:21.514808+00:00",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873081",
+      "status": "200",
+      "sha256": "09a22efa3eaac0001282dc0c0d649811098b5d37ee7984c951d947f38b030875",
+      "bytes": 643790
+    },
+    {
+      "start": "2026-12-01T13:51:18.270699+00:00",
+      "end": "2026-12-01T13:51:21.378970+00:00",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873082",
+      "status": "200",
+      "sha256": "9dba73997c85c51688d4f50a9ae76a417e7f70abd65007c2d6134e4302f34f11",
+      "bytes": 573155
+    },
+    {
+      "start": "2026-12-01T13:51:18.270858+00:00",
+      "end": "2026-12-01T13:51:21.430557+00:00",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873083",
+      "status": "200",
+      "sha256": "73400c71c821d6e8dec59c46c1925b487cd03dce33f4f3d0f7362f590651f9f1",
+      "bytes": 583536
+    },
+    {
+      "start": "2026-12-01T13:51:18.273934+00:00",
+      "end": "2026-12-01T13:51:21.571176+00:00",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873084",
+      "status": "200",
+      "sha256": "8cf2688d8ef1be8e04a0fa010f7bc4e28d42c207bc4dba9199d24276312049c7",
+      "bytes": 611401
+    },
+    {
+      "start": "2026-12-01T13:51:18.276654+00:00",
+      "end": "2026-12-01T13:51:21.457847+00:00",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873085",
+      "status": "200",
+      "sha256": "33274bba0f125d49427b8d99d34a6fb99ab5f7fcc594cd74bcd433014a9fa7c3",
+      "bytes": 683968
+    },
+    {
+      "start": "2026-12-01T13:51:18.283904+00:00",
+      "end": "2026-12-01T13:51:21.430099+00:00",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873086",
+      "status": "200",
+      "sha256": "c911481b143c25c00d4fd59a7040ee49d49f5f30612b5de5903d89bb51e1b1f9",
+      "bytes": 621745
+    },
+    {
+      "start": "2026-12-01T13:51:18.271524+00:00",
+      "end": "2026-12-01T13:51:21.631227+00:00",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873087",
+      "status": "200",
+      "sha256": "00262c3ca87a3f3c2b8bb80e5a56adee150159dc6001b6ae8356ee73d47518e7",
+      "bytes": 604623
+    },
+    {
+      "start": "2026-12-01T13:51:18.271667+00:00",
+      "end": "2026-12-01T13:51:21.549144+00:00",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873088",
+      "status": "200",
+      "sha256": "6d7f2af8a67c500ade620804c1a78a9195bbac06086818c310df0ecdf6652e04",
+      "bytes": 650545
+    },
+    {
+      "start": "2026-12-01T13:51:18.271999+00:00",
+      "end": "2026-12-01T13:51:21.624003+00:00",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873089",
+      "status": "200",
+      "sha256": "01dbc6c1797d6d81f5969ae811032e97c0cddc8f182921c71b91863ebe7d9b5d",
+      "bytes": 671429
+    },
+    {
+      "start": "2026-12-01T13:51:18.275929+00:00",
+      "end": "2026-12-01T13:51:21.416290+00:00",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873090",
+      "status": "200",
+      "sha256": "dab4862317d6e13dbe01bdef12af20f922a75d8f803e66df11b14d0951ef229b",
+      "bytes": 627945
+    },
+    {
+      "start": "2026-12-01T13:51:18.283662+00:00",
+      "end": "2026-12-01T13:51:21.482500+00:00",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873091",
+      "status": "200",
+      "sha256": "36a95dcb80348ce8c26ffa2debe245524c6075def2c21159a4b484391c74d6b4",
+      "bytes": 656169
+    },
+    {
+      "start": "2026-12-01T13:51:18.283321+00:00",
+      "end": "2026-12-01T13:51:21.529325+00:00",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873092",
+      "status": "200",
+      "sha256": "70f67cb88f4ef1610227f6d131c0594e9e4c0145cd0a815457e150937d5f700e",
+      "bytes": 648833
+    },
+    {
+      "start": "2026-12-01T13:51:18.279260+00:00",
+      "end": "2026-12-01T13:51:21.397138+00:00",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873093",
+      "status": "200",
+      "sha256": "b6b794de46b5548b57eb4d07951c71f2b798e3eb681090f4baa2c80a268db1eb",
+      "bytes": 654021
+    },
+    {
+      "start": "2026-12-01T13:51:18.284746+00:00",
+      "end": "2026-12-01T13:51:21.548775+00:00",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873094",
+      "status": "200",
+      "sha256": "041e842c2bf39ec6223cae64f523aed7e5fbfb80296097583dfdd44835dacc02",
+      "bytes": 663001
+    },
+    {
+      "start": "2026-12-01T13:51:14.005270+00:00",
+      "end": "2026-12-01T13:51:18.269351+00:00",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261125",
+      "status": "200",
+      "sha256": "e6c1e6f4a6582e826e7fbb8a92f156b196109b29ab6e7f1ea09c025d4ea3dffc",
+      "bytes": 13652
+    },
+    {
+      "start": "2026-12-01T13:51:14.005755+00:00",
+      "end": "2026-12-01T13:51:18.177519+00:00",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261126",
+      "status": "200",
+      "sha256": "435fb1300da42db6eb622c35088c146fbe9e6a81f396d4ab2812f36663a0e1b1",
+      "bytes": 30532
+    },
+    {
+      "start": "2026-12-01T13:51:14.006126+00:00",
+      "end": "2026-12-01T13:51:18.213009+00:00",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261127",
+      "status": "200",
+      "sha256": "f028c68e6e427fda24a028d50ed0b35a053233f4afd4d043e130670a7eb1ceb8",
+      "bytes": 13606
+    },
+    {
+      "start": "2026-12-01T13:51:14.006452+00:00",
+      "end": "2026-12-01T13:51:18.081977+00:00",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261129",
+      "status": "200",
+      "sha256": "d260a47b12171adc90222b18a4e16133dcd055449cd71fcbd430441c3496c8ad",
+      "bytes": 184276
+    },
+    {
+      "start": "2026-12-01T13:51:14.006740+00:00",
+      "end": "2026-12-01T13:51:18.213519+00:00",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261130",
+      "status": "200",
+      "sha256": "9d2c48bc0728ec319e544041c647a16696b46fbf86727913444e096e935db935",
+      "bytes": 23104
+    }
+  ]
+}
