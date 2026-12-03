@@ -2,6 +2,18 @@
 
 [All 32 teams](teams.md) · [Player questions](players.md) · [Research issue directory](../../research-directory.md)
 
+## Research desks
+
+These are browsing categories, not separate source-of-truth stores. Link to the original record rather than duplicating research or changing its cutoff.
+
+| Desk | Start here |
+| --- | --- |
+| Matchup previews | [Matchup-preview method](../../../.agents/skills/tiber-matchup-preview/SKILL.md) · [Game-study closeout](../../game-studies/README.md) · [Week 12 board #187](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/187) |
+| Player studies | [Player questions](players.md) |
+| Team and offensive ecosystem studies | [Team directory](teams.md) and team pages below |
+| Weekly research boards | Week links below |
+| Injury and availability | [Availability desk](availability/README.md) — practice reports, progression, designations, inactives and preview handoffs |
+
 ## Weeks
 
 [Week 11 intake and follow-up decisions](week-11.md) opens the current week. Earlier boards include [Week 3](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/24), [Week 7](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/64), [the post–Week 8 check-in](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/122) and [Week 9](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/99).
