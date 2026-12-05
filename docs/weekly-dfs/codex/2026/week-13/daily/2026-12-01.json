@@ -1,0 +1,419 @@
+{
+  "id": "2026-w13-2026-12-01-daily",
+  "date": "2026-12-01",
+  "recorded_at": "2026-12-01T11:57:01.984Z",
+  "recorded_at_toronto": "2026-12-01T06:57:01.984-05:00",
+  "time_precision": "millisecond",
+  "order": 2,
+  "label": "Tuesday · Codex revision",
+  "kind": "daily",
+  "status": "complete",
+  "season": 2026,
+  "week": 13,
+  "slate_date": "2026-12-06",
+  "slate_label": "Sunday main · 11 games · group 157298",
+  "platform": "DraftKings",
+  "salary_cap": 50000,
+  "salary_total": 49800,
+  "salary_remaining": 200,
+  "projected_total": null,
+  "projection": null,
+  "actual_total": null,
+  "frozen": false,
+  "official_pool_verified": true,
+  "picks": [
+    {
+      "slot": "QB",
+      "player": "Jared Goff",
+      "team": "DET",
+      "opponent": "ATL",
+      "home": false,
+      "position": "QB",
+      "official_id": "45153848",
+      "salary": 6100,
+      "game_info": "DET@ATL 12/06/2026 01:00PM ET",
+      "roster_eligibility": "QB",
+      "status_at_export": null,
+      "projected_points": null,
+      "actual_points": null,
+      "rationale": "Avoid depending on Shough’s throwing shoulder for $200; keep London on the other side of Goff’s game.",
+      "source_urls": [
+        "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+        "https://www.neworleanssaints.com/news/cincinnati-bengals-vs-new-orleans-saints-2026-week-12-game-notes",
+        "https://www.canalstreetchronicles.com/new-orleans-saints-injuries/118726/tyler-shoughs-shoulder-injury-under-evaluation-as-saints-await-answers"
+      ]
+    },
+    {
+      "slot": "RB",
+      "player": "Tony Pollard",
+      "team": "TEN",
+      "opponent": "WAS",
+      "home": true,
+      "position": "RB",
+      "official_id": "45153933",
+      "salary": 6500,
+      "game_info": "WAS@TEN 12/06/2026 01:00PM ET",
+      "roster_eligibility": "RB/FLEX",
+      "status_at_export": null,
+      "projected_points": null,
+      "actual_points": null,
+      "rationale": "20 carries and five receptions in a loss. The early-down role survived a deficit.",
+      "source_urls": [
+        "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+        "https://fantasydata.com/nfl/boxscore/19629-tennessee-titans-vs-jacksonville-jaguars-week-12-2026"
+      ]
+    },
+    {
+      "slot": "RB",
+      "player": "D'Andre Swift",
+      "team": "CHI",
+      "opponent": "JAX",
+      "home": true,
+      "position": "RB",
+      "official_id": "45153935",
+      "salary": 6400,
+      "game_info": "JAX@CHI 12/06/2026 01:00PM ET",
+      "roster_eligibility": "RB/FLEX",
+      "status_at_export": null,
+      "projected_points": null,
+      "actual_points": null,
+      "rationale": "Seven catches on eight targets add a receiving path; nine carries leave him vulnerable to a committee.",
+      "source_urls": [
+        "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+        "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2c16-4feb-11f1-abca-2c54536568a9.pdf"
+      ]
+    },
+    {
+      "slot": "WR",
+      "player": "Chris Olave",
+      "team": "NO",
+      "opponent": "GB",
+      "home": true,
+      "position": "WR",
+      "official_id": "45154177",
+      "salary": 7200,
+      "game_info": "GB@NO 12/06/2026 01:00PM ET",
+      "roster_eligibility": "WR/FLEX",
+      "status_at_export": null,
+      "projected_points": null,
+      "actual_points": null,
+      "rationale": "Keep Olave’s established receiving role independently of the QB stack; any QB change increases uncertainty.",
+      "source_urls": [
+        "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+        "https://static.www.nfl.com/image/upload/v1795986707/gamecenter/abbf3917-4feb-11f1-abca-2c54536568a9.pdf"
+      ]
+    },
+    {
+      "slot": "WR",
+      "player": "Drake London",
+      "team": "ATL",
+      "opponent": "DET",
+      "home": true,
+      "position": "WR",
+      "official_id": "45154187",
+      "salary": 6500,
+      "game_info": "DET@ATL 12/06/2026 01:00PM ET",
+      "roster_eligibility": "WR/FLEX",
+      "status_at_export": null,
+      "projected_points": null,
+      "actual_points": null,
+      "rationale": "Ten targets on just 21 Penix attempts. Volume can carry the pick even without a touchdown.",
+      "source_urls": [
+        "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+        "https://www.fsroundup.com/nfl/game/atlanta-falcons-at-minnesota-vikings-2026-11-29"
+      ]
+    },
+    {
+      "slot": "WR",
+      "player": "Jakobi Meyers",
+      "team": "JAX",
+      "opponent": "CHI",
+      "home": false,
+      "position": "WR",
+      "official_id": "45154201",
+      "salary": 5700,
+      "game_info": "JAX@CHI 12/06/2026 01:00PM ET",
+      "roster_eligibility": "WR/FLEX",
+      "status_at_export": null,
+      "projected_points": null,
+      "actual_points": null,
+      "rationale": "Eight targets with Washington out; Cameron also earned six, so do not assign all the openings to Meyers.",
+      "source_urls": [
+        "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+        "https://fantasydata.com/nfl/boxscore/19629-tennessee-titans-vs-jacksonville-jaguars-week-12-2026"
+      ]
+    },
+    {
+      "slot": "TE",
+      "player": "T.J. Hockenson",
+      "team": "MIN",
+      "opponent": "CAR",
+      "home": true,
+      "position": "TE",
+      "official_id": "45154601",
+      "salary": 4800,
+      "game_info": "CAR@MIN 12/06/2026 04:25PM ET",
+      "roster_eligibility": "TE/FLEX",
+      "status_at_export": null,
+      "projected_points": null,
+      "actual_points": null,
+      "rationale": "Five receptions on six targets. Pays for receiving work without requiring the previous touchdown to recur.",
+      "source_urls": [
+        "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+        "https://www.fsroundup.com/nfl/game/atlanta-falcons-at-minnesota-vikings-2026-11-29"
+      ]
+    },
+    {
+      "slot": "FLEX",
+      "player": "Chimere Dike",
+      "team": "TEN",
+      "opponent": "WAS",
+      "home": true,
+      "position": "WR",
+      "official_id": "45154263",
+      "salary": 4000,
+      "game_info": "WAS@TEN 12/06/2026 01:00PM ET",
+      "roster_eligibility": "WR/FLEX",
+      "status_at_export": null,
+      "projected_points": null,
+      "actual_points": null,
+      "rationale": "Eight targets and six receptions; only 27 receiving yards. Low-cost volume, weakest upside assumption.",
+      "source_urls": [
+        "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+        "https://fantasydata.com/nfl/boxscore/19629-tennessee-titans-vs-jacksonville-jaguars-week-12-2026"
+      ]
+    },
+    {
+      "slot": "DST",
+      "player": "Browns",
+      "team": "CLE",
+      "opponent": "CIN",
+      "home": true,
+      "position": "DST",
+      "official_id": "45154869",
+      "salary": 2600,
+      "game_info": "CIN@CLE 12/06/2026 01:00PM ET",
+      "roster_eligibility": "DST",
+      "status_at_export": null,
+      "projected_points": null,
+      "actual_points": null,
+      "rationale": "Home defense at $2,600 avoids opposing our offensive picks. Burrow’s Q label is a reason to monitor, not an assumption he will miss.",
+      "source_urls": [
+        "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298"
+      ]
+    }
+  ],
+  "summary": "Avoid depending on Shough’s throwing shoulder for $200; keep London on the other side of Goff’s game.",
+  "counterargument": "Shough returned and could be cleared. Goff has no Detroit receiver in this nine; rushing touchdowns can leave him behind even in a high-scoring game.",
+  "revisions": [
+    {
+      "slot": "QB",
+      "out": "Tyler Shough",
+      "in": "Jared Goff",
+      "salary_delta": 200,
+      "classification": "new_evidence",
+      "reason": "Avoid depending on Shough’s throwing shoulder for $200; keep London on the other side of Goff’s game."
+    }
+  ],
+  "classification": "new_evidence",
+  "previous_snapshot_id": "2026-w13-2026-11-30-codex-v1",
+  "previous_snapshot_reference": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1ae34792c73c1a92c104e90e772d5bfdfe9b07fb/docs/weekly-dfs/codex/2026/week-13/daily/2026-11-30.json",
+  "first_kickoff": "2026-12-06T18:00:00Z",
+  "freeze_before": "2026-12-06T17:30:00Z",
+  "slate_games": [
+    "DET@ATL 12/06/2026 01:00PM ET",
+    "SF@NYG 12/06/2026 01:00PM ET",
+    "CIN@CLE 12/06/2026 01:00PM ET",
+    "CAR@MIN 12/06/2026 04:25PM ET",
+    "BUF@NE 12/06/2026 04:25PM ET",
+    "LAC@TB 12/06/2026 01:00PM ET",
+    "MIA@DEN 12/06/2026 04:05PM ET",
+    "GB@NO 12/06/2026 01:00PM ET",
+    "JAX@CHI 12/06/2026 01:00PM ET",
+    "PHI@ARI 12/06/2026 04:05PM ET",
+    "WAS@TEN 12/06/2026 01:00PM ET"
+  ],
+  "salary_file": "docs/weekly-dfs/codex/2026/week-13/daily/2026-12-01-draftkings-157298.csv",
+  "pool_rows": 566,
+  "sources": [
+    {
+      "id": "s0",
+      "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+      "label": "Official salary CSV",
+      "scope": "Official salary CSV",
+      "retrieved_at": "2026-11-30T11:39:52.736Z",
+      "retrieved_at_toronto": "2026-11-30T06:39:52-05:00",
+      "retrieval_window": null,
+      "publication_at": null
+    },
+    {
+      "id": "s1",
+      "url": "https://www.draftkings.com/lobby/getcontests?sport=NFL",
+      "label": "Featured Sunday Classic group",
+      "scope": "Featured Sunday Classic group",
+      "retrieved_at": "2026-11-30T11:39:26.787Z",
+      "retrieved_at_toronto": "2026-11-30T06:39:26-05:00",
+      "retrieval_window": null,
+      "publication_at": null
+    },
+    {
+      "id": "s2",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+      "label": "NFL Sunday schedule",
+      "scope": "NFL Sunday schedule",
+      "retrieved_at": "2026-11-30T11:40:56.189Z",
+      "retrieved_at_toronto": "2026-11-30T06:40:56-05:00",
+      "retrieval_window": null,
+      "publication_at": null
+    },
+    {
+      "id": "s3",
+      "url": "https://www.draftkings.com/help/rules/nfl/classic",
+      "label": "Classic scoring/slots",
+      "scope": "Classic scoring/slots",
+      "retrieved_at": "2026-11-30T11:39:27.367Z",
+      "retrieved_at_toronto": "2026-11-30T06:39:27-05:00",
+      "retrieval_window": null,
+      "publication_at": null
+    },
+    {
+      "id": "s4",
+      "url": "https://dfsroto.win/projections",
+      "label": "Incomplete model; venue conflicts",
+      "scope": "Incomplete model; venue conflicts",
+      "retrieved_at": "2026-11-30T11:40:42.746Z",
+      "retrieved_at_toronto": "2026-11-30T06:40:42-05:00",
+      "retrieval_window": null,
+      "publication_at": null
+    },
+    {
+      "id": "s5",
+      "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=12",
+      "label": "Completed Sunday games and DK-format scoring",
+      "scope": "Completed Sunday games and DK-format scoring",
+      "retrieved_at": "2026-11-30T11:39:28.202Z",
+      "retrieved_at_toronto": "2026-11-30T06:39:28-05:00",
+      "retrieval_window": null,
+      "publication_at": null
+    },
+    {
+      "id": "s6",
+      "url": "https://fantasydata.com/nfl/boxscore/19629-tennessee-titans-vs-jacksonville-jaguars-week-12-2026",
+      "label": "Week 12 opportunity evidence",
+      "scope": "Week 12 opportunity evidence",
+      "retrieved_at": null,
+      "retrieved_at_toronto": null,
+      "retrieval_window": [
+        "2026-11-30T11:39:28.202Z",
+        "2026-11-30T11:41:50.047Z"
+      ],
+      "publication_at": null
+    },
+    {
+      "id": "s7",
+      "url": "https://www.fsroundup.com/nfl/game/atlanta-falcons-at-minnesota-vikings-2026-11-29",
+      "label": "Week 12 opportunity evidence",
+      "scope": "Week 12 opportunity evidence",
+      "retrieved_at": null,
+      "retrieved_at_toronto": null,
+      "retrieval_window": [
+        "2026-11-30T11:39:28.202Z",
+        "2026-11-30T11:41:50.047Z"
+      ],
+      "publication_at": null
+    },
+    {
+      "id": "s8",
+      "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2c16-4feb-11f1-abca-2c54536568a9.pdf",
+      "label": "Week 12 opportunity evidence",
+      "scope": "Week 12 opportunity evidence",
+      "retrieved_at": null,
+      "retrieved_at_toronto": null,
+      "retrieval_window": [
+        "2026-11-30T11:39:28.202Z",
+        "2026-11-30T11:41:50.047Z"
+      ],
+      "publication_at": null
+    },
+    {
+      "id": "s9",
+      "url": "https://static.www.nfl.com/image/upload/v1795986707/gamecenter/abbf3917-4feb-11f1-abca-2c54536568a9.pdf",
+      "label": "Week 12 opportunity evidence",
+      "scope": "Week 12 opportunity evidence",
+      "retrieved_at": null,
+      "retrieved_at_toronto": null,
+      "retrieval_window": [
+        "2026-11-30T11:39:28.202Z",
+        "2026-11-30T11:41:50.047Z"
+      ],
+      "publication_at": null
+    },
+    {
+      "id": "t0",
+      "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+      "label": "Tuesday DK group CSV",
+      "publication_at": null,
+      "retrieval_window": "2026-12-01T11:54:42Z/2026-12-01T11:57:01.984Z",
+      "retrieval_window_toronto": "2026-12-01T06:54:42-05:00/2026-12-01T06:57:01.984-05:00"
+    },
+    {
+      "id": "t1",
+      "url": "https://www.neworleanssaints.com/news/cincinnati-bengals-vs-new-orleans-saints-2026-week-12-game-notes",
+      "label": "Saints game notes",
+      "publication_at": "2026-11-29 23:51 displayed",
+      "retrieval_window": "2026-12-01T11:54:42Z/2026-12-01T11:57:01.984Z",
+      "retrieval_window_toronto": "2026-12-01T06:54:42-05:00/2026-12-01T06:57:01.984-05:00"
+    },
+    {
+      "id": "t2",
+      "url": "https://www.canalstreetchronicles.com/new-orleans-saints-injuries/118726/tyler-shoughs-shoulder-injury-under-evaluation-as-saints-await-answers",
+      "label": "Monday evaluation",
+      "publication_at": "2026-11-30T23:04Z",
+      "retrieval_window": "2026-12-01T11:54:42Z/2026-12-01T11:57:01.984Z",
+      "retrieval_window_toronto": "2026-12-01T06:54:42-05:00/2026-12-01T06:57:01.984-05:00"
+    },
+    {
+      "id": "t3",
+      "url": "https://static.www.nfl.com/image/upload/v1796098942/gamecenter/abdfe629-4feb-11f1-abca-2c54536568a9.pdf",
+      "label": "CAR at TB full gamebook",
+      "publication_at": null,
+      "retrieval_window": "2026-12-01T11:54:42Z/2026-12-01T11:57:01.984Z",
+      "retrieval_window_toronto": "2026-12-01T06:54:42-05:00/2026-12-01T06:57:01.984-05:00"
+    },
+    {
+      "id": "t4",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+      "label": "NFL Week 13 schedule",
+      "publication_at": null,
+      "retrieval_window": "2026-12-01T11:54:42Z/2026-12-01T11:57:01.984Z",
+      "retrieval_window_toronto": "2026-12-01T06:54:42-05:00/2026-12-01T06:57:01.984-05:00"
+    },
+    {
+      "id": "t5",
+      "url": "https://www.draftkings.com/help/rules/nfl/classic",
+      "label": "DK Classic rules",
+      "publication_at": null,
+      "retrieval_window": "2026-12-01T11:54:42Z/2026-12-01T11:57:01.984Z",
+      "retrieval_window_toronto": "2026-12-01T06:54:42-05:00/2026-12-01T06:57:01.984-05:00"
+    },
+    {
+      "id": "t6",
+      "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=12",
+      "label": "Week 12 check; request also resolved to a Week 13 view; no correction adopted",
+      "publication_at": "2026-11-30 10:31 ET on Week 12 view",
+      "retrieval_window": "2026-12-01T11:54:42Z/2026-12-01T11:57:01.984Z",
+      "retrieval_window_toronto": "2026-12-01T06:54:42-05:00/2026-12-01T06:57:01.984-05:00"
+    }
+  ],
+  "alternatives": [
+    "Coker costs $1,400 more than Dike. Coker + Waller for Dike + Hockenson costs $100 net ($49,900), but concentrates two Carolina pass catchers and gives up Hockenson’s six-target role for Waller’s three targets."
+  ],
+  "triggers": [
+    "Normal Shough practice and an affirmative availability update reopen Shough–Olave.",
+    "Regular routes for Coker and Waller or a diminished Tennessee role for Dike reopen the two-slot alternative."
+  ],
+  "source_conflict": "DraftKings Q on Shough is not a Sunday designation. No coherent verified external projection used.",
+  "exposure": "Claude’s independent v1 including Goff inspected after Monday Codex v1. No verified Neon questions or joint revision.",
+  "origin": "agent_chosen",
+  "runtime": "Codex gpt-6.2-astra; GitHub, Firecrawl and search. League MCP withholds ROP/TTS; no qualified retained output used."
+}

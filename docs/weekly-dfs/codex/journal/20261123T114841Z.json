@@ -1,0 +1,525 @@
+{
+  "schema_version": "tiber-dfs-journal/v1",
+  "entries": [
+    {
+      "id": "2026-w11-outcomes-20261123T114841Z",
+      "snapshot_ids": [
+        "2026-w11-2026-11-16-daily",
+        "2026-w11-2026-11-17-daily",
+        "2026-w11-editor-integration-20261117T163504Z",
+        "2026-w11-2026-11-18-daily",
+        "2026-w11-2026-11-19-daily",
+        "2026-w11-2026-11-20-daily",
+        "2026-w11-2026-11-21-daily",
+        "2026-w11-2026-11-22-daily",
+        "2026-w11-final-20261122T155944Z"
+      ],
+      "kind": "outcome_review",
+      "recorded_at": "2026-11-23T11:48:41Z",
+      "recorded_at_toronto": "2026-11-23T06:48:41-05:00",
+      "research_at": "2026-11-23T11:46:10Z",
+      "origin": "agent_chosen",
+      "origin_note": "Measured retained pregame expectations; no operator override at freeze.",
+      "title": "Week 11: Johnson's workload held; two receiver roles fell short",
+      "question": "Did the role assumptions survive and did the edits help?",
+      "why_it_matters": "A correct final edit need not improve the team over its first draft.",
+      "findings": [
+        "Shared final 145.60; first Codex 147.70 (−2.10); Claude v1 123.20; projection-only unavailable at cutoff. The frozen nine’s 147.6 estimate is not a baseline lineup.",
+        "The Pollard challenge and TE funding led to +10.10 and +9.20 on Claude’s branch. Tyson for Flournoy −0.10. The later availability-driven Johnson switch +3.20. Positional substitutions are not independent causal effects of Grok.",
+        "Operator seat absent; no final override or S4 comparison; process relay only at freeze.",
+        "Both v1s, Grok questions, substantive replies/exchange and jointly endorsed exact freeze completed.",
+        "Johnson led even with Ott back; Williams also scored twice. The final beat P-2 but did not beat the first Codex team. Dike beat Ayomanor by 7.60 as an unselected comparison, not a scored revision."
+      ],
+      "interpretation": "Johnson’s result relied on workload plus a bonus. The three-target Ayomanor result and two-target Tyson result cut against the retained receiving cases.",
+      "alternatives": [
+        "P-2 with Williams scored 142.40. The two starting drafts, Claude P-1 and every daily are compared in the review."
+      ],
+      "uncertainty": [
+        "Provisional public reconstruction; no complete prefreeze projection-only baseline. A health explanation for Tyson's reduced targets is unassessable."
+      ],
+      "lineup_effect": "No pregame record changed. Final 145.60 vs Codex v1 147.70 and Claude v1 123.20.",
+      "change_triggers": [
+        "Append only for verified stat corrections or newly qualified participation evidence."
+      ],
+      "carry_forward": [
+        "Distinguish carries and targets from touchdown outcomes. Recheck competing receiver shares after injured teammates return."
+      ],
+      "sources": [
+        {
+          "id": "dk",
+          "label": "DraftKings NFL Classic",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "retrieved_at": "2026-11-23T11:42:11Z",
+          "retrieved_at_toronto": "2026-11-23T06:42:11-05:00",
+          "publication_at": null,
+          "scope": "Scoring rules and PA exceptions"
+        },
+        {
+          "id": "wk11",
+          "label": "NFL Week 11",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-11",
+          "retrieved_at": "2026-11-23T11:42:03Z",
+          "retrieved_at_toronto": "2026-11-23T06:42:03-05:00",
+          "publication_at": null,
+          "scope": "All ten Sunday main games final; MNF excluded"
+        },
+        {
+          "id": "MIA @ BUF",
+          "label": "ESPN final box and drives: MIA @ BUF",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873070",
+          "retrieved_at": "2026-11-23T11:42:53Z",
+          "retrieved_at_toronto": "2026-11-23T06:42:53-05:00",
+          "publication_at": null,
+          "scope": "Player categories, turnovers, sacks, scoring plays and conversions."
+        },
+        {
+          "id": "TEN @ DAL",
+          "label": "ESPN final box and drives: TEN @ DAL",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873073",
+          "retrieved_at": "2026-11-23T11:42:53Z",
+          "retrieved_at_toronto": "2026-11-23T06:42:53-05:00",
+          "publication_at": null,
+          "scope": "Player categories, turnovers, sacks, scoring plays and conversions."
+        },
+        {
+          "id": "ARI @ KC",
+          "label": "ESPN final box and drives: ARI @ KC",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873067",
+          "retrieved_at": "2026-11-23T11:42:53Z",
+          "retrieved_at_toronto": "2026-11-23T06:42:53-05:00",
+          "publication_at": null,
+          "scope": "Player categories, turnovers, sacks, scoring plays and conversions."
+        },
+        {
+          "id": "NO @ CHI",
+          "label": "ESPN final box and drives: NO @ CHI",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873071",
+          "retrieved_at": "2026-11-23T11:42:53Z",
+          "retrieved_at_toronto": "2026-11-23T06:42:53-05:00",
+          "publication_at": null,
+          "scope": "Player categories, turnovers, sacks, scoring plays and conversions."
+        },
+        {
+          "id": "TB @ DET",
+          "label": "ESPN final box and drives: TB @ DET",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873072",
+          "retrieved_at": "2026-11-23T11:42:53Z",
+          "retrieved_at_toronto": "2026-11-23T06:42:53-05:00",
+          "publication_at": null,
+          "scope": "Player categories, turnovers, sacks, scoring plays and conversions."
+        },
+        {
+          "id": "JAX @ NYG",
+          "label": "ESPN final box and drives: JAX @ NYG",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873069",
+          "retrieved_at": "2026-11-23T11:42:53Z",
+          "retrieved_at_toronto": "2026-11-23T06:42:53-05:00",
+          "publication_at": null,
+          "scope": "Player categories, turnovers, sacks, scoring plays and conversions."
+        },
+        {
+          "id": "PIT @ PHI",
+          "label": "ESPN final box and drives: PIT @ PHI",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873076",
+          "retrieved_at": "2026-11-23T11:42:53Z",
+          "retrieved_at_toronto": "2026-11-23T06:42:53-05:00",
+          "publication_at": null,
+          "scope": "Player categories, turnovers, sacks, scoring plays and conversions."
+        },
+        {
+          "id": "kin",
+          "label": "Bills game-day inactives",
+          "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-vs-dolphins-week-11",
+          "retrieved_at": "2026-11-23T11:44:06Z",
+          "retrieved_at_toronto": "2026-11-23T06:44:06-05:00",
+          "publication_at": "2026-11-22T16:32:00Z",
+          "scope": "Kincaid inactive; later than lineup freeze"
+        },
+        {
+          "id": "ten-book",
+          "label": "NFL official TEN–DAL gamebook",
+          "url": "https://static.www.nfl.com/image/upload/v1795381834/gamecenter/ab99929a-4feb-11f1-abca-2c54536568a9.pdf",
+          "retrieved_at": "2026-11-23T11:44:28Z",
+          "retrieved_at_toronto": "2026-11-23T06:44:28-05:00",
+          "publication_at": null,
+          "scope": "Receiver opportunity check."
+        }
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w11-2026-11-16-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/c67168056d021d188863cd30bc06a35f1188a097/docs/weekly-dfs/codex/2026/week-11/daily/2026-11-16.md"
+        },
+        {
+          "snapshot_id": "2026-w11-2026-11-17-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/078ea5e002f3eeb5fe15197fdd562b3f4f5d6906/docs/weekly-dfs/codex/2026/week-11/daily/2026-11-17.md"
+        },
+        {
+          "snapshot_id": "2026-w11-editor-integration-20261117T163504Z",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/82a53202ef5d8fdffb1c06112d8e6c5e360c273a/docs/weekly-dfs/codex/2026/week-11/daily/20261117T163504Z-editor-integration.md"
+        },
+        {
+          "snapshot_id": "2026-w11-2026-11-18-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/cda901f8217aa0a94beb1010d69ef696d1fb194c/docs/weekly-dfs/codex/2026/week-11/daily/2026-11-18.md"
+        },
+        {
+          "snapshot_id": "2026-w11-2026-11-19-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/c940a79221091fa83515dca3549a85a187275d85/docs/weekly-dfs/codex/2026/week-11/daily/2026-11-19.md"
+        },
+        {
+          "snapshot_id": "2026-w11-2026-11-20-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/94c97fa2fed2099cb39126e1c237a192b5e1a362/docs/weekly-dfs/codex/2026/week-11/daily/2026-11-20.md"
+        },
+        {
+          "snapshot_id": "2026-w11-2026-11-21-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/f499e8a4e1cab3371e29489382b9b4ad964eb90e/docs/weekly-dfs/codex/2026/week-11/daily/2026-11-21.md"
+        },
+        {
+          "snapshot_id": "2026-w11-2026-11-22-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/2f705fbb8766a245c56734be4a22f29fc8575367/docs/weekly-dfs/codex/2026/week-11/daily/2026-11-22.md"
+        },
+        {
+          "snapshot_id": "2026-w11-final-20261122T155944Z",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/5d70c9c75568f3bccb235d944d5f3d00c4a11d54/docs/weekly-dfs/codex/2026/week-11/freeze/20261122T155944Z.json"
+        }
+      ],
+      "review_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/50236f5b4649c1a5c7e00120774a7287fa857b57/docs/weekly-dfs/codex/2026/week-11/reviews/20261123T114610Z.json",
+      "outcomes": [
+        {
+          "id": "review-2026-w11-pickens-role-1117",
+          "expectation_id": "2026-w11-pickens-role-1117",
+          "expectation": "Working expectation: a substantial Dallas receiving role; no expectation of repeating three touchdowns.",
+          "bound_at_freeze": true,
+          "opportunity_assessment": "supported: Ten targets, 7/102, one receiving TD plus six rushing yards.",
+          "conditions_assessment": "Lamb also drew 12 targets.",
+          "score_explanation": "Ten targets, 7/102, one receiving TD plus six rushing yards.",
+          "cutoff_judgment": "The role call held without requiring a touchdown repeat.",
+          "status": "provisional",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873073"
+          ]
+        },
+        {
+          "id": "review-2026-w11-tyson-role-1117",
+          "expectation_id": "2026-w11-tyson-role-1117",
+          "expectation": "Working expectation: continued meaningful receiving involvement, without a 13-target floor.",
+          "bound_at_freeze": true,
+          "opportunity_assessment": "contradicted: Two targets; one catch for six and four rush yards.",
+          "conditions_assessment": "Olave drew 15 targets. Trailing did not ensure a second receiver workload.",
+          "score_explanation": "Two targets; one catch for six and four rush yards.",
+          "cutoff_judgment": "The prior 13 targets were relevant but one game was too weak to establish a stable share.",
+          "status": "provisional",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873071"
+          ]
+        },
+        {
+          "id": "review-2026-w11-ayomanor-condition-20261117T163712Z",
+          "expectation_id": "2026-w11-ayomanor-condition-20261117T163712Z",
+          "expectation": "Working selection requires meaningful receiving involvement despite possible Tate/Robinson returns; no guaranteed ten-target workload.",
+          "bound_at_freeze": true,
+          "opportunity_assessment": "contradicted: Three targets, three catches for 27; Dike 7 targets and Tate 5.",
+          "conditions_assessment": "Tate played. Receiver routes not measured in this audit.",
+          "score_explanation": "Three targets, three catches for 27; Dike 7 targets and Tate 5.",
+          "cutoff_judgment": "Pregame route lead made a hold defensible; the return risk explicitly flagged proved material.",
+          "status": "provisional",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873073"
+          ]
+        },
+        {
+          "id": "review-2026-w11-pit-pressure-condition-20261117T163712Z",
+          "expectation_id": "2026-w11-pit-pressure-condition-20261117T163712Z",
+          "expectation": "Working case relies on pressuring an Eagles offense with observed protection difficulty, not on a shutout or a specified sack count.",
+          "bound_at_freeze": true,
+          "opportunity_assessment": "supported: Milton took three sacks and Philadelphia lost one fumble.",
+          "conditions_assessment": "19 chargeable points; no defensive score. Counts only, not a pressure rate.",
+          "score_explanation": "Milton took three sacks and Philadelphia lost one fumble.",
+          "cutoff_judgment": "Pregame pressure case had observable support; Dallas DST also scored 6.",
+          "status": "provisional",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873076"
+          ]
+        },
+        {
+          "id": "review-2026-w11-cook-rushing-role-20261117T163712Z",
+          "expectation_id": "2026-w11-cook-rushing-role-20261117T163712Z",
+          "expectation": "Working expectation is continued rushing leadership; receiving and late-game work are not assumed secure.",
+          "bound_at_freeze": true,
+          "opportunity_assessment": "supported: 22 carries for 89 and a TD; two catches for three.",
+          "conditions_assessment": "Ty Johnson had eight targets; receiving was never the primary premise.",
+          "score_explanation": "22 carries for 89 and a TD; two catches for three.",
+          "cutoff_judgment": "Rushing leadership held without an inflated receiving floor.",
+          "status": "provisional",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873070"
+          ]
+        },
+        {
+          "id": "review-2026-w11-tyson-health-role-20261119T111008Z",
+          "expectation_id": "2026-w11-tyson-health-role-20261119T111008Z",
+          "expectation": "The provisional hold assumes the chest limitation will not materially restrict the passing-down opportunity underlying the selection; being active alone will not establish that this condition held.",
+          "bound_at_freeze": true,
+          "opportunity_assessment": "unassessable: Receiving usage fell. The box cannot isolate the effect of his chest condition.",
+          "conditions_assessment": "Participation alone cannot establish whether health, rotation or coverage caused the change.",
+          "score_explanation": "Receiving usage fell. The box cannot isolate the effect of his chest condition.",
+          "cutoff_judgment": "Reasonable conditional hold; the specific health explanation is unproven.",
+          "status": "unassessable",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873071"
+          ]
+        },
+        {
+          "id": "review-2026-w11-johnson-lead-role-20261121T110954Z",
+          "expectation_id": "2026-w11-johnson-lead-role-20261121T110954Z",
+          "expectation": "With Walker OUT, Johnson is selected for meaningful lead rushing/receiving opportunity if active; no exclusive backfield or repeated scoring efficiency assumed.",
+          "bound_at_freeze": true,
+          "opportunity_assessment": "supported: 23 carries for 105 and a TD; caught all four targets for 38. Ott carried five times for 12.",
+          "conditions_assessment": "Ott participated; Johnson still led. The 100-yard rushing bonus and TD are scoring effects.",
+          "score_explanation": "23 carries for 105 and a TD; caught all four targets for 38. Ott carried five times for 12.",
+          "cutoff_judgment": "Walker out supported extra work, but a Week 10 repeat was not assumed.",
+          "status": "provisional",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873067"
+          ]
+        },
+        {
+          "id": "review-2026-w11-johnson-condition-1117",
+          "expectation_id": "2026-w11-johnson-condition-1117",
+          "expectation": "Lead-workload rationale is conditional on Week11 backfield availability; it is not established if Walker or Ott returns to a substantial role.",
+          "bound_at_freeze": false,
+          "opportunity_assessment": "supported: Ott returned for five carries; Johnson retained 23.",
+          "conditions_assessment": "The early draft condition was superseded by the Saturday lead-role expectation.",
+          "score_explanation": "Ott returned for five carries; Johnson retained 23.",
+          "cutoff_judgment": "Credit the conditional call, not knowledge of the eventual split.",
+          "status": "provisional",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873067"
+          ]
+        },
+        {
+          "id": "review-2026-w11-freiermuth-risk-1117",
+          "expectation_id": "2026-w11-freiermuth-risk-1117",
+          "expectation": "The FLEX choice relies on receiving participation continuing; current evidence supports a limited role rather than a high-volume expectation.",
+          "bound_at_freeze": false,
+          "opportunity_assessment": "supported: Five targets, five catches for 39, plus one rush for one.",
+          "conditions_assessment": "Limited volume, no touchdown.",
+          "score_explanation": "Five targets, five catches for 39, plus one rush for one.",
+          "cutoff_judgment": "Original v1 role was modest and produced 9.0.",
+          "status": "provisional",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873076"
+          ]
+        },
+        {
+          "id": "review-2026-w11-williams-run-role-20261117T163712Z",
+          "expectation_id": "2026-w11-williams-run-role-20261117T163712Z",
+          "expectation": "Working expectation: remains Dallas's leading rushing option; no promise of a touchdown or receiving floor.",
+          "bound_at_freeze": false,
+          "opportunity_assessment": "supported: Williams led Dallas with 18 carries, 67 yards, and three catches for 24.",
+          "conditions_assessment": "One rushing and one receiving TD produced 12 of 24.1 points.",
+          "score_explanation": "Williams led Dallas with 18 carries, 67 yards, and three catches for 24.",
+          "cutoff_judgment": "P-2 rushing rationale survived even though the eventual replacement scored higher.",
+          "status": "provisional",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873073"
+          ]
+        }
+      ],
+      "expectations": []
+    },
+    {
+      "id": "2026-w12-role-board-20261123T114738Z",
+      "snapshot_ids": [
+        "2026-w12-2026-11-23-codex-v1"
+      ],
+      "kind": "scheduled_research",
+      "recorded_at": "2026-11-23T11:48:41Z",
+      "recorded_at_toronto": "2026-11-23T06:48:41-05:00",
+      "research_at": "2026-11-23T11:47:38Z",
+      "origin": "mixed",
+      "origin_note": "Public Baltimore role investigation was prompted in part by operator attention; selections and valuation are Codex's. No player-specific selection directive or override.",
+      "title": "Week 12: buy targets or the highlight?",
+      "question": "Which receiving roles are supported at Monday’s prices?",
+      "why_it_matters": "Holiday exclusions remove most of the former lineup; this week has a different pool.",
+      "findings": [
+        "Flowers 11 targets, Bateman six; Baltimore confirms the 52-yard score was a trick play.",
+        "Olave had 15 targets, Tyson two. Dike drew seven with Tate active; Ayomanor drew three.",
+        "DraftKings lists 472 unique IDs for the nine Sunday afternoon fixtures."
+      ],
+      "interpretation": "Prefer Flowers and Olave for observed opportunities. Dike is a cheaper, more fragile role test.",
+      "alternatives": [
+        "Bateman had six targets and two catches; his 52-yard score explains most of his 67 yards. Prefer Flowers despite the premium.",
+        "Washington $7,000 drew 17 targets; swapping for Meyers alone costs $2,500 with no cap space.",
+        "Tyson $5,200 frees $1,700 vs Olave but Sunday's 2 vs 15 targets reverse the previous volume thesis.",
+        "Ayomanor $4,200 costs $500 more than Dike. A better role would require funding a second change."
+      ],
+      "uncertainty": [
+        "A Jacksonville lead can take Pollard off the field without supporting a second Titans receiver. Tennessee has $10,200 in Pollard/Dike despite a weak passing floor; all three TEN–JAX picks commit $14,700. A one-game target lead can reverse.",
+        "The first Week 12 practice reports and starting conditions are not yet established in this packet."
+      ],
+      "lineup_effect": "First complete Codex draft for a new slate. Brissett–Flowers and McBride prioritize targets; three TEN–JAX spots depend on different roles in the same game. $50,000 used; no spare salary.",
+      "change_triggers": [
+        "Recheck Tennessee receiver routes and Pollard passing-down use, Baltimore QB status, Giants backfield health and Arizona QB/TE usage with the first Week 12 participation reports.",
+        "Recheck official group and salary bytes for platform changes. No game-day eligibility is certified."
+      ],
+      "carry_forward": [
+        "Will Dike keep routes and targets with Tate active? Will Pollard stay involved if trailing? Does Baltimore continue to target Flowers when the play design changes?"
+      ],
+      "sources": [
+        {
+          "id": "dklist",
+          "label": "DraftKings NFL lobby",
+          "url": "https://www.draftkings.com/lobby/getcontests?sport=NFL",
+          "retrieved_at": "2026-11-23T11:42:34Z",
+          "retrieved_at_toronto": "2026-11-23T06:42:34-05:00",
+          "publication_at": null,
+          "scope": "Featured nine-game Classic, draft group 157066, contest type 21."
+        },
+        {
+          "id": "salaries",
+          "label": "Official DraftKings CSV",
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+          "retrieved_at": "2026-11-23T11:42:53Z",
+          "retrieved_at_toronto": "2026-11-23T06:42:53-05:00",
+          "publication_at": null,
+          "scope": "All 472 unique IDs and nine game labels in the downloaded text."
+        },
+        {
+          "id": "wk12",
+          "label": "NFL schedule",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-12",
+          "retrieved_at": "2026-11-23T11:42:12Z",
+          "retrieved_at_toronto": "2026-11-23T06:42:12-05:00",
+          "publication_at": null,
+          "scope": "Cross-check Sunday windows; Wednesday, Thanksgiving, Friday, SNF and MNF excluded."
+        },
+        {
+          "id": "dk",
+          "label": "DraftKings NFL Classic",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "retrieved_at": "2026-11-23T11:42:11Z",
+          "retrieved_at_toronto": "2026-11-23T06:42:11-05:00",
+          "publication_at": null,
+          "scope": "Slots, cap and scoring including bonuses and DST."
+        },
+        {
+          "id": "BAL @ CAR",
+          "label": "Week 11 box: BAL @ CAR",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873068",
+          "retrieved_at": "2026-11-23T11:42:53Z",
+          "retrieved_at_toronto": "2026-11-23T06:42:53-05:00",
+          "publication_at": null,
+          "scope": "Opportunity evidence, not a Week 12 projection."
+        },
+        {
+          "id": "TEN @ DAL",
+          "label": "Week 11 box: TEN @ DAL",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873073",
+          "retrieved_at": "2026-11-23T11:42:53Z",
+          "retrieved_at_toronto": "2026-11-23T06:42:53-05:00",
+          "publication_at": null,
+          "scope": "Opportunity evidence, not a Week 12 projection."
+        },
+        {
+          "id": "NO @ CHI",
+          "label": "Week 11 box: NO @ CHI",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873071",
+          "retrieved_at": "2026-11-23T11:42:53Z",
+          "retrieved_at_toronto": "2026-11-23T06:42:53-05:00",
+          "publication_at": null,
+          "scope": "Opportunity evidence, not a Week 12 projection."
+        },
+        {
+          "id": "ARI @ KC",
+          "label": "Week 11 box: ARI @ KC",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873067",
+          "retrieved_at": "2026-11-23T11:42:53Z",
+          "retrieved_at_toronto": "2026-11-23T06:42:53-05:00",
+          "publication_at": null,
+          "scope": "Opportunity evidence, not a Week 12 projection."
+        },
+        {
+          "id": "JAX @ NYG",
+          "label": "Week 11 box: JAX @ NYG",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873069",
+          "retrieved_at": "2026-11-23T11:42:53Z",
+          "retrieved_at_toronto": "2026-11-23T06:42:53-05:00",
+          "publication_at": null,
+          "scope": "Opportunity evidence, not a Week 12 projection."
+        },
+        {
+          "id": "balnews",
+          "label": "Baltimore game recap",
+          "url": "https://www.baltimoreravens.com/news/game-recap-ravens-panthers-back-and-forth-week-11-nfl",
+          "retrieved_at": "2026-11-23T11:44:19Z",
+          "retrieved_at_toronto": "2026-11-23T06:44:19-05:00",
+          "publication_at": "2026-11-22T23:25:00Z",
+          "scope": "Passing volume, split by half, late interception and 52-yard Bateman play."
+        },
+        {
+          "id": "balIR",
+          "label": "Ravens roster news",
+          "url": "https://www.baltimoreravens.com/news/lamar-jackson-tyler-huntley-injured-reserve-austin-reed-adisa-isaac-jake-moody",
+          "retrieved_at": "2026-11-23T11:44:19Z",
+          "retrieved_at_toronto": "2026-11-23T06:44:19-05:00",
+          "publication_at": "2026-11-05T21:35:00Z",
+          "scope": "Jackson/Huntley IR context; not a Week 12 starting declaration."
+        },
+        {
+          "id": "gi",
+          "label": "Giants game-day report",
+          "url": "https://www.giants.com/news/inactives-who-s-in-who-s-out-for-giants-vs-jaguars",
+          "retrieved_at": "2026-11-23T11:44:06Z",
+          "retrieved_at_toronto": "2026-11-23T06:44:06-05:00",
+          "publication_at": "2026-11-22T19:55:00Z",
+          "scope": "Skattebo previous hamstring practice status; not a Week 12 clearance."
+        },
+        {
+          "id": "projection",
+          "label": "dfsroto projection table",
+          "url": "https://dfsroto.win/projections",
+          "retrieved_at": "2026-11-23T11:45:05Z",
+          "retrieved_at_toronto": "2026-11-23T06:45:05-05:00",
+          "publication_at": null,
+          "scope": "Provider updated November 23; intra-day publication time unavailable."
+        }
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w12-2026-11-23-codex-v1",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a55d419cb8dd6e2d36f5bcaaa48e440f8a53503e/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-23.json"
+        }
+      ],
+      "expectations": [
+        {
+          "id": "2026-w12-flowers-20261123T114841Z",
+          "subject": "Zay Flowers",
+          "statement": "A meaningful share of Baltimore’s pass volume, conditional on the current QB context.",
+          "support": "11 targets on 37 Brissett attempts; 8/97.",
+          "uncertainty": "Targets may condense elsewhere or attempts fall.",
+          "challenge": "Another receiver takes priority or QB changes.",
+          "observe": "Routes and targets relative to Baltimore receivers.",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873068"
+          ],
+          "recorded_at": "2026-11-23T11:48:41Z"
+        },
+        {
+          "id": "2026-w12-dike-20261123T114841Z",
+          "subject": "Chimere Dike",
+          "statement": "Enough passing work to merit the value slot while Tate is available.",
+          "support": "Seven targets vs Ayomanor’s three.",
+          "uncertainty": "Prior week favored Ayomanor; targets are not assured.",
+          "challenge": "Dike loses routes or targets to the other Titans wideouts.",
+          "observe": "Receiver availability, routes when supported and targets.",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873073"
+          ],
+          "recorded_at": "2026-11-23T11:48:41Z"
+        }
+      ],
+      "outcomes": []
+    }
+  ]
+}
