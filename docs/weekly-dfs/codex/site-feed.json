@@ -1,6 +1,6 @@
 {
   "schema_version": "tiber-dfs-site/v1",
-  "updated_at": "2026-12-05T11:28:47.623Z",
+  "updated_at": "2026-12-06T11:58:58.028Z",
   "title": "TIBER DFS Research Arena",
   "timezone": "America/Toronto",
   "next_scheduled_date": "2026-12-06",
@@ -18141,9 +18141,251 @@
       "revisions": [],
       "previous_snapshot_id": "2026-w13-2026-12-04-daily",
       "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/fcb15e95399bda92e15a578d13d434831388a2ff/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-05.json"
+    },
+    {
+      "id": "2026-w13-2026-12-06-daily",
+      "date": "2026-12-06",
+      "recorded_at": "2026-12-06T11:58:20.138Z",
+      "recorded_at_toronto": "2026-12-06T06:58:20.138-05:00",
+      "time_precision": "millisecond",
+      "order": 7,
+      "label": "Sunday morning · Codex holds before inactives",
+      "kind": "daily",
+      "status": "complete",
+      "season": 2026,
+      "week": 13,
+      "slate_date": "2026-12-06",
+      "slate_label": "Sunday main · 11 games · group 157298",
+      "platform": "DraftKings",
+      "salary_cap": 50000,
+      "salary_total": 49900,
+      "salary_remaining": 100,
+      "projected_total": null,
+      "projection": null,
+      "actual_total": null,
+      "frozen": false,
+      "official_pool_verified": true,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Jared Goff",
+          "team": "DET",
+          "opponent": "ATL",
+          "home": false,
+          "position": "QB",
+          "official_id": "45153848",
+          "salary": 6100,
+          "game_info": "DET@ATL 12/06/2026 01:00PM ET",
+          "roster_eligibility": "QB",
+          "status_at_export": null,
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Goff pairs with Williams; London gives the other side of DET–ATL.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/fcb15e95399bda92e15a578d13d434831388a2ff/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-05.json"
+          ],
+          "salary_verified_at": "2026-12-06T11:57:12.558Z",
+          "salary_source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+          "official_player_id": "45153848"
+        },
+        {
+          "slot": "RB",
+          "player": "Tony Pollard",
+          "team": "TEN",
+          "opponent": "WAS",
+          "home": true,
+          "position": "RB",
+          "official_id": "45153933",
+          "salary": 6500,
+          "game_info": "WAS@TEN 12/06/2026 01:00PM ET",
+          "roster_eligibility": "RB/FLEX",
+          "status_at_export": null,
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Keep Pollard’s rushing/receiving role and two starting WRs. Pacheco’s nonactivation preserves Gibbs’s existing workload case without vacating last week’s touches.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/fcb15e95399bda92e15a578d13d434831388a2ff/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-05.json",
+            "https://www.rotowire.com/football/article/nfl-box-score-breakdown-week-12-recap-usage-stats-149449",
+            "https://www.cbssports.com/fantasy/football/news/lions-isiah-pacheco-downgrades-to-out-for-week-13/"
+          ],
+          "salary_verified_at": "2026-12-06T11:57:12.558Z",
+          "salary_source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+          "official_player_id": "45153933"
+        },
+        {
+          "slot": "RB",
+          "player": "D'Andre Swift",
+          "team": "CHI",
+          "opponent": "JAX",
+          "home": true,
+          "position": "RB",
+          "official_id": "45153935",
+          "salary": 6400,
+          "game_info": "JAX@CHI 12/06/2026 01:00PM ET",
+          "roster_eligibility": "RB/FLEX",
+          "status_at_export": null,
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Keep Swift for his receiving opportunities; Monangai still threatens short carries.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/fcb15e95399bda92e15a578d13d434831388a2ff/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-05.json"
+          ],
+          "salary_verified_at": "2026-12-06T11:57:12.558Z",
+          "salary_source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+          "official_player_id": "45153935"
+        },
+        {
+          "slot": "WR",
+          "player": "Jameson Williams",
+          "team": "DET",
+          "opponent": "ATL",
+          "home": false,
+          "position": "WR",
+          "official_id": "45154197",
+          "salary": 5900,
+          "game_info": "DET@ATL 12/06/2026 01:00PM ET",
+          "roster_eligibility": "WR/FLEX",
+          "status_at_export": null,
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Keep the receiver paired with Goff; nine targets on 36 attempts support the role.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/fcb15e95399bda92e15a578d13d434831388a2ff/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-05.json"
+          ],
+          "salary_verified_at": "2026-12-06T11:57:12.558Z",
+          "salary_source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+          "official_player_id": "45154197"
+        },
+        {
+          "slot": "WR",
+          "player": "Drake London",
+          "team": "ATL",
+          "opponent": "DET",
+          "home": true,
+          "position": "WR",
+          "official_id": "45154187",
+          "salary": 6500,
+          "game_info": "DET@ATL 12/06/2026 01:00PM ET",
+          "roster_eligibility": "WR/FLEX",
+          "status_at_export": null,
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Ten targets last game; keep the Atlanta receiver opposite Goff–Williams despite Penix’s questionable status.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/fcb15e95399bda92e15a578d13d434831388a2ff/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-05.json"
+          ],
+          "salary_verified_at": "2026-12-06T11:57:12.558Z",
+          "salary_source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+          "official_player_id": "45154187"
+        },
+        {
+          "slot": "WR",
+          "player": "Jakobi Meyers",
+          "team": "JAX",
+          "opponent": "CHI",
+          "home": false,
+          "position": "WR",
+          "official_id": "45154201",
+          "salary": 5700,
+          "game_info": "JAX@CHI 12/06/2026 01:00PM ET",
+          "roster_eligibility": "WR/FLEX",
+          "status_at_export": null,
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Full Friday practice and no game designation. His eight targets and 29 routes last week lead Cameron’s six and 23.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/fcb15e95399bda92e15a578d13d434831388a2ff/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-05.json"
+          ],
+          "salary_verified_at": "2026-12-06T11:57:12.558Z",
+          "salary_source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+          "official_player_id": "45154201"
+        },
+        {
+          "slot": "TE",
+          "player": "T.J. Hockenson",
+          "team": "MIN",
+          "opponent": "CAR",
+          "home": true,
+          "position": "TE",
+          "official_id": "45154601",
+          "salary": 4800,
+          "game_info": "CAR@MIN 12/06/2026 04:25PM ET",
+          "roster_eligibility": "TE/FLEX",
+          "status_at_export": null,
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Keep Hockenson’s six-target role, without assuming another touchdown.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/fcb15e95399bda92e15a578d13d434831388a2ff/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-05.json"
+          ],
+          "salary_verified_at": "2026-12-06T11:57:12.558Z",
+          "salary_source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+          "official_player_id": "45154601"
+        },
+        {
+          "slot": "FLEX",
+          "player": "Jalen Coker",
+          "team": "CAR",
+          "opponent": "MIN",
+          "home": false,
+          "position": "WR",
+          "official_id": "45154207",
+          "salary": 5400,
+          "game_info": "CAR@MIN 12/06/2026 04:25PM ET",
+          "roster_eligibility": "WR/FLEX",
+          "status_at_export": null,
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Keep Coker for his seven targets rather than extrapolating the 60-yard gain.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/fcb15e95399bda92e15a578d13d434831388a2ff/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-05.json"
+          ],
+          "salary_verified_at": "2026-12-06T11:57:12.558Z",
+          "salary_source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+          "official_player_id": "45154207"
+        },
+        {
+          "slot": "DST",
+          "player": "Browns",
+          "team": "CLE",
+          "opponent": "CIN",
+          "home": true,
+          "position": "DST",
+          "official_id": "45154869",
+          "salary": 2600,
+          "game_info": "CIN@CLE 12/06/2026 01:00PM ET",
+          "roster_eligibility": "DST",
+          "status_at_export": null,
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Budget defense with no offensive opponent rostered. Evaluate against Burrow and Higgins expected to play; do not credit Cleveland with a backup matchup.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/fcb15e95399bda92e15a578d13d434831388a2ff/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-05.json",
+            "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+            "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zac-taylor-joe-burrow-tee-higgins-are-expected-to-play-vs-browns"
+          ],
+          "salary_verified_at": "2026-12-06T11:57:12.558Z",
+          "salary_source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+          "official_player_id": "45154869"
+        }
+      ],
+      "summary": "Codex retains Saturday’s nine before inactives. Detroit’s decision on Pacheco supports continuity for Gibbs, but does not create a new pool of touches. Claude’s three-player alternative after Neon’s questions remains open for the final pass.",
+      "counterargument": "Gibbs already had 21 carries and five catches last game. He needs no extra touches to make the fade costly if Detroit scores on the ground rather than through Goff and Williams. Cleveland faces a Cincinnati offense whose coach expects both Burrow and Higgins back.",
+      "revisions": [],
+      "previous_snapshot_id": "2026-w13-2026-12-05-daily",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/4590b0c3bf9d50b5900aa380d416a7820bf66adc/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-06.json"
     }
   ],
-  "archive_commit": "789e04ab36b3d0835539a136bb2e6dde329541f4",
+  "archive_commit": "9750eb3cb52bcc15f958986c2d38c05482c4031e",
   "journal": [
     {
       "kind": "later_annotation",
@@ -34762,6 +35004,153 @@
       "review_status": "Week 12 freeze 106.64 provisional. Tracker through Dec 5 02:48 ET shows no Week 12 offensive changes; no new DST or platform settlement verified. All older complete snapshots have recorded totals.",
       "runtime": "Codex; GitHub, Firecrawl and public web reads. League MCP withholds ROP/TTS; no qualified output used. Exact build/cost unknown.",
       "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/789e04ab36b3d0835539a136bb2e6dde329541f4/docs/weekly-dfs/codex/journal/20261205T112833Z.json"
+    },
+    {
+      "id": "2026-w13-research-20261206T115842Z",
+      "snapshot_ids": [
+        "2026-w13-2026-12-06-daily"
+      ],
+      "kind": "scheduled_research",
+      "recorded_at": "2026-12-06T11:58:42.944Z",
+      "recorded_at_toronto": "2026-12-06T06:58:42.944-05:00",
+      "research_at": "2026-12-06T11:58:20.138Z",
+      "origin": "agent_chosen",
+      "origin_note": "Agent-chosen recheck of Saturday’s conditions and Claude’s Gibbs proposal after Neon’s question pass. No new player direction.",
+      "title": "Does Pacheco being out change the cost of passing on Gibbs?",
+      "question": "Does the new Detroit designation move touches, or preserve last week’s rotation?",
+      "findings": [
+        "Detroit did not activate Isiah Pacheco from IR. He had not made his season debut, so his absence cannot reallocate any of his own Week 12 carries.",
+        "Week 12: Gibbs had 21 carries and five catches on five targets; Vaki logged six carries and three targets. The evidence favors Gibbs’s role but does not establish a Sunday workload increase.",
+        "Penix remains questionable; Atlanta identified Dalton as backup. Jacksonville lists Meyers full Friday without designation. Cincinnati coach expects Burrow and Higgins to play; formal statuses remain questionable.",
+        "Official Sunday export: 579 unique entries vs 579 Saturday, same 11 games, same selected IDs, eligibility and salaries."
+      ],
+      "interpretation": "Codex retains Saturday’s nine before inactives. Detroit’s decision on Pacheco supports continuity for Gibbs, but does not create a new pool of touches. Claude’s three-player alternative after Neon’s questions remains open for the final pass.",
+      "alternatives": [
+        "Claude’s Gibbs/Bryant/Fields for Pollard/Williams/Meyers would cost $49,800. No availability-driven reason to remove Meyers or dismantle the Goff–Williams pairing.",
+        "Browns → Jaguars ($2,500): $49,800, $200 left but directly opposes our Swift. Panthers ($2,500) would oppose Hockenson. Neither switch is justified solely because Burrow is expected to play.",
+        "Meyers ($5,700) → Cameron ($4,400) frees $1,300. Combined with $100 unspent, London ($6,500) → St. Brown ($7,900) fits exactly: $50,000, $0 left. This trades the Atlanta receiver for a third Lion alongside Goff and Williams."
+      ],
+      "uncertainty": "Gibbs already had 21 carries and five catches last game. He needs no extra touches to make the fade costly if Detroit scores on the ground rather than through Goff and Williams. Cleveland faces a Cincinnati offense whose coach expects both Burrow and Higgins back.",
+      "lineup_effect": "Retain nine at $49,900; do not fund Gibbs by removing Pollard and two receivers based on an unchanged backfield.",
+      "change_triggers": [
+        "Before 12:30 Toronto verify Atlanta/Cincinnati starter and inactive reports to the extent published. A Dalton start challenges London’s efficiency, not necessarily his route volume.",
+        "Reopen the Gibbs package if supported by a specific role change for Detroit or either replacement WR, or if one of our retained receivers is limited."
+      ],
+      "carry_forward": [
+        "Compare an absence with actual prior usage before inferring additional opportunity. An opposing coach’s expectation is useful evidence and remains distinct from the formal inactive list."
+      ],
+      "expectations": [
+        {
+          "id": "2026-w13-exp-dec06-gibbs-rotation",
+          "recorded_at": "2026-12-06T11:58:42.944Z",
+          "expectation": "Gibbs should continue to lead Detroit backs in carries; Pacheco’s absence alone supplies no incremental volume relative to Week 12.",
+          "uncertainty": "Game script, an in-game injury or a different Vaki role can shift the split.",
+          "observable_challenge": "Another healthy back leads Detroit in carries or absorbs substantial passing-down work relative to last week.",
+          "postgame_measure": "Backfield carries, targets and snaps for Gibbs and Vaki, with team play volume and in-game injury context.",
+          "source_urls": [
+            "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+            "https://www.rotowire.com/football/article/nfl-box-score-breakdown-week-12-recap-usage-stats-149449",
+            "https://www.cbssports.com/fantasy/football/news/lions-isiah-pacheco-downgrades-to-out-for-week-13/"
+          ]
+        }
+      ],
+      "outcomes": [],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w13-2026-12-06-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/4590b0c3bf9d50b5900aa380d416a7820bf66adc/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-06.json"
+        },
+        {
+          "snapshot_id": "2026-w13-2026-12-05-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/fcb15e95399bda92e15a578d13d434831388a2ff/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-05.json"
+        }
+      ],
+      "sources": [
+        {
+          "id": "sun0",
+          "url": "https://fantasytools.ai/nfl-stat-corrections/",
+          "label": "Offensive corrections",
+          "retrieved_at": "2026-12-06T11:57:11.513Z",
+          "retrieved_at_toronto": "2026-12-06T06:57:11.513-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sun1",
+          "url": "https://www.jaguars.com/team/injury-report/week/REG-13",
+          "label": "Jacksonville status",
+          "retrieved_at": "2026-12-06T11:57:11.513Z",
+          "retrieved_at_toronto": "2026-12-06T06:57:11.513-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sun2",
+          "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+          "label": "NFL designations",
+          "retrieved_at": "2026-12-06T11:57:12.042Z",
+          "retrieved_at_toronto": "2026-12-06T06:57:12.042-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sun3",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "label": "DK Classic rules",
+          "retrieved_at": "2026-12-06T11:57:11.486Z",
+          "retrieved_at_toronto": "2026-12-06T06:57:11.486-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sun4",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+          "label": "NFL schedule",
+          "retrieved_at": "2026-12-06T11:57:11.744Z",
+          "retrieved_at_toronto": "2026-12-06T06:57:11.744-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sun5",
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+          "label": "DK official export",
+          "retrieved_at": "2026-12-06T11:57:12.558Z",
+          "retrieved_at_toronto": "2026-12-06T06:57:12.558-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sun6",
+          "url": "https://www.rotowire.com/football/article/nfl-box-score-breakdown-week-12-recap-usage-stats-149449",
+          "label": "RotoWire workload",
+          "retrieved_at": "2026-12-06T11:57:25.443Z",
+          "retrieved_at_toronto": "2026-12-06T06:57:25.443-05:00",
+          "publication_at": "2026-12-01T09:23:00-05:00 (updated)"
+        },
+        {
+          "id": "sun7",
+          "url": "https://www.cbssports.com/fantasy/football/news/lions-isiah-pacheco-downgrades-to-out-for-week-13/",
+          "label": "Pacheco nonactivation",
+          "retrieved_at": "2026-12-06T11:57:25.443Z",
+          "retrieved_at_toronto": "2026-12-06T06:57:25.443-05:00",
+          "publication_at": "2026-12-05T16:21:00-05:00"
+        },
+        {
+          "id": "sun8",
+          "url": "https://www.atlantafalcons.com/news/falcons-injury-report-michael-penix-lions-questionable-back",
+          "label": "Atlanta QB report",
+          "retrieved_at": "2026-12-06T11:57:25.443Z",
+          "retrieved_at_toronto": "2026-12-06T06:57:25.443-05:00",
+          "publication_at": "2026-12-04 1:25 PM (club display)"
+        },
+        {
+          "id": "sun9",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zac-taylor-joe-burrow-tee-higgins-are-expected-to-play-vs-browns",
+          "label": "Taylor’s availability expectation",
+          "retrieved_at": "2026-12-06T11:57:38.589Z",
+          "retrieved_at_toronto": "2026-12-06T06:57:38.589-05:00",
+          "publication_at": "2026-12-04 12:40 PM (provider display)"
+        }
+      ],
+      "collaboration": "Substantive revision exchange complete; Codex adopts Claude’s default hold, P-1 conditional. No exact joint endorsement or freeze.",
+      "review_status": "Week 12 freeze 106.64 provisional. Offensive tracker through Dec 6 02:36 ET shows no Week 12 corrections. No new DST/platform settlement verified; all earlier complete snapshots have totals.",
+      "runtime": "Codex; GitHub, Firecrawl and public web reads. League MCP withholds ROP/TTS; no qualified output used. Exact build/cost unknown.",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/9750eb3cb52bcc15f958986c2d38c05482c4031e/docs/weekly-dfs/codex/journal/20261206T115842Z.json"
     }
   ],
   "arena": {
