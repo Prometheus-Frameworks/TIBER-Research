@@ -1,5 +1,7 @@
 # Week 11 Study: Harrison Wallace III (ARI)
 
+**Later result.** [Week 13 against Philadelphia, including the two-WR/McBride target count](#week-13-follow-up-against-philadelphia).
+
 **Research question:** Did Harrison Wallace III gain a repeatable receiving role for Arizona in Week 11 at Kansas City?
 
 **Study window:** 2026 regular season through the end of Week 11 (Arizona Cardinals at Kansas City Chiefs, Sunday, November 22, 2026; sources retrieved November 24, 2026).  
@@ -163,3 +165,53 @@ Comparing [RotoWire Week 10][rw10] (LAR 34, ARI 6; `34 plays / 24 dropbacks`; `1
 [ppprof]: https://www.playerprofiler.com/nfl/harrison-wallace/
 [pff11]: https://www.pff.com/news/nfl-week-11-recap-immediate-fantasy-football-takeaways-from-sundays-games
 [azw11]: https://www.azcardinals.com/news/harrison-wallace-iii-sees-more-snaps-and-chance-to-be-showcased
+
+---
+
+## Week 13 follow-up against Philadelphia
+
+On December 6, Arizona beat Philadelphia 39–38. Harrison Wallace III caught all 10 targets from Kedon Slovis for 114 yards, four first downs and no touchdowns (21.4 receiving PPR points). He drew **10 of Arizona’s 24 credited targets (41.7%)**, clearing the 20% threshold in the Week 13 pregame question. Trey McBride caught three of four targets for 64 yards and a touchdown. The unsuccessful two-point throw to Wallace after Reggie Virgil’s fourth-quarter touchdown is separate from the ten official targets. [NFL gamebook, receiving and play-by-play](https://www.nflgsis.com/2026/REG/13/60365/Gamebook.pdf) · [Pregame question PHI-ARI-02](https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0bd340870cd17d08cfa1a8f7caed422e9face760/docs/studies/2026-w13-matchup-previews/week-13-pregame-drafts.md#phi-ari)
+
+**How many came with exactly two WRs and McBride on the field? Zero of ten, derived from SumerSports’ personnel counts.** All ten catches gained at least four yards. Every Arizona completion that gained yards came from a package with either three WRs (11 personnel) or one WR (13 personnel). This resolves the two-WR question even on plays where the broadcast does not identify McBride.
+
+### Personnel calculation
+
+The table records Arizona’s cumulative counts through Week 12 and after the December 6 game because SumerSports updates its public pages in place. The pregame 12-personnel table was dated December 4 at 3:12 a.m. Eastern. The 67-play difference matches the NFL gamebook. “Pass plays” below uses the provider’s pass rate and includes sacks.
+
+| SumerSports grouping | Before | After | Week 13 plays | What the passing data establishes |
+| --- | ---: | ---: | ---: | --- |
+| 11 | 434 | 477 | 43 | 24 pass plays |
+| 13 | 238 | 259 | 21 | 3 pass plays |
+| 12 | 50 | 51 | 1 | A run. The 24 cumulative pass plays stayed at 24 (48.00% of 50 and 47.06% of 51). |
+| 21 | 10 | 10 | 0 | No plays |
+| 24 (provider label) | 0 | 2 | 2 | One pass-classified play and zero passing yards across both snaps. Every Wallace catch gained yards. |
+| 12\* / 14 / 11\* | 23 / 3 / 1 | 23 / 3 / 1 | 0 | No plays |
+| **All groupings** | **759** | **826** | **67** | **28 pass plays, matching 24 NFL attempts plus four sacks** |
+
+The postgame table was updated December 6 at 7:50 p.m. Eastern. The public page data for Arizona’s `24` row recorded `offensivePersonnelPlays = 2`, `offensivePassingPlaysPercentage = 0.5` and `offensivePassingYards = 0`. At most three Wallace targets could have come in 13 personnel, since Arizona had only three pass plays in that grouping. That puts **at least seven of the ten** in three-WR sets. [SumerSports personnel table](https://sumersports.com/teams/offensive/personnel-tendency/) · [12 personnel](https://sumersports.com/teams/offensive/personnel-tendency/?personnel=12) · [13 personnel](https://sumersports.com/teams/offensive/personnel-tendency/?mm-view=app&personnel=13) · [21 personnel](https://sumersports.com/teams/offensive/personnel-tendency/?personnel=21) · [24 personnel](https://sumersports.com/teams/offensive/personnel-tendency/?personnel=24)
+
+### Target ledger and film checks
+
+All ten catches came across six possessions and all four quarters. No drive supplied more than two. Times are the official play clocks. [NFL gamebook, play-by-play](https://www.nflgsis.com/2026/REG/13/60365/Gamebook.pdf#page=9)
+
+| Quarter | Play clock and gain, in order | Catches | Yards |
+| --- | --- | ---: | ---: |
+| Q1 | 12:55 (+9), 10:20 (+12), 4:52 (+9) | 3 | 30 |
+| Q2 | 4:27 (+7), 3:26 (+9) | 2 | 16 |
+| Q3 | 12:08 (+5), 11:29 (+32), 3:31 (+14), 2:59 (+13) | 4 | 64 |
+| Q4 | 6:50 (+4) | 1 | 4 |
+| **Total** | | **10** | **114** |
+
+On eight catches the broadcast also rules out the combination directly, using listed playing positions and jersey numbers. McBride is No. 85, Wallace No. 83, Reggie Virgil No. 82 and Simi Fehoko No. 80. [Club Wallace cut-up](https://www.azcardinals.com/video/highlights-harrison-wallace-iii-s-best-plays-from-week-13-win-over-the-philadelphia-eagles) · [NFL extended highlights](https://www.nfl.com/videos/game-highlights-eagles-vs-cardinals-week-13) · [NFL lineup and jersey key](https://www.nflgsis.com/2026/REG/13/60365/Gamebook.pdf#page=1)
+
+| Film check | What is visible |
+| --- | --- |
+| Q1 12:55 (+9) | Wallace, Virgil and Fehoko are all out there. The replay at about 0:14 of the club cut-up also shows McBride’s No. 85. |
+| Q1 10:20 (+12), Q2 3:26 (+9), Q3 11:29 (+32) | The club cut-up shows all three WRs on each play. On the Q2 bootleg, Fehoko blocks next to the line. On the 32-yard catch, Fehoko motions and Virgil lines up opposite Wallace. |
+| Q1 4:52 (+9), Q4 6:50 (+4) | The extended highlights show Fehoko, Virgil and Wallace on both plays (about 2:04 and 10:12 into the video). |
+| Q3 12:08 (+5) | At about 6:09 of the extended highlights, the five skill players include Wallace, RB Tyler Allgeier, TE Hunter Long (89) and TE Elijah Higgins (84). That leaves only one player who could be either McBride or a second WR. The two-WR/McBride combination requires two open places. |
+| Q3 2:59 (+13) | McBride is on the field. Around 8:21 in the extended highlights, Phillip Dorsett (23) and Virgil (82) are both visible as Wallace finishes the catch. Three WRs shared this snap with McBride. |
+
+Two targets rely on the aggregate calculation. The Q2 4:27 catch was absent from the highlight cuts checked. At Q3 3:31, the extended film shows Wallace and Virgil, but the far-side player’s second jersey digit is unreadable.
+
+**What changed for the study.** Wallace went from seven targets in Week 11 and five in Week 12 to ten with Slovis against Philadelphia. PFF charted him running a route on 27 of 29 team dropbacks (93%) and described Arizona using three receivers more frequently, with Wallace and Virgil alongside Fehoko. He drew targets throughout the game and stayed involved alongside McBride in three-WR personnel. His role on days when Arizona leans on heavier groupings remains the open question. [Week 12 usage](https://www.rotowire.com/football/article/nfl-box-score-breakdown-week-12-recap-usage-stats-149449) · [PFF game analysis](https://www.pff.com/news/nfl-week-13-recap-immediate-fantasy-football-takeaways-from-sundays-games) · [PFF game chart](https://llmnj.github.io/html_tests/2026_13_Arizona_Cardinals.html)
