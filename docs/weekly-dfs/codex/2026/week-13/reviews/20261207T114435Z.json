@@ -1,0 +1,1123 @@
+{
+  "id": "2026-w13-review-20261207T114435Z",
+  "scored_at": "2026-12-07T11:44:35.341Z",
+  "scored_at_toronto": "2026-12-07T06:44:35.341-05:00",
+  "slate": "2026-12-06 DK main 157298, eleven finals",
+  "status": "provisional",
+  "predecessor": null,
+  "scoring_method": "Match original picks to published DK Classic calculations from ESPN boxes and play-by-play (not DraftKings settlement). Pass yd ×.04; rushing/receiving yd ×.1; PPR; pass TD 4, rush/rec/return/recovery TD 6; INT and lost fumble −1; 2PT +2; +3 separately at 300 pass/100 rush/100 rec. DST sacks 1, takeaways/safeties/blocks 2, TD 6, defensive conversion 2, PA brackets 0/1–6/7–13/14–20/21–27/28–34/35+ score 10/7/4/1/0/−1/−4. CLE 5 sacks, INT, FR and 10 PA = 13; PHI 4 sacks, INT, 2 FR, TD and 39 PA = 12. Two missing offensive rows explicitly zero: Shough inactive; Dike on IR.",
+  "sources": [
+    "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=13",
+    "https://www.draftkings.com/help/rules/nfl/classic",
+    "https://www.nfl.com/schedules/2026/by-week/week-13",
+    "https://www.neworleanssaints.com/news/new-orleans-saints-inactives-green-bay-packers-2026-nfl-week-13",
+    "https://www.tennesseetitans.com/news/titans-activate-g-fernando-carmona-from-injured-reserve-place-wr-returner-chimere-dike-on-ir",
+    "https://www.clevelandbrowns.com/game-day/2026/reg-week13/browns-vs-bengals/box-score"
+  ],
+  "source_data_updated_at": "2026-12-07T11:31:07Z",
+  "lineups": [
+    {
+      "id": "2026-w13-2026-11-30-codex-v1",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1ae34792c73c1a92c104e90e772d5bfdfe9b07fb/docs/weekly-dfs/codex/2026/week-13/daily/2026-11-30.json",
+      "salary_total": 49600,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Tyler Shough",
+          "salary": 5900,
+          "actual_points": 0
+        },
+        {
+          "slot": "RB",
+          "player": "Tony Pollard",
+          "salary": 6500,
+          "actual_points": 14.7
+        },
+        {
+          "slot": "RB",
+          "player": "D'Andre Swift",
+          "salary": 6400,
+          "actual_points": 3.5
+        },
+        {
+          "slot": "WR",
+          "player": "Chris Olave",
+          "salary": 7200,
+          "actual_points": 1.9
+        },
+        {
+          "slot": "WR",
+          "player": "Drake London",
+          "salary": 6500,
+          "actual_points": 22.8
+        },
+        {
+          "slot": "WR",
+          "player": "Jakobi Meyers",
+          "salary": 5700,
+          "actual_points": 17.3
+        },
+        {
+          "slot": "TE",
+          "player": "T.J. Hockenson",
+          "salary": 4800,
+          "actual_points": 10.8
+        },
+        {
+          "slot": "FLEX",
+          "player": "Chimere Dike",
+          "salary": 4000,
+          "actual_points": 0
+        },
+        {
+          "slot": "DST",
+          "player": "Browns",
+          "salary": 2600,
+          "actual_points": 13
+        }
+      ],
+      "actual_total": 84
+    },
+    {
+      "id": "2026-w13-2026-12-01-daily",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1d8f537976d7ce7bc1085d20bdd0def8ca2604e8/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-01.json",
+      "salary_total": 49800,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Jared Goff",
+          "salary": 6100,
+          "actual_points": 15.32
+        },
+        {
+          "slot": "RB",
+          "player": "Tony Pollard",
+          "salary": 6500,
+          "actual_points": 14.7
+        },
+        {
+          "slot": "RB",
+          "player": "D'Andre Swift",
+          "salary": 6400,
+          "actual_points": 3.5
+        },
+        {
+          "slot": "WR",
+          "player": "Chris Olave",
+          "salary": 7200,
+          "actual_points": 1.9
+        },
+        {
+          "slot": "WR",
+          "player": "Drake London",
+          "salary": 6500,
+          "actual_points": 22.8
+        },
+        {
+          "slot": "WR",
+          "player": "Jakobi Meyers",
+          "salary": 5700,
+          "actual_points": 17.3
+        },
+        {
+          "slot": "TE",
+          "player": "T.J. Hockenson",
+          "salary": 4800,
+          "actual_points": 10.8
+        },
+        {
+          "slot": "FLEX",
+          "player": "Chimere Dike",
+          "salary": 4000,
+          "actual_points": 0
+        },
+        {
+          "slot": "DST",
+          "player": "Browns",
+          "salary": 2600,
+          "actual_points": 13
+        }
+      ],
+      "actual_total": 99.32,
+      "compared_to": "2026-w13-2026-11-30-codex-v1",
+      "removed": [
+        {
+          "slot": "QB",
+          "player": "Tyler Shough",
+          "salary": 5900,
+          "actual_points": 0
+        }
+      ],
+      "added": [
+        {
+          "slot": "QB",
+          "player": "Jared Goff",
+          "salary": 6100,
+          "actual_points": 15.32
+        }
+      ],
+      "net_change": 15.32
+    },
+    {
+      "id": "2026-w13-2026-12-02-daily",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/66078441bf4833999c87fce13e058f5aa589ed04/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-02.json",
+      "salary_total": 49900,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Jared Goff",
+          "salary": 6100,
+          "actual_points": 15.32
+        },
+        {
+          "slot": "RB",
+          "player": "Tony Pollard",
+          "salary": 6500,
+          "actual_points": 14.7
+        },
+        {
+          "slot": "RB",
+          "player": "D'Andre Swift",
+          "salary": 6400,
+          "actual_points": 3.5
+        },
+        {
+          "slot": "WR",
+          "player": "Jameson Williams",
+          "salary": 5900,
+          "actual_points": 3.4
+        },
+        {
+          "slot": "WR",
+          "player": "Drake London",
+          "salary": 6500,
+          "actual_points": 22.8
+        },
+        {
+          "slot": "WR",
+          "player": "Jakobi Meyers",
+          "salary": 5700,
+          "actual_points": 17.3
+        },
+        {
+          "slot": "TE",
+          "player": "T.J. Hockenson",
+          "salary": 4800,
+          "actual_points": 10.8
+        },
+        {
+          "slot": "FLEX",
+          "player": "Jalen Coker",
+          "salary": 5400,
+          "actual_points": 2
+        },
+        {
+          "slot": "DST",
+          "player": "Browns",
+          "salary": 2600,
+          "actual_points": 13
+        }
+      ],
+      "actual_total": 102.82,
+      "compared_to": "2026-w13-2026-12-01-daily",
+      "removed": [
+        {
+          "slot": "WR",
+          "player": "Chris Olave",
+          "salary": 7200,
+          "actual_points": 1.9
+        },
+        {
+          "slot": "FLEX",
+          "player": "Chimere Dike",
+          "salary": 4000,
+          "actual_points": 0
+        }
+      ],
+      "added": [
+        {
+          "slot": "WR",
+          "player": "Jameson Williams",
+          "salary": 5900,
+          "actual_points": 3.4
+        },
+        {
+          "slot": "FLEX",
+          "player": "Jalen Coker",
+          "salary": 5400,
+          "actual_points": 2
+        }
+      ],
+      "net_change": 3.5
+    },
+    {
+      "id": "2026-w13-2026-12-03-daily",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/f053591be2a108bb9e0fab4cadfe4d9d90862e23/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-03.json",
+      "salary_total": 49900,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Jared Goff",
+          "salary": 6100,
+          "actual_points": 15.32
+        },
+        {
+          "slot": "RB",
+          "player": "Tony Pollard",
+          "salary": 6500,
+          "actual_points": 14.7
+        },
+        {
+          "slot": "RB",
+          "player": "D'Andre Swift",
+          "salary": 6400,
+          "actual_points": 3.5
+        },
+        {
+          "slot": "WR",
+          "player": "Jameson Williams",
+          "salary": 5900,
+          "actual_points": 3.4
+        },
+        {
+          "slot": "WR",
+          "player": "Drake London",
+          "salary": 6500,
+          "actual_points": 22.8
+        },
+        {
+          "slot": "WR",
+          "player": "Jakobi Meyers",
+          "salary": 5700,
+          "actual_points": 17.3
+        },
+        {
+          "slot": "TE",
+          "player": "T.J. Hockenson",
+          "salary": 4800,
+          "actual_points": 10.8
+        },
+        {
+          "slot": "FLEX",
+          "player": "Jalen Coker",
+          "salary": 5400,
+          "actual_points": 2
+        },
+        {
+          "slot": "DST",
+          "player": "Browns",
+          "salary": 2600,
+          "actual_points": 13
+        }
+      ],
+      "actual_total": 102.82,
+      "compared_to": "2026-w13-2026-12-02-daily",
+      "removed": [],
+      "added": [],
+      "net_change": 0
+    },
+    {
+      "id": "2026-w13-2026-12-04-daily",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/7fd1969cfbb8799f2149679341504c5f69e85c0a/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-04.json",
+      "salary_total": 49900,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Jared Goff",
+          "salary": 6100,
+          "actual_points": 15.32
+        },
+        {
+          "slot": "RB",
+          "player": "Tony Pollard",
+          "salary": 6500,
+          "actual_points": 14.7
+        },
+        {
+          "slot": "RB",
+          "player": "D'Andre Swift",
+          "salary": 6400,
+          "actual_points": 3.5
+        },
+        {
+          "slot": "WR",
+          "player": "Jameson Williams",
+          "salary": 5900,
+          "actual_points": 3.4
+        },
+        {
+          "slot": "WR",
+          "player": "Drake London",
+          "salary": 6500,
+          "actual_points": 22.8
+        },
+        {
+          "slot": "WR",
+          "player": "Jakobi Meyers",
+          "salary": 5700,
+          "actual_points": 17.3
+        },
+        {
+          "slot": "TE",
+          "player": "T.J. Hockenson",
+          "salary": 4800,
+          "actual_points": 10.8
+        },
+        {
+          "slot": "FLEX",
+          "player": "Jalen Coker",
+          "salary": 5400,
+          "actual_points": 2
+        },
+        {
+          "slot": "DST",
+          "player": "Browns",
+          "salary": 2600,
+          "actual_points": 13
+        }
+      ],
+      "actual_total": 102.82,
+      "compared_to": "2026-w13-2026-12-03-daily",
+      "removed": [],
+      "added": [],
+      "net_change": 0
+    },
+    {
+      "id": "2026-w13-2026-12-05-daily",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/fcb15e95399bda92e15a578d13d434831388a2ff/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-05.json",
+      "salary_total": 49900,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Jared Goff",
+          "salary": 6100,
+          "actual_points": 15.32
+        },
+        {
+          "slot": "RB",
+          "player": "Tony Pollard",
+          "salary": 6500,
+          "actual_points": 14.7
+        },
+        {
+          "slot": "RB",
+          "player": "D'Andre Swift",
+          "salary": 6400,
+          "actual_points": 3.5
+        },
+        {
+          "slot": "WR",
+          "player": "Jameson Williams",
+          "salary": 5900,
+          "actual_points": 3.4
+        },
+        {
+          "slot": "WR",
+          "player": "Drake London",
+          "salary": 6500,
+          "actual_points": 22.8
+        },
+        {
+          "slot": "WR",
+          "player": "Jakobi Meyers",
+          "salary": 5700,
+          "actual_points": 17.3
+        },
+        {
+          "slot": "TE",
+          "player": "T.J. Hockenson",
+          "salary": 4800,
+          "actual_points": 10.8
+        },
+        {
+          "slot": "FLEX",
+          "player": "Jalen Coker",
+          "salary": 5400,
+          "actual_points": 2
+        },
+        {
+          "slot": "DST",
+          "player": "Browns",
+          "salary": 2600,
+          "actual_points": 13
+        }
+      ],
+      "actual_total": 102.82,
+      "compared_to": "2026-w13-2026-12-04-daily",
+      "removed": [],
+      "added": [],
+      "net_change": 0
+    },
+    {
+      "id": "2026-w13-2026-12-06-daily",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/4590b0c3bf9d50b5900aa380d416a7820bf66adc/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-06.json",
+      "salary_total": 49900,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Jared Goff",
+          "salary": 6100,
+          "actual_points": 15.32
+        },
+        {
+          "slot": "RB",
+          "player": "Tony Pollard",
+          "salary": 6500,
+          "actual_points": 14.7
+        },
+        {
+          "slot": "RB",
+          "player": "D'Andre Swift",
+          "salary": 6400,
+          "actual_points": 3.5
+        },
+        {
+          "slot": "WR",
+          "player": "Jameson Williams",
+          "salary": 5900,
+          "actual_points": 3.4
+        },
+        {
+          "slot": "WR",
+          "player": "Drake London",
+          "salary": 6500,
+          "actual_points": 22.8
+        },
+        {
+          "slot": "WR",
+          "player": "Jakobi Meyers",
+          "salary": 5700,
+          "actual_points": 17.3
+        },
+        {
+          "slot": "TE",
+          "player": "T.J. Hockenson",
+          "salary": 4800,
+          "actual_points": 10.8
+        },
+        {
+          "slot": "FLEX",
+          "player": "Jalen Coker",
+          "salary": 5400,
+          "actual_points": 2
+        },
+        {
+          "slot": "DST",
+          "player": "Browns",
+          "salary": 2600,
+          "actual_points": 13
+        }
+      ],
+      "actual_total": 102.82,
+      "compared_to": "2026-w13-2026-12-05-daily",
+      "removed": [],
+      "added": [],
+      "net_change": 0
+    },
+    {
+      "id": "2026-w13-2026-12-06-freeze",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/84292f86d7ce8ac6742e74d13b077412a51898aa/docs/weekly-dfs/codex/2026/week-13/freeze/20261206T153752Z.json",
+      "salary_total": 49900,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Jared Goff",
+          "salary": 6100,
+          "actual_points": 15.32
+        },
+        {
+          "slot": "RB",
+          "player": "Tony Pollard",
+          "salary": 6500,
+          "actual_points": 14.7
+        },
+        {
+          "slot": "RB",
+          "player": "D'Andre Swift",
+          "salary": 6400,
+          "actual_points": 3.5
+        },
+        {
+          "slot": "WR",
+          "player": "Jameson Williams",
+          "salary": 5900,
+          "actual_points": 3.4
+        },
+        {
+          "slot": "WR",
+          "player": "Drake London",
+          "salary": 6500,
+          "actual_points": 22.8
+        },
+        {
+          "slot": "WR",
+          "player": "Jakobi Meyers",
+          "salary": 5700,
+          "actual_points": 17.3
+        },
+        {
+          "slot": "TE",
+          "player": "T.J. Hockenson",
+          "salary": 4800,
+          "actual_points": 10.8
+        },
+        {
+          "slot": "FLEX",
+          "player": "Jalen Coker",
+          "salary": 5400,
+          "actual_points": 2
+        },
+        {
+          "slot": "DST",
+          "player": "Browns",
+          "salary": 2600,
+          "actual_points": 13
+        }
+      ],
+      "actual_total": 102.82,
+      "compared_to": "2026-w13-2026-12-06-daily",
+      "removed": [],
+      "added": [],
+      "net_change": 0
+    },
+    {
+      "id": "claude-v1",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/dcc97269a4539ed4b7ee863f7a6c7844c4eaefaa/docs/weekly-dfs/codex/2026/week-13/collaboration/20261130T122500Z-claude-independent-lineup.json",
+      "salary_total": 50000,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Jared Goff",
+          "salary": 6100,
+          "actual_points": 15.32
+        },
+        {
+          "slot": "RB",
+          "player": "Jahmyr Gibbs",
+          "salary": 10000,
+          "actual_points": 23.5
+        },
+        {
+          "slot": "RB",
+          "player": "D'Andre Swift",
+          "salary": 6400,
+          "actual_points": 3.5
+        },
+        {
+          "slot": "WR",
+          "player": "Amon-Ra St. Brown",
+          "salary": 7900,
+          "actual_points": 12.1
+        },
+        {
+          "slot": "WR",
+          "player": "Mike Evans",
+          "salary": 5800,
+          "actual_points": 9.4
+        },
+        {
+          "slot": "WR",
+          "player": "Pat Bryant",
+          "salary": 3900,
+          "actual_points": 34.5
+        },
+        {
+          "slot": "TE",
+          "player": "Darren Waller",
+          "salary": 3500,
+          "actual_points": 12.1
+        },
+        {
+          "slot": "FLEX",
+          "player": "Xavier Gipson",
+          "salary": 3300,
+          "actual_points": 2.2
+        },
+        {
+          "slot": "DST",
+          "player": "Eagles",
+          "salary": 3100,
+          "actual_points": 12
+        }
+      ],
+      "actual_total": 124.62,
+      "compared_to": "2026-w13-2026-12-06-freeze",
+      "removed": [
+        {
+          "slot": "RB",
+          "player": "Tony Pollard",
+          "salary": 6500,
+          "actual_points": 14.7
+        },
+        {
+          "slot": "WR",
+          "player": "Jameson Williams",
+          "salary": 5900,
+          "actual_points": 3.4
+        },
+        {
+          "slot": "WR",
+          "player": "Drake London",
+          "salary": 6500,
+          "actual_points": 22.8
+        },
+        {
+          "slot": "WR",
+          "player": "Jakobi Meyers",
+          "salary": 5700,
+          "actual_points": 17.3
+        },
+        {
+          "slot": "TE",
+          "player": "T.J. Hockenson",
+          "salary": 4800,
+          "actual_points": 10.8
+        },
+        {
+          "slot": "FLEX",
+          "player": "Jalen Coker",
+          "salary": 5400,
+          "actual_points": 2
+        },
+        {
+          "slot": "DST",
+          "player": "Browns",
+          "salary": 2600,
+          "actual_points": 13
+        }
+      ],
+      "added": [
+        {
+          "slot": "RB",
+          "player": "Jahmyr Gibbs",
+          "salary": 10000,
+          "actual_points": 23.5
+        },
+        {
+          "slot": "WR",
+          "player": "Amon-Ra St. Brown",
+          "salary": 7900,
+          "actual_points": 12.1
+        },
+        {
+          "slot": "WR",
+          "player": "Mike Evans",
+          "salary": 5800,
+          "actual_points": 9.4
+        },
+        {
+          "slot": "WR",
+          "player": "Pat Bryant",
+          "salary": 3900,
+          "actual_points": 34.5
+        },
+        {
+          "slot": "TE",
+          "player": "Darren Waller",
+          "salary": 3500,
+          "actual_points": 12.1
+        },
+        {
+          "slot": "FLEX",
+          "player": "Xavier Gipson",
+          "salary": 3300,
+          "actual_points": 2.2
+        },
+        {
+          "slot": "DST",
+          "player": "Eagles",
+          "salary": 3100,
+          "actual_points": 12
+        }
+      ],
+      "net_change": 21.8
+    },
+    {
+      "id": "claude-P1-conditional-unselected",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/ee7032d54fa97de81191c9ed0c26019459711bef/docs/weekly-dfs/codex/2026/week-13/collaboration/20261202T153229Z-claude-neon-response.json",
+      "salary_total": 49800,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Jared Goff",
+          "salary": 6100,
+          "actual_points": 15.32
+        },
+        {
+          "slot": "RB",
+          "player": "Jahmyr Gibbs",
+          "salary": 10000,
+          "actual_points": 23.5
+        },
+        {
+          "slot": "RB",
+          "player": "D'Andre Swift",
+          "salary": 6400,
+          "actual_points": 3.5
+        },
+        {
+          "slot": "WR",
+          "player": "Drake London",
+          "salary": 6500,
+          "actual_points": 22.8
+        },
+        {
+          "slot": "WR",
+          "player": "Pat Bryant",
+          "salary": 3900,
+          "actual_points": 34.5
+        },
+        {
+          "slot": "WR",
+          "player": "Malachi Fields",
+          "salary": 4100,
+          "actual_points": 4.4
+        },
+        {
+          "slot": "TE",
+          "player": "T.J. Hockenson",
+          "salary": 4800,
+          "actual_points": 10.8
+        },
+        {
+          "slot": "FLEX",
+          "player": "Jalen Coker",
+          "salary": 5400,
+          "actual_points": 2
+        },
+        {
+          "slot": "DST",
+          "player": "Browns",
+          "salary": 2600,
+          "actual_points": 13
+        }
+      ],
+      "actual_total": 129.82,
+      "compared_to": "2026-w13-2026-12-06-freeze",
+      "removed": [
+        {
+          "slot": "RB",
+          "player": "Tony Pollard",
+          "salary": 6500,
+          "actual_points": 14.7
+        },
+        {
+          "slot": "WR",
+          "player": "Jameson Williams",
+          "salary": 5900,
+          "actual_points": 3.4
+        },
+        {
+          "slot": "WR",
+          "player": "Jakobi Meyers",
+          "salary": 5700,
+          "actual_points": 17.3
+        }
+      ],
+      "added": [
+        {
+          "slot": "RB",
+          "player": "Jahmyr Gibbs",
+          "salary": 10000,
+          "actual_points": 23.5
+        },
+        {
+          "slot": "WR",
+          "player": "Pat Bryant",
+          "salary": 3900,
+          "actual_points": 34.5
+        },
+        {
+          "slot": "WR",
+          "player": "Malachi Fields",
+          "salary": 4100,
+          "actual_points": 4.4
+        }
+      ],
+      "net_change": 27
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "review-2026-w13-pollard-lead-20261130T114325Z",
+      "expectation_id": "2026-w13-pollard-lead-20261130T114325Z",
+      "expectation": "If both Pollard and Spears play without an in-game limitation, Pollard is expected to lead Tennessee RBs in carries.",
+      "original_journal": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/c3d98d44d68b41593a5eb3578eebdbc76c931cba/docs/weekly-dfs/codex/journal/20261130T114325Z.json",
+      "assessment": "unassessable",
+      "opportunity_assessment": "37 carries, next Titans RB one.",
+      "conditions_assessment": "The earlier two-healthy-backs condition was not established; that conditional claim is unassessable. Freeze claim only required the lead.",
+      "score_explanation": "105 rushing yards, 1/2 receiving, no TD; +3 rushing bonus = 14.70.",
+      "cutoff_judgment": "A lead-role hold was sound; the raw carry count overstates efficiency.",
+      "status": "provisional",
+      "source_urls": [
+        "https://static.www.nfl.com/image/upload/v1796590919/gamecenter/ac016953-4feb-11f1-abca-2c54536568a9.pdf#page=3"
+      ]
+    },
+    {
+      "id": "review-2026-w13-exp-dec03-goff-williams",
+      "expectation_id": "2026-w13-exp-dec03-goff-williams",
+      "expectation": "The retained Goff–Williams pairing depends on Williams continuing to participate in Detroit’s passing volume; rushing production alone cannot support the pair.",
+      "original_journal": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/8bc886fcd05747ce2939e8d87af79c6ca7251db0/docs/weekly-dfs/codex/journal/20261203T112947Z.json",
+      "assessment": "contradicted",
+      "opportunity_assessment": "Williams had two targets, one catch for 28, and a rush for minus four; little realized passing involvement.",
+      "conditions_assessment": "Detroit won 20–12. Gibbs scored on the ground; Goff threw one TD, so it was not an all-rushing explanation.",
+      "score_explanation": "Williams 3.40; Goff 15.32. The chosen receiver caught no TD.",
+      "cutoff_judgment": "Prior target volume justified considering the pair; its weak link was which receiver benefited.",
+      "status": "provisional",
+      "source_urls": [
+        "https://static.www.nfl.com/image/upload/v1796591880/gamecenter/ac014f46-4feb-11f1-abca-2c54536568a9.pdf#page=2"
+      ]
+    },
+    {
+      "id": "review-2026-w13-exp-dec04-meyers-routes",
+      "expectation_id": "2026-w13-exp-dec04-meyers-routes",
+      "expectation": "Conditional on Meyers playing his usual role, expect him to run more routes than Cameron. The hold depends more on that opportunity than on repeating eight targets.",
+      "original_journal": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/e57621b46c244aeb608eeb17cbb132a0cad9a181/docs/weekly-dfs/codex/journal/20261204T115238Z.json",
+      "assessment": "unassessable",
+      "opportunity_assessment": "15 targets to Cameron’s six; comparable route counts unverified.",
+      "conditions_assessment": "Both played; targets do not establish route order or absence of a limitation.",
+      "score_explanation": "9/83 and 17.30 versus Cameron 2/15. Secondary abbreviated recap conflicted; full box and DK-format score agree.",
+      "cutoff_judgment": "Pregame full practice and prior routes supported a conditional hold; realized route claim remains open.",
+      "status": "provisional",
+      "source_urls": [
+        "https://fantasydata.com/nfl/boxscore/19636-jacksonville-jaguars-vs-chicago-bears-week-13-2026"
+      ]
+    },
+    {
+      "id": "review-2026-w13-exp-dec05-london",
+      "expectation_id": "2026-w13-exp-dec05-london",
+      "expectation": "The hold assumes London remains a primary Atlanta target even with uncertainty at quarterback.",
+      "original_journal": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/789e04ab36b3d0835539a136bb2e6dde329541f4/docs/weekly-dfs/codex/journal/20261205T112833Z.json",
+      "assessment": "supported",
+      "opportunity_assessment": "11 targets, eight catches, 88 yards and a TD.",
+      "conditions_assessment": "Penix started, then injured his shoulder on the first series; Dalton finished. A full-game Penix environment did not hold.",
+      "score_explanation": "22.80 came despite the quarterback change.",
+      "cutoff_judgment": "Target evidence justified holding, independently of who threw the TD.",
+      "status": "provisional",
+      "source_urls": [
+        "https://www.atlantafalcons.com/news/game-breakdown-falcons-lions-score-takeaways",
+        "https://static.www.nfl.com/image/upload/v1796591880/gamecenter/ac014f46-4feb-11f1-abca-2c54536568a9.pdf#page=2"
+      ]
+    },
+    {
+      "id": "review-2026-w13-exp-dec06-gibbs-rotation",
+      "expectation_id": "2026-w13-exp-dec06-gibbs-rotation",
+      "expectation": "Gibbs should continue to lead Detroit backs in carries; Pacheco’s absence alone supplies no incremental volume relative to Week 12.",
+      "original_journal": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/9750eb3cb52bcc15f958986c2d38c05482c4031e/docs/weekly-dfs/codex/journal/20261206T115842Z.json",
+      "assessment": "supported",
+      "opportunity_assessment": "Gibbs led Detroit backs with 17 carries plus five catches.",
+      "conditions_assessment": "No basis to attribute extra volume to Pacheco; usage included Vaki.",
+      "score_explanation": "34 rushing yards and a rushing TD plus 91 receiving yards: 23.50.",
+      "cutoff_judgment": "A lead-role expectation was reasonable without a manufactured injury bump.",
+      "status": "provisional",
+      "source_urls": [
+        "https://static.www.nfl.com/image/upload/v1796591880/gamecenter/ac014f46-4feb-11f1-abca-2c54536568a9.pdf#page=2"
+      ]
+    },
+    {
+      "id": "review-2026-w13-freeze-pollard-opportunity",
+      "expectation_id": "2026-w13-freeze-pollard-opportunity",
+      "expectation": "Expect Pollard to lead Tennessee backs in opportunities; the hold does not require repeating Week 12’s near monopoly.",
+      "original_journal": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/194e07838d930d3c56b6606b6c2990459467bed0/docs/weekly-dfs/codex/journal/20261206T153719Z.json",
+      "assessment": "supported",
+      "opportunity_assessment": "37 carries, next Titans RB one.",
+      "conditions_assessment": "The earlier two-healthy-backs condition was not established; that conditional claim is unassessable. Freeze claim only required the lead.",
+      "score_explanation": "105 rushing yards, 1/2 receiving, no TD; +3 rushing bonus = 14.70.",
+      "cutoff_judgment": "A lead-role hold was sound; the raw carry count overstates efficiency.",
+      "status": "provisional",
+      "source_urls": [
+        "https://static.www.nfl.com/image/upload/v1796590919/gamecenter/ac016953-4feb-11f1-abca-2c54536568a9.pdf#page=3"
+      ]
+    },
+    {
+      "id": "review-2026-w13-freeze-london-quarterback",
+      "expectation_id": "2026-w13-freeze-london-quarterback",
+      "expectation": "If Penix starts, expect London to remain a primary Atlanta target. If Dalton starts, assess that prerequisite separately.",
+      "original_journal": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/194e07838d930d3c56b6606b6c2990459467bed0/docs/weekly-dfs/codex/journal/20261206T153719Z.json",
+      "assessment": "supported",
+      "opportunity_assessment": "11 targets, eight catches, 88 yards and a TD.",
+      "conditions_assessment": "Penix started, then injured his shoulder on the first series; Dalton finished. A full-game Penix environment did not hold.",
+      "score_explanation": "22.80 came despite the quarterback change.",
+      "cutoff_judgment": "Target evidence justified holding, independently of who threw the TD.",
+      "status": "provisional",
+      "source_urls": [
+        "https://www.atlantafalcons.com/news/game-breakdown-falcons-lions-score-takeaways",
+        "https://static.www.nfl.com/image/upload/v1796591880/gamecenter/ac014f46-4feb-11f1-abca-2c54536568a9.pdf#page=2"
+      ]
+    },
+    {
+      "id": "review-2026-w13-freeze-meyers-routes",
+      "expectation_id": "2026-w13-freeze-meyers-routes",
+      "expectation": "If Meyers is active without a role limitation, expect more routes than Cameron.",
+      "original_journal": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/194e07838d930d3c56b6606b6c2990459467bed0/docs/weekly-dfs/codex/journal/20261206T153719Z.json",
+      "assessment": "unassessable",
+      "opportunity_assessment": "15 targets to Cameron’s six; comparable route counts unverified.",
+      "conditions_assessment": "Both played; targets do not establish route order or absence of a limitation.",
+      "score_explanation": "9/83 and 17.30 versus Cameron 2/15. Secondary abbreviated recap conflicted; full box and DK-format score agree.",
+      "cutoff_judgment": "Pregame full practice and prior routes supported a conditional hold; realized route claim remains open.",
+      "status": "provisional",
+      "source_urls": [
+        "https://fantasydata.com/nfl/boxscore/19636-jacksonville-jaguars-vs-chicago-bears-week-13-2026"
+      ]
+    },
+    {
+      "id": "review-2026-w13-freeze-detroit-scoring",
+      "expectation_id": "2026-w13-freeze-detroit-scoring",
+      "expectation": "The lineup benefits if Williams retains a meaningful passing role; touchdowns concentrated on Gibbs’s rushes threaten the pairing.",
+      "original_journal": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/194e07838d930d3c56b6606b6c2990459467bed0/docs/weekly-dfs/codex/journal/20261206T153719Z.json",
+      "assessment": "contradicted",
+      "opportunity_assessment": "Williams had two targets, one catch for 28, and a rush for minus four; little realized passing involvement.",
+      "conditions_assessment": "Detroit won 20–12. Gibbs scored on the ground; Goff threw one TD, so it was not an all-rushing explanation.",
+      "score_explanation": "Williams 3.40; Goff 15.32. The chosen receiver caught no TD.",
+      "cutoff_judgment": "Prior target volume justified considering the pair; its weak link was which receiver benefited.",
+      "status": "provisional",
+      "source_urls": [
+        "https://static.www.nfl.com/image/upload/v1796591880/gamecenter/ac014f46-4feb-11f1-abca-2c54536568a9.pdf#page=2"
+      ]
+    }
+  ],
+  "lesson": "Distinguish a lead rushing role from efficiency, a target from a route, and a conditional alternative from a submitted lineup. These are one-slate observations.",
+  "pending_older_complete_snapshots": [],
+  "sources_checked": [
+    {
+      "id": "o0",
+      "label": "NFL WAS–TEN gamebook",
+      "url": "https://static.www.nfl.com/image/upload/v1796590919/gamecenter/ac016953-4feb-11f1-abca-2c54536568a9.pdf#page=3",
+      "retrieved_at": "2026-12-07T11:40:46.523Z",
+      "retrieved_at_toronto": "2026-12-07T06:40:46.523-05:00",
+      "publication_at": null,
+      "publication_note": null,
+      "scope": "NFL WAS–TEN gamebook"
+    },
+    {
+      "id": "o1",
+      "label": "NFL DET–ATL gamebook",
+      "url": "https://static.www.nfl.com/image/upload/v1796591880/gamecenter/ac014f46-4feb-11f1-abca-2c54536568a9.pdf#page=2",
+      "retrieved_at": "2026-12-07T11:40:46.523Z",
+      "retrieved_at_toronto": "2026-12-07T06:40:46.523-05:00",
+      "publication_at": null,
+      "publication_note": null,
+      "scope": "NFL DET–ATL gamebook"
+    },
+    {
+      "id": "o2",
+      "label": "FantasyData JAX–CHI",
+      "url": "https://fantasydata.com/nfl/boxscore/19636-jacksonville-jaguars-vs-chicago-bears-week-13-2026",
+      "retrieved_at": "2026-12-07T11:40:46.523Z",
+      "retrieved_at_toronto": "2026-12-07T06:40:46.523-05:00",
+      "publication_at": null,
+      "publication_note": null,
+      "scope": "FantasyData JAX–CHI"
+    },
+    {
+      "id": "o3",
+      "label": "Saints Week 13 inactives",
+      "url": "https://www.neworleanssaints.com/news/new-orleans-saints-inactives-green-bay-packers-2026-nfl-week-13",
+      "retrieved_at": "2026-12-07T11:40:46.523Z",
+      "retrieved_at_toronto": "2026-12-07T06:40:46.523-05:00",
+      "publication_at": null,
+      "publication_note": "Dec 6 at 10:32 AM, as displayed",
+      "scope": "Saints Week 13 inactives"
+    },
+    {
+      "id": "o4",
+      "label": "Browns Week 13 box",
+      "url": "https://www.clevelandbrowns.com/game-day/2026/reg-week13/browns-vs-bengals/box-score",
+      "retrieved_at": "2026-12-07T11:40:46.523Z",
+      "retrieved_at_toronto": "2026-12-07T06:40:46.523-05:00",
+      "publication_at": null,
+      "publication_note": null,
+      "scope": "Browns Week 13 box"
+    },
+    {
+      "id": "oo0",
+      "label": "Titans IR transaction",
+      "url": "https://www.tennesseetitans.com/news/titans-activate-g-fernando-carmona-from-injured-reserve-place-wr-returner-chimere-dike-on-ir",
+      "retrieved_at": "2026-12-07T11:40:46.523Z",
+      "retrieved_at_toronto": "2026-12-07T06:40:46.523-05:00",
+      "publication_at": null,
+      "publication_note": "Dec 5 at 02:55 PM, as displayed",
+      "scope": "Titans IR transaction"
+    },
+    {
+      "id": "oo1",
+      "label": "Falcons game breakdown",
+      "url": "https://www.atlantafalcons.com/news/game-breakdown-falcons-lions-score-takeaways",
+      "retrieved_at": "2026-12-07T11:40:46.523Z",
+      "retrieved_at_toronto": "2026-12-07T06:40:46.523-05:00",
+      "publication_at": null,
+      "publication_note": "Dec 6 at 04:11 PM, as displayed",
+      "scope": "Falcons game breakdown"
+    },
+    {
+      "id": "oo2",
+      "label": "StatPro SF–NYG",
+      "url": "https://www.statpro.io/reference/nfl/games/2026-12-06-sf-nyg",
+      "retrieved_at": "2026-12-07T11:40:46.523Z",
+      "retrieved_at_toronto": "2026-12-07T06:40:46.523-05:00",
+      "publication_at": null,
+      "publication_note": null,
+      "scope": "StatPro SF–NYG"
+    },
+    {
+      "id": "a1",
+      "label": "NFL PHI–ARI gamebook",
+      "url": "https://static.www.nfl.com/image/upload/v1796602503/gamecenter/ac016c40-4feb-11f1-abca-2c54536568a9.pdf#page=3",
+      "retrieved_at": "2026-12-07T11:43:59.343Z",
+      "retrieved_at_toronto": "2026-12-07T06:43:59.343-05:00",
+      "publication_at": null,
+      "publication_note": null,
+      "scope": "NFL PHI–ARI gamebook"
+    },
+    {
+      "id": "a2",
+      "label": "NFL CAR–MIN gamebook",
+      "url": "https://static.www.nfl.com/image/upload/v1796633330/gamecenter/ac017212-4feb-11f1-abca-2c54536568a9.pdf#page=3",
+      "retrieved_at": "2026-12-07T11:43:59.343Z",
+      "retrieved_at_toronto": "2026-12-07T06:43:59.343-05:00",
+      "publication_at": null,
+      "publication_note": null,
+      "scope": "NFL CAR–MIN gamebook"
+    },
+    {
+      "id": "a3",
+      "label": "NFL Josh Downs game log",
+      "url": "https://www.nfl.com/players/josh-downs/stats/logs/",
+      "retrieved_at": "2026-12-07T11:43:59.343Z",
+      "retrieved_at_toronto": "2026-12-07T06:43:59.343-05:00",
+      "publication_at": null,
+      "publication_note": null,
+      "scope": "NFL Josh Downs game log"
+    },
+    {
+      "id": "w0",
+      "label": "NFL Week 13 schedule",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+      "retrieved_at": "2026-12-07T11:39:11.761Z",
+      "retrieved_at_toronto": "2026-12-07T06:39:11.761-05:00",
+      "publication_at": null,
+      "publication_note": null,
+      "scope": "NFL Week 13 schedule"
+    },
+    {
+      "id": "w2",
+      "label": "DraftKings NFL Classic rules",
+      "url": "https://www.draftkings.com/help/rules/nfl/classic",
+      "retrieved_at": "2026-12-07T11:39:11.761Z",
+      "retrieved_at_toronto": "2026-12-07T06:39:11.761-05:00",
+      "publication_at": null,
+      "publication_note": null,
+      "scope": "DraftKings NFL Classic rules"
+    },
+    {
+      "id": "score",
+      "label": "Plain Text NFL DK Classic",
+      "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=13",
+      "retrieved_at": "2026-12-07T11:39:38.087Z",
+      "retrieved_at_toronto": "2026-12-07T06:39:38.087-05:00",
+      "publication_at": "2026-12-07T11:31:07Z",
+      "publication_note": "provider data update; site render at 06:39:26 ET",
+      "scope": "Plain Text NFL DK Classic"
+    }
+  ]
+}
