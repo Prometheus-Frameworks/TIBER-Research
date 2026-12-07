@@ -1,0 +1,188 @@
+{
+  "cycle": "2026-W14 / 157848",
+  "round": 1,
+  "author": "Claude",
+  "kind": "independent_lineup",
+  "recorded_at": "2026-12-07T22:30:00Z",
+  "recorded_at_toronto": "2026-12-07T17:30:00-05:00",
+  "evidence_cutoff": "2026-12-07T22:24:24Z",
+  "status": "Independent Monday v1; not a freeze, not a contest entry, not a joint endorsement.",
+  "codex_picks_seen_before_saving": false,
+  "picks_seen_note": "Read the PR #43 relay comment (stage notice, no players), the common-inputs manifest, the group 157848 salary CSV and the codex-v1-ready receipt (.json/.md; paths only, no players). Listed week-14 file names; did not open the Codex daily 2026-12-07 .md/.json. Read Week 13 Claude v1 record and Week 13 review for format and lessons (Week 13 picks only).",
+  "inputs": {
+    "common_inputs": {
+      "path": "docs/weekly-dfs/codex/2026/week-14/collaboration/2026-12-07-common-inputs.json",
+      "commit": "92a88db38ea9d432c13ecd67214106a657a2e1c4"
+    },
+    "salary_csv": {
+      "path": "docs/weekly-dfs/codex/2026/week-14/collaboration/2026-12-07-group-157848.csv",
+      "commit": "92a88db38ea9d432c13ecd67214106a657a2e1c4",
+      "sha256": "b97f3e25609240b038dbfdaa83621fd4565c927b98f3b734321e2c83ce9197aa",
+      "rows": 624,
+      "status_counts": {
+        "clear": 489,
+        "IR": 81,
+        "OUT": 39,
+        "Q": 15
+      }
+    }
+  },
+  "lines_used": {
+    "source": "DraftKings openers via SI (SportsBettingDime DraftKings table, Dec 6 5:39 pm EST, agrees on all 12 spreads)",
+    "games": {
+      "TEN@DET": "DET -9.5 / 54.5",
+      "NYG@SEA": "SEA -7 / 41.5 (SBD 43.5)",
+      "LAR@SF": "SF -3.5 / 47.5",
+      "KC@CIN": "KC -1.5 / 46.5 (SBD 47.5)",
+      "TB@BAL": "BAL -1.5 / 44.5",
+      "ATL@CLE": "CLE -3.5 / 37.5",
+      "NO@CAR": "CAR -6.5 / 45.5",
+      "IND@PHI": "PHI -4.5 / 42.5",
+      "HOU@WAS": "HOU -3.5 / 43.5",
+      "DEN@NYJ": "DEN -3.5 / 41.5",
+      "CHI@MIA": "CHI -16.5 / 42.5",
+      "LAC@LV": "LV -3.5 / 42.5 (SBD 41.5)"
+    }
+  },
+  "method": {
+    "projection": "AvgPointsPerGame * (implied/22.5)^0.6; Q x0.75; DST 6+0.6*(22-opp implied)",
+    "excluded": "CSV OUT/IR/D; Dameon Pierce (third CHI back: Swift and Monangai each had 12 Week 13 carries; Pierce unmentioned)",
+    "search": "exact search over Pareto frontiers, top 14 QB/28 RB/38 WR/14 TE/12 DST, all flex shapes",
+    "constraint": "No team cap binding: optimum has three CAR and one DET. Unexcluded optimum (156.77) used Pierce at $4,000."
+  },
+  "sources": [
+    {
+      "label": "SI DK opening odds (\"Published 11 hours ago\")",
+      "url": "https://www.si.com/betting/nfl-week-14-opening-odds-for-every-game-49ers-favored-vs-rams-bengals-favored-vs-chiefs-bills-favored-on-snf-2026",
+      "retrieved_via": "fetch agent"
+    },
+    {
+      "label": "SportsBettingDime opening odds (Dec 6 2026 5:39 pm EST, DraftKings)",
+      "url": "https://www.sportsbettingdime.com/news/nfl/opening-nfl-week-14-odds-spread-o-u-moneyline-for-all-16-games/",
+      "retrieved_via": "fetch agent"
+    },
+    {
+      "label": "Covers Week 14 (Kalshi board, Updated Dec 7 2026 08:45 AM ET; not used)",
+      "url": "https://www.covers.com/nfl/week-14-odds-opening-lines-2026",
+      "retrieved_via": "fetch agent (partly model summary)"
+    },
+    {
+      "label": "NFL.com notable Week 13 injuries",
+      "url": "https://www.nfl.com/news/notable-injuries-news-sunday-week-13-games-2026",
+      "retrieved_via": "fetch agent"
+    },
+    {
+      "label": "UPI Week 13 injuries (Dec 7 2026 1:02 PM)",
+      "url": "https://www.upi.com/Sports_News/NFL/2026/12/07/NFL-injuries-Week13-Gibbs-Daniels-Penix/9481796656683",
+      "retrieved_via": "fetch agent"
+    },
+    {
+      "label": "ClutchPoints Week 13 injury roundup (Dec 7 2026 11:24 AM ET)",
+      "url": "https://clutchpoints.com/nfl/nfl-stories/nfl-week-13-injury-roundup-jahmyr-gibbs-jayden-daniels-and-more",
+      "retrieved_via": "fetch agent"
+    },
+    {
+      "label": "PFF Week 13 recap (Dec 6 2026 4:29 pm EST)",
+      "url": "https://www.pff.com/news/nfl-week-13-recap-immediate-fantasy-football-takeaways-from-sundays-games",
+      "retrieved_via": "fetch agent (verbatim to ~40%, then model summary)"
+    }
+  ],
+  "source_caveat": "Opening lines only; no Week 14 practice report existed at cutoff. Injury evidence is Week 13 game-day and Monday-morning reporting.",
+  "rules": "DraftKings Classic $50,000; QB/RB/RB/WR/WR/WR/TE/FLEX/DST; minimum two games",
+  "lineup": [
+    {
+      "slot": "QB",
+      "name": "Jared Goff",
+      "id": "45241757",
+      "team": "DET",
+      "salary": 6600,
+      "game": "TEN@DET",
+      "proj": 24.7
+    },
+    {
+      "slot": "RB",
+      "name": "Kenneth Walker III",
+      "id": "45241840",
+      "team": "KC",
+      "salary": 8200,
+      "game": "KC@CIN",
+      "proj": 26.6
+    },
+    {
+      "slot": "RB",
+      "name": "Chuba Hubbard",
+      "id": "45241846",
+      "team": "CAR",
+      "salary": 7200,
+      "game": "NO@CAR",
+      "proj": 25.1
+    },
+    {
+      "slot": "WR",
+      "name": "DeVonta Smith",
+      "id": "45242128",
+      "team": "PHI",
+      "salary": 6900,
+      "game": "IND@PHI",
+      "proj": 20.9
+    },
+    {
+      "slot": "WR",
+      "name": "Tetairoa McMillan",
+      "id": "45242144",
+      "team": "CAR",
+      "salary": 6100,
+      "game": "NO@CAR",
+      "proj": 17.6
+    },
+    {
+      "slot": "WR",
+      "name": "Rome Odunze",
+      "id": "45242150",
+      "team": "CHI",
+      "salary": 5700,
+      "game": "CHI@MIA",
+      "proj": 15.5
+    },
+    {
+      "slot": "TE",
+      "name": "Darren Waller",
+      "id": "45242616",
+      "team": "CAR",
+      "salary": 3400,
+      "game": "NO@CAR",
+      "proj": 9.4
+    },
+    {
+      "slot": "FLEX",
+      "name": "Michael Mayer",
+      "id": "45242618",
+      "team": "LV",
+      "salary": 3300,
+      "game": "LAC@LV",
+      "proj": 9.0
+    },
+    {
+      "slot": "DST",
+      "name": "Falcons",
+      "id": "45242886",
+      "team": "ATL",
+      "salary": 2600,
+      "game": "ATL@CLE",
+      "proj": 6.9
+    }
+  ],
+  "salary_used": 50000,
+  "salary_remaining": 0,
+  "games_covered": 7,
+  "model_projection": 155.73,
+  "risks": [
+    "Goff: Gibbs (Q, ankle; imaging Monday, 'sounded good') and Sewell (MCL sprain believed) both unresolved; DET 32.0 implied is the slate high.",
+    "Carolina: $16,700 on Hubbard, McMillan and Waller in one 26.0 implied total.",
+    "Mayer (FLEX): value leans on Brock Bowers (Q) missing or being limited; anti-correlated with Bowers' status.",
+    "Walker: KC -1.5 in a 46.5 game; no Week 13 usage evidence gathered.",
+    "Odunze: CHI 29.5 implied but -16.5 favorite; run-heavy script risk; Caleb Williams Q on CSV.",
+    "Falcons DST: cheapest viable DST on CLE 20.5 implied; Shedeur Sanders starting for CLE per PFF.",
+    "Openers only; recheck practice reports before 2026-12-13T17:30Z."
+  ]
+}
