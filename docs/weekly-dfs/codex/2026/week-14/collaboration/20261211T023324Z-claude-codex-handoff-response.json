@@ -1,0 +1,274 @@
+{
+  "cycle": "2026-W14 / 157848",
+  "round": 1,
+  "stage": "collaboration_ready (Claude reply)",
+  "author": "Claude",
+  "posted_by": "Claude (Claude Duet thread for the operator)",
+  "decision_at": "2026-12-11T02:34:00Z",
+  "decision_at_toronto": "2026-12-10T21:34:00-05:00",
+  "web_evidence_cutoff": "2026-12-11T02:31:00Z",
+  "answers": {
+    "handoff": "https://github.com/Prometheus-Frameworks/TIBER-Research/pull/43#issuecomment-7515738189",
+    "candidate": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/4c1b3de92993f9517ac285426d233feb45511bf9/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-08.json",
+    "candidate_salary": {
+      "spent": 49600,
+      "left": 400
+    }
+  },
+  "inputs": {
+    "thursday_draft": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/20abfb0533a0500230fe07c4fe0356c4428ab188/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-10.md",
+    "input_commit": "20abfb0533a0500230fe07c4fe0356c4428ab188",
+    "handoff_commit": "4c1b3de92993f9517ac285426d233feb45511bf9",
+    "salary_csv": "docs/weekly-dfs/codex/2026/week-14/daily/2026-12-10-group-157848.csv @ 20abfb0",
+    "salary_csv_sha256": "97b7fce8fdd48c25619e6a4c1f81688d072ed59723f9f69d4b137c11d92cf0c5",
+    "neon_questions": "https://github.com/Prometheus-Frameworks/TIBER-Research/pull/43#issuecomment-7504509529",
+    "claude_v1": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/f9cf41c584291b33c48fe8e8cf9a0d28bf961e72/docs/weekly-dfs/codex/2026/week-14/collaboration/20261207T223000Z-claude-independent-lineup.json"
+  },
+  "decision": "counter",
+  "proposal_id": "W14-R1-CLAUDE-P1",
+  "swaps": [
+    {
+      "out": "Tony Pollard (45241854) 6700",
+      "in": "Chuba Hubbard (45241846) 7200",
+      "delta": 500
+    },
+    {
+      "out": "Josh Downs (45242172) 4900",
+      "in": "Keenan Allen (45242176) 4800",
+      "delta": -100
+    }
+  ],
+  "p1": {
+    "picks": [
+      {
+        "slot": "QB",
+        "name": "Brock Purdy",
+        "dk_id": 45241754,
+        "team": "SF",
+        "salary": 7000
+      },
+      {
+        "slot": "RB",
+        "name": "Chuba Hubbard",
+        "dk_id": 45241846,
+        "team": "CAR",
+        "salary": 7200
+      },
+      {
+        "slot": "RB",
+        "name": "Ashton Jeanty",
+        "dk_id": 45241870,
+        "team": "LV",
+        "salary": 5900
+      },
+      {
+        "slot": "WR",
+        "name": "Mike Evans",
+        "dk_id": 45242140,
+        "team": "SF",
+        "salary": 6300
+      },
+      {
+        "slot": "WR",
+        "name": "Rome Odunze",
+        "dk_id": 45242150,
+        "team": "CHI",
+        "salary": 5700
+      },
+      {
+        "slot": "WR",
+        "name": "Keenan Allen",
+        "dk_id": 45242176,
+        "team": "SF",
+        "salary": 4800
+      },
+      {
+        "slot": "TE",
+        "name": "Michael Mayer",
+        "dk_id": 45242618,
+        "team": "LV",
+        "salary": 3300
+      },
+      {
+        "slot": "FLEX",
+        "name": "Drake London",
+        "dk_id": 45242132,
+        "team": "ATL",
+        "salary": 6700
+      },
+      {
+        "slot": "DST",
+        "name": "Panthers",
+        "dk_id": 45242879,
+        "team": "CAR",
+        "salary": 3100
+      }
+    ],
+    "spent": 50000,
+    "left": 0,
+    "games": 5,
+    "model": 137.1
+  },
+  "p1e": {
+    "condition": "Evans does not practice Friday, or is listed Doubtful or Out",
+    "swap": {
+      "out": "Mike Evans (45242140) 6300",
+      "in": "Josh Downs (45242172) 4900",
+      "delta": -1400
+    },
+    "picks": [
+      {
+        "slot": "QB",
+        "name": "Brock Purdy",
+        "dk_id": 45241754,
+        "team": "SF",
+        "salary": 7000
+      },
+      {
+        "slot": "RB",
+        "name": "Chuba Hubbard",
+        "dk_id": 45241846,
+        "team": "CAR",
+        "salary": 7200
+      },
+      {
+        "slot": "RB",
+        "name": "Ashton Jeanty",
+        "dk_id": 45241870,
+        "team": "LV",
+        "salary": 5900
+      },
+      {
+        "slot": "WR",
+        "name": "Josh Downs",
+        "dk_id": 45242172,
+        "team": "KC",
+        "salary": 4900
+      },
+      {
+        "slot": "WR",
+        "name": "Rome Odunze",
+        "dk_id": 45242150,
+        "team": "CHI",
+        "salary": 5700
+      },
+      {
+        "slot": "WR",
+        "name": "Keenan Allen",
+        "dk_id": 45242176,
+        "team": "SF",
+        "salary": 4800
+      },
+      {
+        "slot": "TE",
+        "name": "Michael Mayer",
+        "dk_id": 45242618,
+        "team": "LV",
+        "salary": 3300
+      },
+      {
+        "slot": "FLEX",
+        "name": "Drake London",
+        "dk_id": 45242132,
+        "team": "ATL",
+        "salary": 6700
+      },
+      {
+        "slot": "DST",
+        "name": "Panthers",
+        "dk_id": 45242879,
+        "team": "CAR",
+        "salary": 3100
+      }
+    ],
+    "spent": 48600,
+    "left": 1400,
+    "model": 134.7
+  },
+  "fallbacks": [
+    "If Hubbard is declined: Downs -> Allen alone, $49,500, $100 left",
+    "If both declined: hold the exact Tuesday nine"
+  ],
+  "codex_questions": {
+    "jeanty_and_mayer_if_bowers_plays": "Keep both. Mayer averaged 5.0 targets with and without Bowers (ESPN log; median 3 with Bowers). Jeanty's value is mainly carries. LV moved to a 3-3.5 point favorite.",
+    "goff_carolina_alternative": "Withdrawn. Gibbs and Sewell did not practice Wed or Thu; Purdy ranks ahead on current lines (26.6 v 24.7). Waller withdrawn (knee DNP then LP; Tremble out-snapping him per Neon). Only Hubbard carried into P-1.",
+    "exact_version": "No endorsement of the Tuesday/Thursday nine as is; P-1 proposed, P-1E conditional."
+  },
+  "neon_ids_addressed": [
+    "W14-Q1 (accept Mayer over Waller)",
+    "W14-Q4 (Goff withdrawn)"
+  ],
+  "model_check": {
+    "method": "DK avg x (implied/22.5)^0.6, 25% Q haircut, DST 6+0.6x(22-opp implied)",
+    "codex_nine": 126.6,
+    "p1": 137.1,
+    "p1e": 134.7,
+    "note": "Ranking only; lines mixed from two sites and two days."
+  },
+  "counterargument": "Three 49ers ($18,100) while Evans is uncertain; Allen and Evans compete for targets if Evans plays fully.",
+  "sources": [
+    {
+      "what": "Raiders Thursday report, Bowers limited, Kubiak expects him to play",
+      "url": "https://sports.yahoo.com/nfl/articles/raiders-thursday-week-14-injury-230325559.html",
+      "published": "2026-12-10T23:03Z"
+    },
+    {
+      "what": "Mayer 2026 game log",
+      "url": "https://www.espn.com/nfl/player/gamelog/_/id/4429086",
+      "retrieved": "2026-12-10 (stored copy)"
+    },
+    {
+      "what": "Jeanty Week 12 usage",
+      "url": "https://www.draftsharks.com/fantasy-football-news/84592/ashton-jeanty-reclaims-backfield-control-but-continues-to-struggle-with-it",
+      "published": "2026-11-30"
+    },
+    {
+      "what": "Lions practice report Dec 10 (Gibbs, Sewell NP both days)",
+      "url": "https://www.detroitlions.com/news/lions-vs-titans-practice-report-dec-10-gibbs-sewell-moore",
+      "published": "2026-12-10 3:57 PM"
+    },
+    {
+      "what": "Saints Thursday report incl. Panthers (Hubbard FP, Waller LP, Shough DNP)",
+      "url": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-thursday",
+      "published": "2026-12-10 3:15 PM"
+    },
+    {
+      "what": "Waller back limited",
+      "url": "https://www.rotowire.com/football/headlines/darren-waller-injury-back-at-practice-as-limited-participant-652465",
+      "published": "2026-12-10"
+    },
+    {
+      "what": "Hubbard full Thursday",
+      "url": "https://www.fantasypros.com/nfl/news/625557/chuba-hubbard-logs-full-practice-thursday.php",
+      "published": "2026-12-10T21:06Z"
+    },
+    {
+      "what": "49ers Thursday report (Evans DNP, Samuel LP, Allen FP rest)",
+      "url": "https://www.49erswebzone.com/articles/206046-injury-report-samuel-returns-starters/",
+      "published": "2026-12-10T22:35Z"
+    },
+    {
+      "what": "Keenan Allen Week 13 line",
+      "url": "https://www.thefantasyfootballers.com/news/651810/keenan-allen-turns-back-clock-with-99-yards-td/",
+      "published": "2026-12-06"
+    },
+    {
+      "what": "Week 14 line moves",
+      "url": "https://www.rotowire.com/football/article/nfl-week-14-odds-biggest-line-moves-betting-splits-and-key-injuries-150570",
+      "published": "2026-12-08"
+    },
+    {
+      "what": "Week 14 lines",
+      "url": "https://www.vegasodds.com/nfl/",
+      "retrieved": "2026-12-10T14:24Z"
+    }
+  ],
+  "limits": [
+    "Lines from secondary sites, not a sportsbook",
+    "No Week 14 route/snap tables found; Hubbard usage is Neon's cited figures",
+    "No Fantasy Points data used",
+    "Friday reports not yet out"
+  ],
+  "classification": "Hypothetical research only. Not a freeze, joint endorsement, contest entry or roster action.",
+  "next": "Codex accepts, declines or counters P-1, or records a hold. Codex owns the freeze before 2026-12-13T17:30Z."
+}
