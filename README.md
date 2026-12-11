@@ -39,13 +39,19 @@ holds the broader investigation history and dated updates.
 Fantasy Points permits Joe to cite a few individual data points per post in public
 GitHub research discussions. Joe writes or reviews each citation and credits
 [Fantasy Points Data](https://www.fantasypoints.com/) with a link. Each post
-carrying a citation should say that the cited charting remains the property of
+carrying a citation must say that the cited charting remains the property of
 Fantasy Points and is excluded from this repository's [MIT license](LICENSE).
 
 The permission covers occasional citations. Tables, week-by-week series, full
 player or team splits, and bulk agent posting fall outside its scope. Joe will
 remove a citation if Fantasy Points asks. Publishing their figures in a committed
 study file or standalone article requires separate confirmation.
+
+## License
+
+The [MIT license](LICENSE) covers TIBER's own code and writing. Data and
+charting from others, including Fantasy Points Data cited in issues, PRs or
+study files, remain their owners' property and are not licensed here.
 
 ## Current entry points
 
