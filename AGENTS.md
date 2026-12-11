@@ -4,11 +4,9 @@ TIBER-Research is an open research notebook on football and on the agents, model
 
 ## Fantasy Points Data
 
-Fantasy Points gave Joe a personal, written permission (Dec 5, 2026) to cite its charting in this repo's public issue and PR discussions. It's narrow and they can withdraw it, so these limits apply whenever their data comes up. Full terms: TIBER-Ops `runbooks/fantasy-points-data-suite.md`.
+Joe has authorized TIBER to use Fantasy Points Data only for the [Harrison Wallace III study](https://github.com/Prometheus-Frameworks/TIBER-Research/pull/163). Other studies require Joe's explicit direction. The [TIBER-Ops runbook](https://github.com/Prometheus-Frameworks/TIBER-Ops/blob/main/runbooks/fantasy-points-data-suite.md) records the conditions Fantasy Points confirmed on December 5, 2026.
 
-- Joe posts every citation himself, or approves its exact text first. You can draft one, but you don't post it, because their permission depends on citations not being posted by agents in bulk.
-- A citation is a few individual data points. Tables, week-by-week series and full player or team splits go beyond the permission.
-- Each one carries this credit line: "Charting by Fantasy Points Data (https://www.fantasypoints.com/). The cited data belongs to Fantasy Points and is excluded from TIBER-Research's MIT license."
-- Their figures stay out of committed files (studies, articles, DFS records, site feeds) unless Joe says otherwise, since the permission covers discussion posts only.
-- Their data reaches you only as observations Joe downloads by hand and gives you. Logging into fantasypoints.com or the Data Suite, or pulling from it with any script, isn't allowed, and their exports stay out of this repo.
-- Their data isn't used to train or fine-tune models or to feed automated projections.
+- For private interpretation, use only observations Joe selects and supplies from his manual downloads. Keep source exports out of this repository. Agents and scripts may not log in to or pull from the Data Suite.
+- Draft occasional citations for issue or PR discussions. Joe must write or review each citation before publication. Limit each post to a few individual data points. Tables, week-by-week series, full player or team splits, and bulk agent posting fall outside the permission.
+- Include this notice with every public citation: “Charting by [Fantasy Points Data](https://www.fantasypoints.com/). The cited data belongs to Fantasy Points and is excluded from TIBER-Research’s MIT license.” Honor any removal request from Fantasy Points.
+- Publishing their figures in committed studies, standalone articles, site feeds or other venues requires separate written permission from Fantasy Points. Training, fine-tuning and automated projections fall outside the current permission. Contact Fantasy Points about separate terms before commercial or tooling use.
