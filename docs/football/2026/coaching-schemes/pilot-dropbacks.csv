@@ -1,0 +1,53 @@
+game_id,play_id,offense,qtr,clock,down,yards_to_go,actual_rushers,offensive_backfield_count,target_as_coded,result,package_evidence,individual_assignment_evidence,same_cohort_sensitivity
+2026_10_LA_ARI,88,ARI,1,14:22,2,9,4,1,T.McBride,complete,outside Rams offensive package sample,Not charted. A named target establishes reception eligibility on that play.,outside sample
+2026_10_LA_ARI,147,ARI,1,13:11,2,7,4,0,S.Fehoko,complete,outside Rams offensive package sample,Not charted. A named target establishes reception eligibility on that play.,outside sample
+2026_10_LA_ARI,178,ARI,1,12:25,1,10,4,1,H.Long,incomplete,outside Rams offensive package sample,Not charted. A named target establishes reception eligibility on that play.,outside sample
+2026_10_LA_ARI,213,ARI,1,12:19,2,10,4,1,T.McBride,complete,outside Rams offensive package sample,Not charted. A named target establishes reception eligibility on that play.,outside sample
+2026_10_LA_ARI,272,ARI,1,11:30,3,2,5,1,,sack,outside Rams offensive package sample,Not charted. A named target establishes reception eligibility on that play.,outside sample
+2026_10_LA_ARI,345,LA,1,10:41,1,10,4,1,K.Williams,complete,20: starting lineup + film,"Williams released on a swing, per Grisak. Corum assignment unknown.",included if 12/16/202 film line and NGS describe identical plays
+2026_10_LA_ARI,443,LA,1,08:14,2,10,4,2,K.Williams,incomplete,split backs: early targets per Solak,Williams was the target. Corum assignment unknown.,unresolved: four of seven non-TE incompletions if source cohorts match
+2026_10_LA_ARI,478,LA,1,08:10,3,10,5,2,B.Corum,complete,split backs: early targets per Solak,Corum was the target. Williams assignment unknown.,included if 12/16/202 film line and NGS describe identical plays
+2026_10_LA_ARI,536,LA,1,06:56,4,6,4,2,T.Atwell,complete,pony: Atwell explosive per Solak,Atwell was the target. Both backs’ assignments unknown.,included if 12/16/202 film line and NGS describe identical plays
+2026_10_LA_ARI,583,LA,1,06:15,1,9,5,1,T.Higbee,incomplete,TE targeted: ordinary 20 classification excluded,Target established. Other assignments unknown.,excluded: TE target
+2026_10_LA_ARI,640,LA,1,05:29,3,6,4,1,C.Daniels,incomplete,unresolved,Target or sack observable. Other assignments unknown.,unresolved: four of seven non-TE incompletions if source cohorts match
+2026_10_LA_ARI,719,ARI,1,05:22,1,10,5,1,D.Duvernay,complete,outside Rams offensive package sample,Not charted. A named target establishes reception eligibility on that play.,outside sample
+2026_10_LA_ARI,744,ARI,1,04:43,2,6,5,1,D.Duvernay,complete,outside Rams offensive package sample,Not charted. A named target establishes reception eligibility on that play.,outside sample
+2026_10_LA_ARI,837,ARI,1,02:23,3,10,4,1,Z.Knight,incomplete,outside Rams offensive package sample,Not charted. A named target establishes reception eligibility on that play.,outside sample
+2026_10_LA_ARI,910,LA,1,02:06,1,10,4,1,B.Corum,complete,split backs: early targets per Solak,Corum was the target. Williams assignment unknown.,included if 12/16/202 film line and NGS describe identical plays
+2026_10_LA_ARI,935,LA,1,01:22,2,8,4,2,C.Daniels,complete,pony: Daniels explosive per Solak,"Williams released from the backfield on the Daniels completion, per Solak. Corum assignment unknown.",included if 12/16/202 film line and NGS describe identical plays
+2026_10_LA_ARI,960,LA,1,00:47,1,10,4,1,T.Higbee,complete,TE targeted: ordinary 20 classification excluded,Target established. Other assignments unknown.,excluded: TE target
+2026_10_LA_ARI,1060,LA,2,14:17,2,8,4,1,K.Williams,complete,unresolved,Target or sack observable. Other assignments unknown.,included if 12/16/202 film line and NGS describe identical plays
+2026_10_LA_ARI,1085,LA,2,13:38,3,6,4,2,B.Corum,complete,unresolved,Target or sack observable. Other assignments unknown.,included if 12/16/202 film line and NGS describe identical plays
+2026_10_LA_ARI,1110,LA,2,12:59,1,10,5,2,,sack,unresolved,Target or sack observable. Other assignments unknown.,excluded: 10 yards lost if source cohorts match
+2026_10_LA_ARI,1133,LA,2,12:20,2,20,4,2,K.Mumpfield,interception,unresolved,Target or sack observable. Other assignments unknown.,unresolved: four of seven non-TE incompletions if source cohorts match
+2026_10_LA_ARI,1160,ARI,2,12:14,1,10,4,1,E.Wilkinson,complete,outside Rams offensive package sample,Not charted. A named target establishes reception eligibility on that play.,outside sample
+2026_10_LA_ARI,1192,ARI,2,11:49,2,11,4,0,H.Long,complete,outside Rams offensive package sample,Not charted. A named target establishes reception eligibility on that play.,outside sample
+2026_10_LA_ARI,1217,ARI,2,11:07,3,4,4,1,,sack,outside Rams offensive package sample,Not charted. A named target establishes reception eligibility on that play.,outside sample
+2026_10_LA_ARI,1291,LA,2,09:37,2,9,4,2,X.Smith,complete,unresolved,Target or sack observable. Other assignments unknown.,included if 12/16/202 film line and NGS describe identical plays
+2026_10_LA_ARI,1316,LA,2,09:13,1,10,4,2,B.Corum,incomplete,unresolved,Target or sack observable. Other assignments unknown.,unresolved: four of seven non-TE incompletions if source cohorts match
+2026_10_LA_ARI,1339,LA,2,09:09,2,10,5,2,,sack,unresolved,Target or sack observable. Other assignments unknown.,included: 5 yards lost if source cohorts match
+2026_10_LA_ARI,1390,LA,2,07:59,1,10,4,2,K.Williams,incomplete,unresolved,Target or sack observable. Other assignments unknown.,unresolved: four of seven non-TE incompletions if source cohorts match
+2026_10_LA_ARI,1413,LA,2,07:54,2,10,5,1,T.Higbee,complete,TE targeted: ordinary 20 classification excluded,Target established. Other assignments unknown.,excluded: TE target
+2026_10_LA_ARI,1438,LA,2,07:06,3,3,6,1,K.Williams,incomplete,unresolved,Target or sack observable. Other assignments unknown.,unresolved: four of seven non-TE incompletions if source cohorts match
+2026_10_LA_ARI,1516,ARI,2,06:17,2,6,4,1,Z.Jones,incomplete,outside Rams offensive package sample,Not charted. A named target establishes reception eligibility on that play.,outside sample
+2026_10_LA_ARI,1551,ARI,2,06:09,3,6,5,1,,sack,outside Rams offensive package sample,Not charted. A named target establishes reception eligibility on that play.,outside sample
+2026_10_LA_ARI,1673,LA,2,03:31,1,10,4,1,C.Parkinson,complete,TE targeted: ordinary 20 classification excluded,Target established. Other assignments unknown.,excluded: TE target
+2026_10_LA_ARI,1698,LA,2,02:51,2,9,4,2,K.Mumpfield,complete,pony: Mumpfield explosive per Solak,Mumpfield was the target. Both backs’ assignments unknown.,included if 12/16/202 film line and NGS describe identical plays
+2026_10_LA_ARI,1875,LA,2,01:09,3,5,4,1,T.Higbee,completed TD,TE targeted: ordinary 20 classification excluded,Target established. Other assignments unknown.,excluded: TE target
+2026_10_LA_ARI,1952,ARI,2,01:06,1,10,4,0,T.McBride,complete,outside Rams offensive package sample,Not charted. A named target establishes reception eligibility on that play.,outside sample
+2026_10_LA_ARI,1977,ARI,2,00:48,1,10,4,1,S.Fehoko,incomplete,outside Rams offensive package sample,Not charted. A named target establishes reception eligibility on that play.,outside sample
+2026_10_LA_ARI,2000,ARI,2,00:43,2,10,4,1,D.Duvernay,interception,outside Rams offensive package sample,Not charted. A named target establishes reception eligibility on that play.,outside sample
+2026_10_LA_ARI,2034,LA,2,00:31,1,10,4,2,T.Atwell,incomplete,unresolved,Target or sack observable. Other assignments unknown.,unresolved: four of seven non-TE incompletions if source cohorts match
+2026_10_LA_ARI,2057,LA,2,00:26,2,10,4,2,K.Mumpfield,complete,unresolved,Target or sack observable. Other assignments unknown.,included if 12/16/202 film line and NGS describe identical plays
+2026_10_LA_ARI,2082,LA,2,00:20,1,10,4,1,X.Smith,completed TD,20: club identifies Smith TD,Smith received the screen. Both backs’ assignments unknown.,included if 12/16/202 film line and NGS describe identical plays
+2026_10_LA_ARI,2147,ARI,2,00:13,1,10,3,1,,sack,outside Rams offensive package sample,Not charted. A named target establishes reception eligibility on that play.,outside sample
+2026_10_LA_ARI,2261,LA,3,13:39,3,7,4,2,K.Mumpfield,complete,pony: Mumpfield explosive per Solak,Mumpfield was the target. Both backs’ assignments unknown.,included if 12/16/202 film line and NGS describe identical plays
+2026_10_LA_ARI,2368,LA,3,11:05,2,1,4,1,C.Parkinson,complete,TE targeted: ordinary 20 classification excluded,Target established. Other assignments unknown.,excluded: TE target
+2026_10_LA_ARI,2468,ARI,3,10:17,1,10,4,1,H.Wallace,complete,outside Rams offensive package sample,Not charted. A named target establishes reception eligibility on that play.,outside sample
+2026_10_LA_ARI,2515,ARI,3,08:59,1,10,4,1,T.Allgeier,interception,outside Rams offensive package sample,Not charted. A named target establishes reception eligibility on that play.,outside sample
+2026_10_LA_ARI,2649,LA,3,06:03,1,10,5,1,D.Allen,completed TD,13: club identifies Allen TD,Allen ran the scoring route. Remaining TE assignments unknown.,excluded: TE target
+2026_10_LA_ARI,2758,ARI,3,04:42,3,6,4,1,T.McBride,complete,outside Rams offensive package sample,Not charted. A named target establishes reception eligibility on that play.,outside sample
+2026_10_LA_ARI,2783,ARI,3,04:11,4,2,4,1,,scramble,outside Rams offensive package sample,Not charted. A named target establishes reception eligibility on that play.,outside sample
+2026_10_LA_ARI,3100,ARI,4,14:55,1,10,4,0,T.McBride,complete,outside Rams offensive package sample,Not charted. A named target establishes reception eligibility on that play.,outside sample
+2026_10_LA_ARI,3169,ARI,4,13:13,2,5,4,1,,sack,outside Rams offensive package sample,Not charted. A named target establishes reception eligibility on that play.,outside sample
+2026_10_LA_ARI,3189,ARI,4,12:29,3,10,4,0,Z.Knight,incomplete,outside Rams offensive package sample,Not charted. A named target establishes reception eligibility on that play.,outside sample
