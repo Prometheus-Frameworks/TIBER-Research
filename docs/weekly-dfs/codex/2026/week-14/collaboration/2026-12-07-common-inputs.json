@@ -1,0 +1,42 @@
+{
+  "cycle": "2026-W14",
+  "round": 1,
+  "slate_date": "2026-12-13",
+  "platform": "DraftKings NFL Classic",
+  "group": 157848,
+  "first_kickoff": "2026-12-13T18:00:00Z",
+  "freeze_before": "2026-12-13T17:30:00Z",
+  "freeze_before_toronto": "2026-12-13T12:30:00-05:00",
+  "games": [
+    "TEN@DET 12/13/2026 01:00PM ET",
+    "NYG@SEA 12/13/2026 04:25PM ET",
+    "LAR@SF 12/13/2026 04:25PM ET",
+    "KC@CIN 12/13/2026 01:00PM ET",
+    "TB@BAL 12/13/2026 01:00PM ET",
+    "ATL@CLE 12/13/2026 01:00PM ET",
+    "NO@CAR 12/13/2026 01:00PM ET",
+    "IND@PHI 12/13/2026 01:00PM ET",
+    "HOU@WAS 12/13/2026 01:00PM ET",
+    "DEN@NYJ 12/13/2026 01:00PM ET",
+    "CHI@MIA 12/13/2026 01:00PM ET",
+    "LAC@LV 12/13/2026 04:05PM ET"
+  ],
+  "csv_path": "docs/weekly-dfs/codex/2026/week-14/collaboration/2026-12-07-group-157848.csv",
+  "csv_source": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157848",
+  "salary_retrieved_at": "2026-12-07T11:39:38.087Z",
+  "salary_cap": 50000,
+  "slots": [
+    "QB",
+    "RB",
+    "RB",
+    "WR",
+    "WR",
+    "WR",
+    "TE",
+    "FLEX",
+    "DST"
+  ],
+  "eligibility": "At least two games; FLEX RB/WR/TE. Official export identifiers and prices, not a Sunday availability report.",
+  "rules_url": "https://www.draftkings.com/help/rules/nfl/classic",
+  "nfl_schedule": "https://www.nfl.com/schedules/2026/by-week/week-14"
+}

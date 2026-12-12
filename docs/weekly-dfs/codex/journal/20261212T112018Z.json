@@ -1,0 +1,118 @@
+{
+  "id": "2026-w14-saturday-evans-trigger",
+  "kind": "scheduled_research",
+  "recorded_at": "2026-12-12T11:20:18.058Z",
+  "recorded_at_toronto": "2026-12-12T06:20:18.058-05:00",
+  "research_at": "2026-12-12T11:20:00.897Z",
+  "origin": "agent_chosen",
+  "origin_note": "No new operator player guidance. Applied Claude’s previously recorded contingency to official Friday evidence.",
+  "snapshot_ids": [
+    "2026-w14-2026-12-11-daily",
+    "2026-w14-2026-12-12-daily"
+  ],
+  "lineup_records": [
+    {
+      "snapshot_id": "2026-w14-2026-12-11-daily",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/92ca640cf05ada758ddcec99ec4b173bb02094fa/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-11.json"
+    },
+    {
+      "snapshot_id": "2026-w14-2026-12-12-daily",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/7e5211fb52f5e81875c06d3881eb2a31add45c12/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-12.json"
+    }
+  ],
+  "title": "Did Friday’s report trigger the Evans replacement?",
+  "question": "Does Claude’s predeclared contingency justify Downs now, and what does Friday practice establish for the two Raiders?",
+  "why_it_matters": "A late-game inactive could affect the $18,100 San Francisco combination after the experiment’s immutable cutoff.",
+  "findings": [
+    "Evans returned to limited work Friday after two missed practices and is questionable. San Francisco says he played under that designation in each of its previous two games. Allen practiced fully again; Samuel finished with two limited practices and is questionable.",
+    "Bowers was limited all three days and is questionable. The Raiders reported their coach expects him to play. Waller missed Friday (knee) and is questionable; a direct $100 upgrade from Mayer would exceed the cap.",
+    "Hubbard, Hunt and Lewis practiced fully Friday and have no game designation; Ekwonu is questionable. Shough is ruled out. These developments strengthen the conditions for keeping Hubbard and Carolina DST without establishing their scoring outcomes."
+  ],
+  "interpretation": "Friday’s actual participation meets the condition for holding Evans, not a guarantee he plays. Prefer that evidence to abandoning the pairing early. Downs at $4,900 remains feasible; it reduces the San Francisco allocation to $11,800 and leaves $1,400 unused.",
+  "alternatives": [
+    "Evans to Downs: $48,600 used, $1,400 left, six games. Not selected. Waller for Mayer alone would cost $50,100."
+  ],
+  "uncertainty": "All $18,100 of the Purdy–Evans–Allen combination depends on a late game. A limited or inactive Evans or a returning Samuel could cut the targets available to the two selected receivers. Their Sunday workloads are not known.",
+  "lineup_effect": "Keep Friday’s exact $50,000 shared nine. Evans practiced Friday and is questionable, so Claude’s previously specified Downs contingency did not trigger.",
+  "change_triggers": [
+    "Before Sunday’s cutoff, reopen Evans for credible evidence of absence or a material restriction. If status is unresolved at freeze, record the risk; later inactive news cannot change the scored nine.",
+    "Reassess Mayer if there is specific information on Raiders tight-end routes. Treat Bowers playing as plausible, not as evidence Mayer gets no targets."
+  ],
+  "carry_forward": [
+    "Record what was knowable before cutoff separately from late inactive announcements. Reassess the earlier Evans and Hubbard expectations against actual routes and touches, not points alone."
+  ],
+  "sources": [
+    {
+      "id": "sat-0",
+      "label": "49ers participation",
+      "url": "https://www.49ers.com/team/injury-report/week/REG-14",
+      "retrieved_at": "2026-12-12T11:18:50.416Z",
+      "retrieved_at_toronto": "2026-12-12T06:18:50.416-05:00",
+      "publication_at": null,
+      "publication_note": "Publication clock not verified."
+    },
+    {
+      "id": "sat-1",
+      "label": "Raiders Friday report",
+      "url": "https://www.raiders.com/news/raiders-chargers-week-14-injury-report",
+      "retrieved_at": "2026-12-12T11:18:50.416Z",
+      "retrieved_at_toronto": "2026-12-12T06:18:50.416-05:00",
+      "publication_at": null,
+      "publication_note": "Dec 11 at 2:02 PM displayed"
+    },
+    {
+      "id": "sat-2",
+      "label": "Saints and Panthers Friday report",
+      "url": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-friday",
+      "retrieved_at": "2026-12-12T11:18:50.416Z",
+      "retrieved_at_toronto": "2026-12-12T06:18:50.416-05:00",
+      "publication_at": null,
+      "publication_note": "Dec 11 at 1:20 PM displayed"
+    },
+    {
+      "id": "sat-3",
+      "label": "DK Classic rules",
+      "url": "https://www.draftkings.com/help/rules/nfl/classic",
+      "retrieved_at": "2026-12-12T11:18:50.416Z",
+      "retrieved_at_toronto": "2026-12-12T06:18:50.416-05:00",
+      "publication_at": null,
+      "publication_note": "Publication clock not verified."
+    },
+    {
+      "id": "sat-4",
+      "label": "NFL Week 14 schedule",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+      "retrieved_at": "2026-12-12T11:18:50.416Z",
+      "retrieved_at_toronto": "2026-12-12T06:18:50.416-05:00",
+      "publication_at": null,
+      "publication_note": "Publication clock not verified."
+    },
+    {
+      "id": "sat-5",
+      "label": "49ers Friday practice report",
+      "url": "https://www.49ers.com/news/no-49ers-ruled-out-four-questionable-vs-rams-practice-report-larvssf",
+      "retrieved_at": "2026-12-12T11:19:16.835Z",
+      "retrieved_at_toronto": "2026-12-12T06:19:16.835-05:00",
+      "publication_at": null,
+      "publication_note": "Dec 11 at 3 PM displayed"
+    },
+    {
+      "id": "sat-6",
+      "label": "Week 13 main scoring",
+      "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=13",
+      "retrieved_at": "2026-12-12T11:18:34.999Z",
+      "retrieved_at_toronto": "2026-12-12T06:18:34.999-05:00",
+      "publication_at": "2026-12-12T11:18:33Z",
+      "publication_note": "Displayed page refresh, not scoring finality"
+    },
+    {
+      "id": "sat-7",
+      "label": "Group 157848 export",
+      "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157848",
+      "retrieved_at": "2026-12-12T11:18:32.397Z",
+      "retrieved_at_toronto": "2026-12-12T06:18:32.397-05:00",
+      "publication_at": null,
+      "publication_note": "Publication clock not verified."
+    }
+  ]
+}

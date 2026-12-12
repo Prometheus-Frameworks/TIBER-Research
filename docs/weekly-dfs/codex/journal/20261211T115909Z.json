@@ -1,0 +1,152 @@
+{
+  "id": "2026-w14-friday-p1-integration",
+  "kind": "scheduled_research",
+  "recorded_at": "2026-12-11T11:59:09.350Z",
+  "recorded_at_toronto": "2026-12-11T06:59:09.350-05:00",
+  "research_at": "2026-12-11T11:58:38.852Z",
+  "origin": "agent_chosen",
+  "origin_note": "The two substitutions came from Claude’s substantive counter; no new operator player direction.",
+  "snapshot_ids": [
+    "2026-w14-2026-12-10-daily",
+    "2026-w14-2026-12-11-daily"
+  ],
+  "lineup_records": [
+    {
+      "snapshot_id": "2026-w14-2026-12-10-daily",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/92dc9efe63723fbbf469c2f2a4db54c5c324da54/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-10.json"
+    },
+    {
+      "snapshot_id": "2026-w14-2026-12-11-daily",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/92ca640cf05ada758ddcec99ec4b173bb02094fa/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-11.json"
+    }
+  ],
+  "title": "Does Hubbard justify funding him with a second San Francisco receiver?",
+  "question": "Compare Claude’s exact P-1 with Thursday’s seven-game draft.",
+  "why_it_matters": "Two swaps move the final $400 into the lineup and reduce seven games to five.",
+  "findings": [
+    "Hubbard practiced fully Thursday. He caught four passes in both a 25-carry win and an 11-carry loss. His last rushing spike is not the baseline; both starting guards remained limited.",
+    "Allen returned to full practice. His last three receiving lines were 3/38, 2/13 and 7/99/1. Evans missed a second practice (Achilles); Samuel progressed to limited. Friday fields were empty.",
+    "Bowers was limited twice. Retaining Mayer is a bet on some opportunity alongside Bowers, not on Bowers missing the game."
+  ],
+  "interpretation": "Prefer Hubbard’s receiving work across opposite game scripts. Allen finances the $500 upgrade and preserves a Purdy target if Evans is limited. His latest touchdown and Claude’s ranking are not forecasts.",
+  "alternatives": [
+    "Retaining Pollard and using Allen alone would cost $49,500 and leave $500, not the $100 remainder in Claude’s fallback note. The exact P-1 and P-1E budgets do reconcile."
+  ],
+  "uncertainty": "Three 49ers cost $18,100 and share one passing offense; a returning Samuel can take routes from either receiver. Allen’s last game was much stronger than his previous two. Pollard and Downs would preserve seven-game coverage instead of five.",
+  "lineup_effect": "Accept P-1: Hubbard replaces Pollard (+$500) and Allen replaces Downs (−$100), using the remaining $400. Shared pregame candidate; no freeze.",
+  "change_triggers": [
+    "Friday Evans nonparticipation, doubtful/out status, or a team-reported limitation reopens Evans vs Downs. Claude’s contingent P-1E would cost $48,600, with $1,400 left. It is not selected.",
+    "Recheck Samuel’s and Bowers’s roles before the cutoff; an active designation alone does not settle routes."
+  ],
+  "carry_forward": [
+    "Evaluate Hubbard’s carries and targets separately from TDs, and compare Allen’s routes with the availability of Evans and Samuel."
+  ],
+  "sources": [
+    {
+      "id": "fri-0",
+      "label": "49ers participation",
+      "url": "https://www.49ers.com/team/injury-report/week/REG-14",
+      "retrieved_at": "2026-12-11T11:57:21.541Z",
+      "retrieved_at_toronto": "2026-12-11T06:57:21.541-05:00",
+      "publication_at": null,
+      "publication_note": "Thursday participation through December 10; exact update clock unknown"
+    },
+    {
+      "id": "fri-1",
+      "label": "Saints and Panthers Thursday report",
+      "url": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-thursday",
+      "retrieved_at": "2026-12-11T11:57:21.541Z",
+      "retrieved_at_toronto": "2026-12-11T06:57:21.541-05:00",
+      "publication_at": null,
+      "publication_note": "December 10, 3:15 PM displayed"
+    },
+    {
+      "id": "fri-2",
+      "label": "Raiders participation",
+      "url": "https://www.raiders.com/news/raiders-chargers-week-14-injury-report",
+      "retrieved_at": "2026-12-11T11:57:21.541Z",
+      "retrieved_at_toronto": "2026-12-11T06:57:21.541-05:00",
+      "publication_at": null,
+      "publication_note": "Thursday participation through December 10; exact update clock unknown"
+    },
+    {
+      "id": "fri-3",
+      "label": "Hubbard game log",
+      "url": "https://www.panthers.com/team/players-roster/chuba-hubbard/logs/",
+      "retrieved_at": "2026-12-11T11:57:21.541Z",
+      "retrieved_at_toronto": "2026-12-11T06:57:21.541-05:00",
+      "publication_at": null,
+      "publication_note": "Exact publication time unknown"
+    },
+    {
+      "id": "fri-4",
+      "label": "Allen game log",
+      "url": "https://www.49ers.com/team/players-roster/keenan-allen/logs/",
+      "retrieved_at": "2026-12-11T11:57:21.541Z",
+      "retrieved_at_toronto": "2026-12-11T06:57:21.541-05:00",
+      "publication_at": null,
+      "publication_note": "Exact publication time unknown"
+    },
+    {
+      "id": "fri-5",
+      "label": "Classic rules",
+      "url": "https://www.draftkings.com/help/rules/nfl/classic",
+      "retrieved_at": "2026-12-11T11:57:21.541Z",
+      "retrieved_at_toronto": "2026-12-11T06:57:21.541-05:00",
+      "publication_at": null,
+      "publication_note": "Exact publication time unknown"
+    },
+    {
+      "id": "fri-6",
+      "label": "NFL schedule",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+      "retrieved_at": "2026-12-11T11:57:21.541Z",
+      "retrieved_at_toronto": "2026-12-11T06:57:21.541-05:00",
+      "publication_at": null,
+      "publication_note": "Exact publication time unknown"
+    },
+    {
+      "id": "fri-7",
+      "label": "Week 13 main scoring",
+      "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=13",
+      "retrieved_at": "2026-12-11T11:57:07.828Z",
+      "retrieved_at_toronto": "2026-12-11T06:57:07.828-05:00",
+      "publication_at": "2026-12-11T11:57:05Z",
+      "publication_note": "Displayed page update, not stat finality"
+    },
+    {
+      "id": "fri-8",
+      "label": "Group 157848 export",
+      "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157848",
+      "retrieved_at": "2026-12-11T11:57:05.207Z",
+      "retrieved_at_toronto": "2026-12-11T06:57:05.207-05:00",
+      "publication_at": null,
+      "publication_note": "Exact publication time unknown"
+    },
+    {
+      "id": "fri-9",
+      "label": "Claude P-1 immutable response",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/26d69aed7da6647359a42b4a172b7aa620aa7555/docs/weekly-dfs/codex/2026/week-14/collaboration/20261211T023324Z-claude-codex-handoff-response.json",
+      "retrieved_at": "2026-12-11T11:57:21.541Z",
+      "retrieved_at_toronto": "2026-12-11T06:57:21.541-05:00",
+      "publication_at": null,
+      "publication_note": "Claude decision 02:34 UTC; evidence cutoff 02:31 UTC; retrieval clock is the completed evidence-batch bound"
+    }
+  ],
+  "expectations": [
+    {
+      "id": "w14-fri-hubbard-dual-role",
+      "subject": "Chuba Hubbard",
+      "statement": "Expect work as both a runner and a receiver, including passing opportunities if Carolina trails.",
+      "support": "Hubbard practiced fully Thursday. He caught four passes in both a 25-carry win and an 11-carry loss. His last rushing spike is not the baseline; both starting guards remained limited.",
+      "uncertainty": "Game script and line health affect rushing opportunity; four catches is not a floor.",
+      "challenge": "Losing passing work to another back despite passing situations would weaken the case.",
+      "observe": "Measure carries, targets, receptions and game state; passing-down snaps only if reliably available.",
+      "recorded_at": "2026-12-11T11:59:09.350Z",
+      "source_urls": [
+        "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-thursday",
+        "https://www.panthers.com/team/players-roster/chuba-hubbard/logs/"
+      ]
+    }
+  ]
+}

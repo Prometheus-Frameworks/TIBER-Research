@@ -1,0 +1,1346 @@
+{
+  "week": 11,
+  "season": 2026,
+  "kind": "first_postgame_comparison",
+  "recorded_at": "2026-11-23T11:46:10Z",
+  "recorded_at_toronto": "2026-11-23T06:46:10-05:00",
+  "status": "provisional",
+  "finality": "All ten games final. Recalculation, not an official contest settlement; stat corrections remain possible.",
+  "previous_review": null,
+  "freeze_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/5d70c9c75568f3bccb235d944d5f3d00c4a11d54/docs/weekly-dfs/codex/2026/week-11/freeze/20261122T155944Z.json",
+  "expectation_refs": [
+    {
+      "id": "2026-w11-pickens-role-1117",
+      "recorded_at": "2026-11-17T11:52:14Z",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/ed581e4a7a40f8f3a9adf5acfb08776038345d36/docs/weekly-dfs/codex/journal/20261117T115214Z.json",
+      "bound": true
+    },
+    {
+      "id": "2026-w11-tyson-role-1117",
+      "recorded_at": "2026-11-17T11:52:14Z",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/ed581e4a7a40f8f3a9adf5acfb08776038345d36/docs/weekly-dfs/codex/journal/20261117T115214Z.json",
+      "bound": true
+    },
+    {
+      "id": "2026-w11-ayomanor-condition-20261117T163712Z",
+      "recorded_at": "2026-11-17T16:37:12Z",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/7d17110ebb6d7906965dd45037dd7c32a87865ca/docs/weekly-dfs/codex/journal/20261117T163712Z.json",
+      "bound": true
+    },
+    {
+      "id": "2026-w11-pit-pressure-condition-20261117T163712Z",
+      "recorded_at": "2026-11-17T16:37:12Z",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/7d17110ebb6d7906965dd45037dd7c32a87865ca/docs/weekly-dfs/codex/journal/20261117T163712Z.json",
+      "bound": true
+    },
+    {
+      "id": "2026-w11-cook-rushing-role-20261117T163712Z",
+      "recorded_at": "2026-11-17T16:37:12Z",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/7d17110ebb6d7906965dd45037dd7c32a87865ca/docs/weekly-dfs/codex/journal/20261117T163712Z.json",
+      "bound": true
+    },
+    {
+      "id": "2026-w11-tyson-health-role-20261119T111008Z",
+      "recorded_at": "2026-11-19T11:10:08Z",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/c940a79221091fa83515dca3549a85a187275d85/docs/weekly-dfs/codex/journal/20261119T111008Z.json",
+      "bound": true
+    },
+    {
+      "id": "2026-w11-johnson-lead-role-20261121T110954Z",
+      "recorded_at": "2026-11-21T11:09:54Z",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/f499e8a4e1cab3371e29489382b9b4ad964eb90e/docs/weekly-dfs/codex/journal/20261121T110954Z.json",
+      "bound": true
+    }
+  ],
+  "rules_url": "https://www.draftkings.com/help/rules/nfl/classic",
+  "calculation": "Passing .04/yd, 4/TD, −1/INT, +3 at 300; rushing and receiving .1/yd, 6/TD, independent +3 at 100; 1/reception. −1 lost fumble, +2 successful conversion, +6 return/offensive fumble TD. None of these additional scoring events applied to selected skill players. Defense: sacks 1; INT or fumble recovery 2; safety/block 2; TD 6; conversion return 2 plus official PA tier. All opposing scoring was chargeable for the two DSTs. DAL 5+2−1=6; PIT 3+2+1=6. No blocks or return scores for either. See categories and game scoring summaries.",
+  "scores": {
+    "Dak Prescott": {
+      "points": 38.9,
+      "categories": {
+        "passing": {
+          "C/ATT": "28/33",
+          "YDS": "325",
+          "AVG": "9.8",
+          "TD": "4",
+          "INT": "0",
+          "SACKS": "0-0",
+          "QBR": "96.7",
+          "RTG": "147.3"
+        },
+        "rushing": {
+          "CAR": "4",
+          "YDS": "9",
+          "AVG": "2.3",
+          "TD": "1",
+          "LONG": "6"
+        }
+      },
+      "game": "TEN @ DAL",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873073"
+    },
+    "James Cook III": {
+      "points": 17.2,
+      "categories": {
+        "rushing": {
+          "CAR": "22",
+          "YDS": "89",
+          "AVG": "4.0",
+          "TD": "1",
+          "LONG": "13"
+        },
+        "receiving": {
+          "REC": "2",
+          "YDS": "3",
+          "AVG": "1.5",
+          "TD": "0",
+          "LONG": "2",
+          "TGTS": "2"
+        }
+      },
+      "game": "MIA @ BUF",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873070"
+    },
+    "Emmett Johnson": {
+      "points": 27.3,
+      "categories": {
+        "rushing": {
+          "CAR": "23",
+          "YDS": "105",
+          "AVG": "4.6",
+          "TD": "1",
+          "LONG": "16"
+        },
+        "receiving": {
+          "REC": "4",
+          "YDS": "38",
+          "AVG": "9.5",
+          "TD": "0",
+          "LONG": "12",
+          "TGTS": "4"
+        }
+      },
+      "game": "ARI @ KC",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873067"
+    },
+    "George Pickens": {
+      "points": 26.8,
+      "categories": {
+        "rushing": {
+          "CAR": "1",
+          "YDS": "6",
+          "AVG": "6.0",
+          "TD": "0",
+          "LONG": "6"
+        },
+        "receiving": {
+          "REC": "7",
+          "YDS": "102",
+          "AVG": "14.6",
+          "TD": "1",
+          "LONG": "31",
+          "TGTS": "10"
+        }
+      },
+      "game": "TEN @ DAL",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873073"
+    },
+    "Rashee Rice": {
+      "points": 11.3,
+      "categories": {
+        "receiving": {
+          "REC": "6",
+          "YDS": "53",
+          "AVG": "8.8",
+          "TD": "0",
+          "LONG": "15",
+          "TGTS": "6"
+        }
+      },
+      "game": "ARI @ KC",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873067"
+    },
+    "Jordyn Tyson": {
+      "points": 2,
+      "categories": {
+        "passing": {
+          "C/ATT": "0/1",
+          "YDS": "0",
+          "AVG": "0.0",
+          "TD": "0",
+          "INT": "0",
+          "SACKS": "0-0",
+          "QBR": "15.8",
+          "RTG": "39.6"
+        },
+        "rushing": {
+          "CAR": "1",
+          "YDS": "4",
+          "AVG": "4.0",
+          "TD": "0",
+          "LONG": "4"
+        },
+        "receiving": {
+          "REC": "1",
+          "YDS": "6",
+          "AVG": "6.0",
+          "TD": "0",
+          "LONG": "6",
+          "TGTS": "2"
+        }
+      },
+      "game": "NO @ CHI",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873071"
+    },
+    "Sam LaPorta": {
+      "points": 9.2,
+      "categories": {
+        "receiving": {
+          "REC": "3",
+          "YDS": "62",
+          "AVG": "20.7",
+          "TD": "0",
+          "LONG": "47",
+          "TGTS": "6"
+        }
+      },
+      "game": "TB @ DET",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873072"
+    },
+    "Pat Freiermuth": {
+      "points": 9,
+      "categories": {
+        "rushing": {
+          "CAR": "1",
+          "YDS": "1",
+          "AVG": "1.0",
+          "TD": "0",
+          "LONG": "1"
+        },
+        "receiving": {
+          "REC": "5",
+          "YDS": "39",
+          "AVG": "7.8",
+          "TD": "0",
+          "LONG": "13",
+          "TGTS": "5"
+        }
+      },
+      "game": "PIT @ PHI",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873076"
+    },
+    "Javonte Williams": {
+      "points": 24.1,
+      "categories": {
+        "rushing": {
+          "CAR": "18",
+          "YDS": "67",
+          "AVG": "3.7",
+          "TD": "1",
+          "LONG": "11"
+        },
+        "receiving": {
+          "REC": "3",
+          "YDS": "24",
+          "AVG": "8.0",
+          "TD": "1",
+          "LONG": "11",
+          "TGTS": "3"
+        }
+      },
+      "game": "TEN @ DAL",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873073"
+    },
+    "Elic Ayomanor": {
+      "points": 5.7,
+      "categories": {
+        "receiving": {
+          "REC": "3",
+          "YDS": "27",
+          "AVG": "9.0",
+          "TD": "0",
+          "LONG": "12",
+          "TGTS": "3"
+        }
+      },
+      "game": "TEN @ DAL",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873073"
+    },
+    "Jakobi Meyers": {
+      "points": 12.5,
+      "categories": {
+        "receiving": {
+          "REC": "4",
+          "YDS": "85",
+          "AVG": "21.3",
+          "TD": "0",
+          "LONG": "26",
+          "TGTS": "10"
+        },
+        "defensive": {
+          "TOT": "1",
+          "SOLO": "1",
+          "SACKS": "0",
+          "TFL": "0",
+          "PD": "0",
+          "QB HTS": "0",
+          "TD": "0"
+        }
+      },
+      "game": "JAX @ NYG",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873069"
+    },
+    "Tony Pollard": {
+      "points": 14,
+      "categories": {
+        "rushing": {
+          "CAR": "21",
+          "YDS": "110",
+          "AVG": "5.2",
+          "TD": "0",
+          "LONG": "14"
+        },
+        "receiving": {
+          "REC": "0",
+          "YDS": "0",
+          "AVG": "0.0",
+          "TD": "0",
+          "LONG": "0",
+          "TGTS": "1"
+        }
+      },
+      "game": "TEN @ DAL",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873073"
+    },
+    "Ryan Flournoy": {
+      "points": 2.1,
+      "categories": {
+        "receiving": {
+          "REC": "1",
+          "YDS": "11",
+          "AVG": "11.0",
+          "TD": "0",
+          "LONG": "11",
+          "TGTS": "1"
+        }
+      },
+      "game": "TEN @ DAL",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873073"
+    },
+    "Chimere Dike": {
+      "points": 13.3,
+      "categories": {
+        "rushing": {
+          "CAR": "1",
+          "YDS": "4",
+          "AVG": "4.0",
+          "TD": "0",
+          "LONG": "4"
+        },
+        "receiving": {
+          "REC": "6",
+          "YDS": "69",
+          "AVG": "11.5",
+          "TD": "0",
+          "LONG": "22",
+          "TGTS": "7"
+        },
+        "fumbles": {
+          "FUM": "1",
+          "LOST": "0",
+          "REC": "1"
+        },
+        "kickReturns": {
+          "NO": "6",
+          "YDS": "127",
+          "AVG": "21.2",
+          "LONG": "27",
+          "TD": "0"
+        }
+      },
+      "game": "TEN @ DAL",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873073"
+    },
+    "Dallas Cowboys": {
+      "points": 6,
+      "pa": 30,
+      "sacks": 5,
+      "opponent_fumbles_recovered": 1,
+      "other_scoring_events": 0,
+      "game": "TEN @ DAL",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873073"
+    },
+    "Pittsburgh Steelers": {
+      "points": 6,
+      "pa": 19,
+      "sacks": 3,
+      "opponent_fumbles_recovered": 1,
+      "other_scoring_events": 0,
+      "game": "PIT @ PHI",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873076"
+    },
+    "Dalton Kincaid": {
+      "points": 0,
+      "status": "inactive",
+      "source_url": "https://www.buffalobills.com/news/buffalo-bills-inactives-vs-dolphins-week-11"
+    }
+  },
+  "lineups": [
+    {
+      "id": "2026-w11-2026-11-16-daily",
+      "source": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/c67168056d021d188863cd30bc06a35f1188a097/docs/weekly-dfs/codex/2026/week-11/daily/2026-11-16.md",
+      "spent": 0,
+      "remaining": 50000,
+      "picks": [],
+      "points": null
+    },
+    {
+      "id": "2026-w11-2026-11-17-daily",
+      "source": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/078ea5e002f3eeb5fe15197fdd562b3f4f5d6906/docs/weekly-dfs/codex/2026/week-11/daily/2026-11-17.md",
+      "spent": 49900,
+      "remaining": 100,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Dak Prescott",
+          "salary": 6700,
+          "actual_points": 38.9
+        },
+        {
+          "slot": "RB",
+          "player": "James Cook III",
+          "salary": 7900,
+          "actual_points": 17.2
+        },
+        {
+          "slot": "RB",
+          "player": "Emmett Johnson",
+          "salary": 6000,
+          "actual_points": 27.3
+        },
+        {
+          "slot": "WR",
+          "player": "George Pickens",
+          "salary": 6800,
+          "actual_points": 26.8
+        },
+        {
+          "slot": "WR",
+          "player": "Rashee Rice",
+          "salary": 6100,
+          "actual_points": 11.3
+        },
+        {
+          "slot": "WR",
+          "player": "Jordyn Tyson",
+          "salary": 5200,
+          "actual_points": 2
+        },
+        {
+          "slot": "TE",
+          "player": "Sam LaPorta",
+          "salary": 4400,
+          "actual_points": 9.2
+        },
+        {
+          "slot": "FLEX",
+          "player": "Pat Freiermuth",
+          "salary": 3900,
+          "actual_points": 9
+        },
+        {
+          "slot": "DST",
+          "player": "Dallas Cowboys",
+          "salary": 2900,
+          "actual_points": 6
+        }
+      ],
+      "points": 147.7
+    },
+    {
+      "id": "2026-w11-editor-integration-20261117T163504Z",
+      "source": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/82a53202ef5d8fdffb1c06112d8e6c5e360c273a/docs/weekly-dfs/codex/2026/week-11/daily/20261117T163504Z-editor-integration.md",
+      "spent": 49800,
+      "remaining": 200,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Dak Prescott",
+          "salary": 6700,
+          "actual_points": 38.9
+        },
+        {
+          "slot": "RB",
+          "player": "James Cook III",
+          "salary": 7900,
+          "actual_points": 17.2
+        },
+        {
+          "slot": "RB",
+          "player": "Javonte Williams",
+          "salary": 7300,
+          "actual_points": 24.1
+        },
+        {
+          "slot": "WR",
+          "player": "George Pickens",
+          "salary": 6800,
+          "actual_points": 26.8
+        },
+        {
+          "slot": "WR",
+          "player": "Jordyn Tyson",
+          "salary": 5200,
+          "actual_points": 2
+        },
+        {
+          "slot": "WR",
+          "player": "Elic Ayomanor",
+          "salary": 3700,
+          "actual_points": 5.7
+        },
+        {
+          "slot": "TE",
+          "player": "Sam LaPorta",
+          "salary": 4400,
+          "actual_points": 9.2
+        },
+        {
+          "slot": "FLEX",
+          "player": "Jakobi Meyers",
+          "salary": 4500,
+          "actual_points": 12.5
+        },
+        {
+          "slot": "DST",
+          "player": "Pittsburgh Steelers",
+          "salary": 3300,
+          "actual_points": 6
+        }
+      ],
+      "points": 142.4
+    },
+    {
+      "id": "2026-w11-2026-11-18-daily",
+      "source": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/cda901f8217aa0a94beb1010d69ef696d1fb194c/docs/weekly-dfs/codex/2026/week-11/daily/2026-11-18.md",
+      "spent": 49800,
+      "remaining": 200,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Dak Prescott",
+          "salary": 6700,
+          "actual_points": 38.9
+        },
+        {
+          "slot": "RB",
+          "player": "James Cook III",
+          "salary": 7900,
+          "actual_points": 17.2
+        },
+        {
+          "slot": "RB",
+          "player": "Javonte Williams",
+          "salary": 7300,
+          "actual_points": 24.1
+        },
+        {
+          "slot": "WR",
+          "player": "George Pickens",
+          "salary": 6800,
+          "actual_points": 26.8
+        },
+        {
+          "slot": "WR",
+          "player": "Jordyn Tyson",
+          "salary": 5200,
+          "actual_points": 2
+        },
+        {
+          "slot": "WR",
+          "player": "Elic Ayomanor",
+          "salary": 3700,
+          "actual_points": 5.7
+        },
+        {
+          "slot": "TE",
+          "player": "Sam LaPorta",
+          "salary": 4400,
+          "actual_points": 9.2
+        },
+        {
+          "slot": "FLEX",
+          "player": "Jakobi Meyers",
+          "salary": 4500,
+          "actual_points": 12.5
+        },
+        {
+          "slot": "DST",
+          "player": "Pittsburgh Steelers",
+          "salary": 3300,
+          "actual_points": 6
+        }
+      ],
+      "points": 142.4
+    },
+    {
+      "id": "2026-w11-2026-11-19-daily",
+      "source": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/c940a79221091fa83515dca3549a85a187275d85/docs/weekly-dfs/codex/2026/week-11/daily/2026-11-19.md",
+      "spent": 49800,
+      "remaining": 200,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Dak Prescott",
+          "salary": 6700,
+          "actual_points": 38.9
+        },
+        {
+          "slot": "RB",
+          "player": "James Cook III",
+          "salary": 7900,
+          "actual_points": 17.2
+        },
+        {
+          "slot": "RB",
+          "player": "Javonte Williams",
+          "salary": 7300,
+          "actual_points": 24.1
+        },
+        {
+          "slot": "WR",
+          "player": "George Pickens",
+          "salary": 6800,
+          "actual_points": 26.8
+        },
+        {
+          "slot": "WR",
+          "player": "Jordyn Tyson",
+          "salary": 5200,
+          "actual_points": 2
+        },
+        {
+          "slot": "WR",
+          "player": "Elic Ayomanor",
+          "salary": 3700,
+          "actual_points": 5.7
+        },
+        {
+          "slot": "TE",
+          "player": "Sam LaPorta",
+          "salary": 4400,
+          "actual_points": 9.2
+        },
+        {
+          "slot": "FLEX",
+          "player": "Jakobi Meyers",
+          "salary": 4500,
+          "actual_points": 12.5
+        },
+        {
+          "slot": "DST",
+          "player": "Pittsburgh Steelers",
+          "salary": 3300,
+          "actual_points": 6
+        }
+      ],
+      "points": 142.4
+    },
+    {
+      "id": "2026-w11-2026-11-20-daily",
+      "source": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/94c97fa2fed2099cb39126e1c237a192b5e1a362/docs/weekly-dfs/codex/2026/week-11/daily/2026-11-20.md",
+      "spent": 49800,
+      "remaining": 200,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Dak Prescott",
+          "salary": 6700,
+          "actual_points": 38.9
+        },
+        {
+          "slot": "RB",
+          "player": "James Cook III",
+          "salary": 7900,
+          "actual_points": 17.2
+        },
+        {
+          "slot": "RB",
+          "player": "Javonte Williams",
+          "salary": 7300,
+          "actual_points": 24.1
+        },
+        {
+          "slot": "WR",
+          "player": "George Pickens",
+          "salary": 6800,
+          "actual_points": 26.8
+        },
+        {
+          "slot": "WR",
+          "player": "Jordyn Tyson",
+          "salary": 5200,
+          "actual_points": 2
+        },
+        {
+          "slot": "WR",
+          "player": "Elic Ayomanor",
+          "salary": 3700,
+          "actual_points": 5.7
+        },
+        {
+          "slot": "TE",
+          "player": "Sam LaPorta",
+          "salary": 4400,
+          "actual_points": 9.2
+        },
+        {
+          "slot": "FLEX",
+          "player": "Jakobi Meyers",
+          "salary": 4500,
+          "actual_points": 12.5
+        },
+        {
+          "slot": "DST",
+          "player": "Pittsburgh Steelers",
+          "salary": 3300,
+          "actual_points": 6
+        }
+      ],
+      "points": 142.4
+    },
+    {
+      "id": "2026-w11-2026-11-21-daily",
+      "source": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/f499e8a4e1cab3371e29489382b9b4ad964eb90e/docs/weekly-dfs/codex/2026/week-11/daily/2026-11-21.md",
+      "spent": 48500,
+      "remaining": 1500,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Dak Prescott",
+          "salary": 6700,
+          "actual_points": 38.9
+        },
+        {
+          "slot": "RB",
+          "player": "James Cook III",
+          "salary": 7900,
+          "actual_points": 17.2
+        },
+        {
+          "slot": "RB",
+          "player": "Emmett Johnson",
+          "salary": 6000,
+          "actual_points": 27.3
+        },
+        {
+          "slot": "WR",
+          "player": "George Pickens",
+          "salary": 6800,
+          "actual_points": 26.8
+        },
+        {
+          "slot": "WR",
+          "player": "Jordyn Tyson",
+          "salary": 5200,
+          "actual_points": 2
+        },
+        {
+          "slot": "WR",
+          "player": "Elic Ayomanor",
+          "salary": 3700,
+          "actual_points": 5.7
+        },
+        {
+          "slot": "TE",
+          "player": "Sam LaPorta",
+          "salary": 4400,
+          "actual_points": 9.2
+        },
+        {
+          "slot": "FLEX",
+          "player": "Jakobi Meyers",
+          "salary": 4500,
+          "actual_points": 12.5
+        },
+        {
+          "slot": "DST",
+          "player": "Pittsburgh Steelers",
+          "salary": 3300,
+          "actual_points": 6
+        }
+      ],
+      "points": 145.6
+    },
+    {
+      "id": "2026-w11-2026-11-22-daily",
+      "source": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/2f705fbb8766a245c56734be4a22f29fc8575367/docs/weekly-dfs/codex/2026/week-11/daily/2026-11-22.md",
+      "spent": 48500,
+      "remaining": 1500,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Dak Prescott",
+          "salary": 6700,
+          "actual_points": 38.9
+        },
+        {
+          "slot": "RB",
+          "player": "James Cook III",
+          "salary": 7900,
+          "actual_points": 17.2
+        },
+        {
+          "slot": "RB",
+          "player": "Emmett Johnson",
+          "salary": 6000,
+          "actual_points": 27.3
+        },
+        {
+          "slot": "WR",
+          "player": "George Pickens",
+          "salary": 6800,
+          "actual_points": 26.8
+        },
+        {
+          "slot": "WR",
+          "player": "Jordyn Tyson",
+          "salary": 5200,
+          "actual_points": 2
+        },
+        {
+          "slot": "WR",
+          "player": "Elic Ayomanor",
+          "salary": 3700,
+          "actual_points": 5.7
+        },
+        {
+          "slot": "TE",
+          "player": "Sam LaPorta",
+          "salary": 4400,
+          "actual_points": 9.2
+        },
+        {
+          "slot": "FLEX",
+          "player": "Jakobi Meyers",
+          "salary": 4500,
+          "actual_points": 12.5
+        },
+        {
+          "slot": "DST",
+          "player": "Pittsburgh Steelers",
+          "salary": 3300,
+          "actual_points": 6
+        }
+      ],
+      "points": 145.6
+    },
+    {
+      "id": "2026-w11-final-20261122T155944Z",
+      "source": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/5d70c9c75568f3bccb235d944d5f3d00c4a11d54/docs/weekly-dfs/codex/2026/week-11/freeze/20261122T155944Z.json",
+      "spent": 48500,
+      "remaining": 1500,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Dak Prescott",
+          "salary": 6700,
+          "actual_points": 38.9
+        },
+        {
+          "slot": "RB",
+          "player": "James Cook III",
+          "salary": 7900,
+          "actual_points": 17.2
+        },
+        {
+          "slot": "RB",
+          "player": "Emmett Johnson",
+          "salary": 6000,
+          "actual_points": 27.3
+        },
+        {
+          "slot": "WR",
+          "player": "George Pickens",
+          "salary": 6800,
+          "actual_points": 26.8
+        },
+        {
+          "slot": "WR",
+          "player": "Jordyn Tyson",
+          "salary": 5200,
+          "actual_points": 2
+        },
+        {
+          "slot": "WR",
+          "player": "Elic Ayomanor",
+          "salary": 3700,
+          "actual_points": 5.7
+        },
+        {
+          "slot": "TE",
+          "player": "Sam LaPorta",
+          "salary": 4400,
+          "actual_points": 9.2
+        },
+        {
+          "slot": "FLEX",
+          "player": "Jakobi Meyers",
+          "salary": 4500,
+          "actual_points": 12.5
+        },
+        {
+          "slot": "DST",
+          "player": "Pittsburgh Steelers",
+          "salary": 3300,
+          "actual_points": 6
+        }
+      ],
+      "points": 145.6
+    },
+    {
+      "id": "2026-w11-r1-claude-v1",
+      "source": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/bd01626c3ab7005c37d996a965675e87c5226bdf/docs/weekly-dfs/codex/2026/week-11/collaboration/20261117T140000Z-claude-v1.json",
+      "spent": 49500,
+      "remaining": 500,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Dak Prescott",
+          "salary": 6700,
+          "actual_points": 38.9
+        },
+        {
+          "slot": "RB",
+          "player": "James Cook III",
+          "salary": 7900,
+          "actual_points": 17.2
+        },
+        {
+          "slot": "RB",
+          "player": "Tony Pollard",
+          "salary": 6500,
+          "actual_points": 14
+        },
+        {
+          "slot": "WR",
+          "player": "George Pickens",
+          "salary": 6800,
+          "actual_points": 26.8
+        },
+        {
+          "slot": "WR",
+          "player": "Ryan Flournoy",
+          "salary": 5300,
+          "actual_points": 2.1
+        },
+        {
+          "slot": "WR",
+          "player": "Elic Ayomanor",
+          "salary": 3700,
+          "actual_points": 5.7
+        },
+        {
+          "slot": "TE",
+          "player": "Dalton Kincaid",
+          "salary": 4800,
+          "actual_points": 0
+        },
+        {
+          "slot": "FLEX",
+          "player": "Jakobi Meyers",
+          "salary": 4500,
+          "actual_points": 12.5
+        },
+        {
+          "slot": "DST",
+          "player": "Pittsburgh Steelers",
+          "salary": 3300,
+          "actual_points": 6
+        }
+      ],
+      "points": 123.2
+    },
+    {
+      "id": "P-1",
+      "source": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/d3e886c7228389ae056c85de3b15e12109a74995/docs/weekly-dfs/codex/2026/week-11/collaboration/20261117T163000Z-claude-grok-response.json",
+      "spent": 49900,
+      "remaining": 100,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Dak Prescott",
+          "salary": 6700,
+          "actual_points": 38.9
+        },
+        {
+          "slot": "RB",
+          "player": "James Cook III",
+          "salary": 7900,
+          "actual_points": 17.2
+        },
+        {
+          "slot": "RB",
+          "player": "Javonte Williams",
+          "salary": 7300,
+          "actual_points": 24.1
+        },
+        {
+          "slot": "WR",
+          "player": "George Pickens",
+          "salary": 6800,
+          "actual_points": 26.8
+        },
+        {
+          "slot": "WR",
+          "player": "Ryan Flournoy",
+          "salary": 5300,
+          "actual_points": 2.1
+        },
+        {
+          "slot": "WR",
+          "player": "Elic Ayomanor",
+          "salary": 3700,
+          "actual_points": 5.7
+        },
+        {
+          "slot": "TE",
+          "player": "Sam LaPorta",
+          "salary": 4400,
+          "actual_points": 9.2
+        },
+        {
+          "slot": "FLEX",
+          "player": "Jakobi Meyers",
+          "salary": 4500,
+          "actual_points": 12.5
+        },
+        {
+          "slot": "DST",
+          "player": "Pittsburgh Steelers",
+          "salary": 3300,
+          "actual_points": 6
+        }
+      ],
+      "points": 142.5
+    }
+  ],
+  "revision_contributions": [
+    {
+      "stage": "Claude v1 → P-1",
+      "from": "Tony Pollard",
+      "to": "Javonte Williams",
+      "from_points": 14,
+      "to_points": 24.1,
+      "delta": 10.1
+    },
+    {
+      "stage": "Claude v1 → P-1",
+      "from": "Dalton Kincaid",
+      "to": "Sam LaPorta",
+      "from_points": 0,
+      "to_points": 9.2,
+      "delta": 9.2
+    },
+    {
+      "stage": "P-1 → P-2",
+      "from": "Ryan Flournoy",
+      "to": "Jordyn Tyson",
+      "from_points": 2.1,
+      "to_points": 2,
+      "delta": -0.1
+    },
+    {
+      "stage": "P-2 → P-3 / freeze",
+      "from": "Javonte Williams",
+      "to": "Emmett Johnson",
+      "from_points": 24.1,
+      "to_points": 27.3,
+      "delta": 3.2
+    },
+    {
+      "stage": "Codex v1 → freeze",
+      "from": "Rashee Rice",
+      "to": "Elic Ayomanor",
+      "from_points": 11.3,
+      "to_points": 5.7,
+      "delta": -5.6
+    },
+    {
+      "stage": "Codex v1 → freeze",
+      "from": "Pat Freiermuth",
+      "to": "Jakobi Meyers",
+      "from_points": 9,
+      "to_points": 12.5,
+      "delta": 3.5
+    },
+    {
+      "stage": "Codex v1 → freeze",
+      "from": "Dallas Cowboys",
+      "to": "Pittsburgh Steelers",
+      "from_points": 6,
+      "to_points": 6,
+      "delta": 0
+    },
+    {
+      "stage": "Codex v1 → P-2",
+      "from": "Emmett Johnson",
+      "to": "Javonte Williams",
+      "from_points": 27.3,
+      "to_points": 24.1,
+      "delta": -3.2
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "review-2026-w11-pickens-role-1117",
+      "expectation_id": "2026-w11-pickens-role-1117",
+      "expectation": "Working expectation: a substantial Dallas receiving role; no expectation of repeating three touchdowns.",
+      "bound_at_freeze": true,
+      "opportunity_assessment": "supported: Ten targets, 7/102, one receiving TD plus six rushing yards.",
+      "conditions_assessment": "Lamb also drew 12 targets.",
+      "score_explanation": "Ten targets, 7/102, one receiving TD plus six rushing yards.",
+      "cutoff_judgment": "The role call held without requiring a touchdown repeat.",
+      "status": "provisional",
+      "source_urls": [
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873073"
+      ]
+    },
+    {
+      "id": "review-2026-w11-tyson-role-1117",
+      "expectation_id": "2026-w11-tyson-role-1117",
+      "expectation": "Working expectation: continued meaningful receiving involvement, without a 13-target floor.",
+      "bound_at_freeze": true,
+      "opportunity_assessment": "contradicted: Two targets; one catch for six and four rush yards.",
+      "conditions_assessment": "Olave drew 15 targets. Trailing did not ensure a second receiver workload.",
+      "score_explanation": "Two targets; one catch for six and four rush yards.",
+      "cutoff_judgment": "The prior 13 targets were relevant but one game was too weak to establish a stable share.",
+      "status": "provisional",
+      "source_urls": [
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873071"
+      ]
+    },
+    {
+      "id": "review-2026-w11-ayomanor-condition-20261117T163712Z",
+      "expectation_id": "2026-w11-ayomanor-condition-20261117T163712Z",
+      "expectation": "Working selection requires meaningful receiving involvement despite possible Tate/Robinson returns; no guaranteed ten-target workload.",
+      "bound_at_freeze": true,
+      "opportunity_assessment": "contradicted: Three targets, three catches for 27; Dike 7 targets and Tate 5.",
+      "conditions_assessment": "Tate played. Receiver routes not measured in this audit.",
+      "score_explanation": "Three targets, three catches for 27; Dike 7 targets and Tate 5.",
+      "cutoff_judgment": "Pregame route lead made a hold defensible; the return risk explicitly flagged proved material.",
+      "status": "provisional",
+      "source_urls": [
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873073"
+      ]
+    },
+    {
+      "id": "review-2026-w11-pit-pressure-condition-20261117T163712Z",
+      "expectation_id": "2026-w11-pit-pressure-condition-20261117T163712Z",
+      "expectation": "Working case relies on pressuring an Eagles offense with observed protection difficulty, not on a shutout or a specified sack count.",
+      "bound_at_freeze": true,
+      "opportunity_assessment": "supported: Milton took three sacks and Philadelphia lost one fumble.",
+      "conditions_assessment": "19 chargeable points; no defensive score. Counts only, not a pressure rate.",
+      "score_explanation": "Milton took three sacks and Philadelphia lost one fumble.",
+      "cutoff_judgment": "Pregame pressure case had observable support; Dallas DST also scored 6.",
+      "status": "provisional",
+      "source_urls": [
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873076"
+      ]
+    },
+    {
+      "id": "review-2026-w11-cook-rushing-role-20261117T163712Z",
+      "expectation_id": "2026-w11-cook-rushing-role-20261117T163712Z",
+      "expectation": "Working expectation is continued rushing leadership; receiving and late-game work are not assumed secure.",
+      "bound_at_freeze": true,
+      "opportunity_assessment": "supported: 22 carries for 89 and a TD; two catches for three.",
+      "conditions_assessment": "Ty Johnson had eight targets; receiving was never the primary premise.",
+      "score_explanation": "22 carries for 89 and a TD; two catches for three.",
+      "cutoff_judgment": "Rushing leadership held without an inflated receiving floor.",
+      "status": "provisional",
+      "source_urls": [
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873070"
+      ]
+    },
+    {
+      "id": "review-2026-w11-tyson-health-role-20261119T111008Z",
+      "expectation_id": "2026-w11-tyson-health-role-20261119T111008Z",
+      "expectation": "The provisional hold assumes the chest limitation will not materially restrict the passing-down opportunity underlying the selection; being active alone will not establish that this condition held.",
+      "bound_at_freeze": true,
+      "opportunity_assessment": "unassessable: Receiving usage fell. The box cannot isolate the effect of his chest condition.",
+      "conditions_assessment": "Participation alone cannot establish whether health, rotation or coverage caused the change.",
+      "score_explanation": "Receiving usage fell. The box cannot isolate the effect of his chest condition.",
+      "cutoff_judgment": "Reasonable conditional hold; the specific health explanation is unproven.",
+      "status": "unassessable",
+      "source_urls": [
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873071"
+      ]
+    },
+    {
+      "id": "review-2026-w11-johnson-lead-role-20261121T110954Z",
+      "expectation_id": "2026-w11-johnson-lead-role-20261121T110954Z",
+      "expectation": "With Walker OUT, Johnson is selected for meaningful lead rushing/receiving opportunity if active; no exclusive backfield or repeated scoring efficiency assumed.",
+      "bound_at_freeze": true,
+      "opportunity_assessment": "supported: 23 carries for 105 and a TD; caught all four targets for 38. Ott carried five times for 12.",
+      "conditions_assessment": "Ott participated; Johnson still led. The 100-yard rushing bonus and TD are scoring effects.",
+      "score_explanation": "23 carries for 105 and a TD; caught all four targets for 38. Ott carried five times for 12.",
+      "cutoff_judgment": "Walker out supported extra work, but a Week 10 repeat was not assumed.",
+      "status": "provisional",
+      "source_urls": [
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873067"
+      ]
+    },
+    {
+      "id": "review-2026-w11-johnson-condition-1117",
+      "expectation_id": "2026-w11-johnson-condition-1117",
+      "expectation": "Lead-workload rationale is conditional on Week11 backfield availability; it is not established if Walker or Ott returns to a substantial role.",
+      "bound_at_freeze": false,
+      "opportunity_assessment": "supported: Ott returned for five carries; Johnson retained 23.",
+      "conditions_assessment": "The early draft condition was superseded by the Saturday lead-role expectation.",
+      "score_explanation": "Ott returned for five carries; Johnson retained 23.",
+      "cutoff_judgment": "Credit the conditional call, not knowledge of the eventual split.",
+      "status": "provisional",
+      "source_urls": [
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873067"
+      ]
+    },
+    {
+      "id": "review-2026-w11-freiermuth-risk-1117",
+      "expectation_id": "2026-w11-freiermuth-risk-1117",
+      "expectation": "The FLEX choice relies on receiving participation continuing; current evidence supports a limited role rather than a high-volume expectation.",
+      "bound_at_freeze": false,
+      "opportunity_assessment": "supported: Five targets, five catches for 39, plus one rush for one.",
+      "conditions_assessment": "Limited volume, no touchdown.",
+      "score_explanation": "Five targets, five catches for 39, plus one rush for one.",
+      "cutoff_judgment": "Original v1 role was modest and produced 9.0.",
+      "status": "provisional",
+      "source_urls": [
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873076"
+      ]
+    },
+    {
+      "id": "review-2026-w11-williams-run-role-20261117T163712Z",
+      "expectation_id": "2026-w11-williams-run-role-20261117T163712Z",
+      "expectation": "Working expectation: remains Dallas's leading rushing option; no promise of a touchdown or receiving floor.",
+      "bound_at_freeze": false,
+      "opportunity_assessment": "supported: Williams led Dallas with 18 carries, 67 yards, and three catches for 24.",
+      "conditions_assessment": "One rushing and one receiving TD produced 12 of 24.1 points.",
+      "score_explanation": "Williams led Dallas with 18 carries, 67 yards, and three catches for 24.",
+      "cutoff_judgment": "P-2 rushing rationale survived even though the eventual replacement scored higher.",
+      "status": "provisional",
+      "source_urls": [
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873073"
+      ]
+    }
+  ],
+  "season_scorecard": [
+    "Shared final 145.60; first Codex 147.70 (−2.10); Claude v1 123.20; projection-only unavailable at cutoff. The frozen nine’s 147.6 estimate is not a baseline lineup.",
+    "The Pollard challenge and TE funding led to +10.10 and +9.20 on Claude’s branch. Tyson for Flournoy −0.10. The later availability-driven Johnson switch +3.20. Positional substitutions are not independent causal effects of Grok.",
+    "Operator seat absent; no final override or S4 comparison; process relay only at freeze.",
+    "Both v1s, Grok questions, substantive replies/exchange and jointly endorsed exact freeze completed.",
+    "Johnson led even with Ott back; Williams also scored twice. The final beat P-2 but did not beat the first Codex team. Dike beat Ayomanor by 7.60 as an unselected comparison, not a scored revision."
+  ],
+  "sources": [
+    {
+      "id": "dk",
+      "label": "DraftKings NFL Classic",
+      "url": "https://www.draftkings.com/help/rules/nfl/classic",
+      "retrieved_at": "2026-11-23T11:42:11Z",
+      "retrieved_at_toronto": "2026-11-23T06:42:11-05:00",
+      "publication_at": null,
+      "scope": "Scoring rules and PA exceptions"
+    },
+    {
+      "id": "wk11",
+      "label": "NFL Week 11",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-11",
+      "retrieved_at": "2026-11-23T11:42:03Z",
+      "retrieved_at_toronto": "2026-11-23T06:42:03-05:00",
+      "publication_at": null,
+      "scope": "All ten Sunday main games final; MNF excluded"
+    },
+    {
+      "id": "MIA @ BUF",
+      "label": "ESPN final box and drives: MIA @ BUF",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873070",
+      "retrieved_at": "2026-11-23T11:42:53Z",
+      "retrieved_at_toronto": "2026-11-23T06:42:53-05:00",
+      "publication_at": null,
+      "scope": "Player categories, turnovers, sacks, scoring plays and conversions."
+    },
+    {
+      "id": "TEN @ DAL",
+      "label": "ESPN final box and drives: TEN @ DAL",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873073",
+      "retrieved_at": "2026-11-23T11:42:53Z",
+      "retrieved_at_toronto": "2026-11-23T06:42:53-05:00",
+      "publication_at": null,
+      "scope": "Player categories, turnovers, sacks, scoring plays and conversions."
+    },
+    {
+      "id": "ARI @ KC",
+      "label": "ESPN final box and drives: ARI @ KC",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873067",
+      "retrieved_at": "2026-11-23T11:42:53Z",
+      "retrieved_at_toronto": "2026-11-23T06:42:53-05:00",
+      "publication_at": null,
+      "scope": "Player categories, turnovers, sacks, scoring plays and conversions."
+    },
+    {
+      "id": "NO @ CHI",
+      "label": "ESPN final box and drives: NO @ CHI",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873071",
+      "retrieved_at": "2026-11-23T11:42:53Z",
+      "retrieved_at_toronto": "2026-11-23T06:42:53-05:00",
+      "publication_at": null,
+      "scope": "Player categories, turnovers, sacks, scoring plays and conversions."
+    },
+    {
+      "id": "TB @ DET",
+      "label": "ESPN final box and drives: TB @ DET",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873072",
+      "retrieved_at": "2026-11-23T11:42:53Z",
+      "retrieved_at_toronto": "2026-11-23T06:42:53-05:00",
+      "publication_at": null,
+      "scope": "Player categories, turnovers, sacks, scoring plays and conversions."
+    },
+    {
+      "id": "JAX @ NYG",
+      "label": "ESPN final box and drives: JAX @ NYG",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873069",
+      "retrieved_at": "2026-11-23T11:42:53Z",
+      "retrieved_at_toronto": "2026-11-23T06:42:53-05:00",
+      "publication_at": null,
+      "scope": "Player categories, turnovers, sacks, scoring plays and conversions."
+    },
+    {
+      "id": "PIT @ PHI",
+      "label": "ESPN final box and drives: PIT @ PHI",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873076",
+      "retrieved_at": "2026-11-23T11:42:53Z",
+      "retrieved_at_toronto": "2026-11-23T06:42:53-05:00",
+      "publication_at": null,
+      "scope": "Player categories, turnovers, sacks, scoring plays and conversions."
+    },
+    {
+      "id": "kin",
+      "label": "Bills game-day inactives",
+      "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-vs-dolphins-week-11",
+      "retrieved_at": "2026-11-23T11:44:06Z",
+      "retrieved_at_toronto": "2026-11-23T06:44:06-05:00",
+      "publication_at": "2026-11-22T16:32:00Z",
+      "scope": "Kincaid inactive; later than lineup freeze"
+    },
+    {
+      "id": "ten-book",
+      "label": "NFL official TEN–DAL gamebook",
+      "url": "https://static.www.nfl.com/image/upload/v1795381834/gamecenter/ab99929a-4feb-11f1-abca-2c54536568a9.pdf",
+      "retrieved_at": "2026-11-23T11:44:28Z",
+      "retrieved_at_toronto": "2026-11-23T06:44:28-05:00",
+      "publication_at": null,
+      "scope": "Receiver opportunity check."
+    }
+  ],
+  "correction_trigger": "Append a successor for a changed official stat/chargeable play; retain this review.",
+  "earlier_pending": "No complete pre-Week 11 feed lineup lacked an actual total. No new material correction verified."
+}

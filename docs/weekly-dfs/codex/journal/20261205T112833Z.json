@@ -1,0 +1,126 @@
+{
+  "schema_version": "tiber-dfs-journal/v1",
+  "entries": [
+    {
+      "id": "2026-w13-research-20261205T112833Z",
+      "snapshot_ids": [
+        "2026-w13-2026-12-05-daily"
+      ],
+      "kind": "scheduled_research",
+      "recorded_at": "2026-12-05T11:28:33.484Z",
+      "recorded_at_toronto": "2026-12-05T06:28:33.484-05:00",
+      "research_at": "2026-12-05T11:28:11.551Z",
+      "origin": "agent_chosen",
+      "origin_note": "Codex followed up Friday’s receiver contingency. No new operator pick input or provider handoff.",
+      "title": "Would Cameron’s savings improve the full lineup?",
+      "question": "With Meyers back at full practice, does pivoting to Cameron buy enough elsewhere?",
+      "findings": [
+        "Jacksonville: Meyers LP/LP/FP, no game designation; Washington and TE Strange out. The availability concern receded, while Cameron’s opportunity remains live.",
+        "Last game: Meyers 29 routes/eight targets versus Cameron 23/six with Washington absent. London and St. Brown each saw ten targets, so shifting salary to St. Brown buys more Detroit exposure rather than an established target-volume upgrade.",
+        "League report lists Atlanta QB Michael Penix Jr. and Cincinnati QB Joe Burrow questionable; neither is assumed out.",
+        "Saturday group 157298: 579 distinct rows vs 579 Friday, same 11 games, nine IDs and salaries."
+      ],
+      "interpretation": "Retain Friday’s $49,900 nine. Meyers progressed to full; keep London opposite Goff and Williams. Claude’s alternative after Neon’s questions remains conditional. Sunday final pending.",
+      "alternatives": [
+        "Meyers ($5,700) → Cameron ($4,400) frees $1,300. Combined with $100 unspent, London ($6,500) → St. Brown ($7,900) fits exactly: $50,000, $0 left. This trades the Atlanta receiver for a third Lion alongside Goff and Williams.",
+        "Claude’s Gibbs/Bryant/Fields for Pollard/Williams/Meyers would cost $49,800. No availability-driven reason to remove Meyers or dismantle the Goff–Williams pairing."
+      ],
+      "uncertainty": "Washington and Strange are out, leaving room for Cameron to build on six targets. If Atlanta’s quarterback situation reduces London’s opportunities while Detroit scores through the air, Cameron plus St. Brown could outperform Meyers plus London.",
+      "lineup_effect": "No swaps. The alternative spends $100 more and changes exposure from both offenses to three Lions.",
+      "change_triggers": [
+        "Check Sunday inactives and credible role limits for Meyers; compare Cameron if that condition changes. Use actual Atlanta QB availability to reassess London, not an assumed target loss.",
+        "Check Burrow’s status before the freeze; the Browns salary does not imply Cincinnati starts a backup."
+      ],
+      "carry_forward": [
+        "A cleared injury designation and a teammate ruled out can support both receivers. Evaluate each receiver’s opportunity separately from the salary reallocation."
+      ],
+      "expectations": [
+        {
+          "id": "2026-w13-exp-dec05-london",
+          "recorded_at": "2026-12-05T11:28:33.484Z",
+          "expectation": "The hold assumes London remains a primary Atlanta target even with uncertainty at quarterback.",
+          "uncertainty": "A quarterback change or low team passing volume could limit useful targets.",
+          "observable_challenge": "London plays but other Atlanta receivers command the passing work; distinguish an availability failure from a reduced role.",
+          "postgame_measure": "Starting QB and any change, team attempts, London’s routes, targets and target rank versus teammates.",
+          "source_urls": [
+            "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+            "https://www.rotowire.com/football/article/nfl-box-score-breakdown-week-12-recap-usage-stats-149449"
+          ]
+        }
+      ],
+      "outcomes": [],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w13-2026-12-05-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/fcb15e95399bda92e15a578d13d434831388a2ff/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-05.json"
+        },
+        {
+          "snapshot_id": "2026-w13-2026-12-04-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/7fd1969cfbb8799f2149679341504c5f69e85c0a/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-04.json"
+        }
+      ],
+      "sources": [
+        {
+          "id": "sat0",
+          "url": "https://fantasytools.ai/nfl-stat-corrections/",
+          "label": "Offensive corrections",
+          "retrieved_at": "2026-12-05T11:27:05.519Z",
+          "retrieved_at_toronto": "2026-12-05T06:27:05.519-05:00",
+          "publication_at": null,
+          "tracker_last_checked": "2026-12-05T02:48:00-05:00"
+        },
+        {
+          "id": "sat1",
+          "url": "https://www.jaguars.com/team/injury-report/week/REG-13",
+          "label": "Official Jacksonville injury report",
+          "retrieved_at": "2026-12-05T11:27:05.532Z",
+          "retrieved_at_toronto": "2026-12-05T06:27:05.532-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sat2",
+          "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+          "label": "NFL Friday designations",
+          "retrieved_at": "2026-12-05T11:27:05.945Z",
+          "retrieved_at_toronto": "2026-12-05T06:27:05.945-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sat3",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "label": "DraftKings Classic rules",
+          "retrieved_at": "2026-12-05T11:27:05.676Z",
+          "retrieved_at_toronto": "2026-12-05T06:27:05.676-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sat4",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+          "label": "NFL schedule",
+          "retrieved_at": "2026-12-05T11:27:05.857Z",
+          "retrieved_at_toronto": "2026-12-05T06:27:05.857-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sat5",
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+          "label": "DraftKings salary export",
+          "retrieved_at": "2026-12-05T11:27:06.675Z",
+          "retrieved_at_toronto": "2026-12-05T06:27:06.675-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sat6",
+          "url": "https://www.rotowire.com/football/article/nfl-box-score-breakdown-week-12-recap-usage-stats-149449",
+          "label": "RotoWire Week 12 roles",
+          "retrieved_at": "2026-12-05T11:27:22.639Z",
+          "retrieved_at_toronto": "2026-12-05T06:27:22.639-05:00",
+          "publication_at": "2026-12-01T09:23:00-05:00 (updated)"
+        }
+      ],
+      "collaboration": "Substantive revision exchange complete; Codex adopts Claude’s default hold, P-1 conditional. No exact joint endorsement or freeze.",
+      "review_status": "Week 12 freeze 106.64 provisional. Tracker through Dec 5 02:48 ET shows no Week 12 offensive changes; no new DST or platform settlement verified. All older complete snapshots have recorded totals.",
+      "runtime": "Codex; GitHub, Firecrawl and public web reads. League MCP withholds ROP/TTS; no qualified output used. Exact build/cost unknown."
+    }
+  ]
+}
