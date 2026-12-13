@@ -1,9 +1,9 @@
 {
   "schema_version": "tiber-dfs-site/v1",
-  "updated_at": "2026-12-13T11:24:39.531Z",
+  "updated_at": "2026-12-13T16:20:32.036Z",
   "title": "TIBER DFS Research Arena",
   "timezone": "America/Toronto",
-  "next_scheduled_date": "2026-12-13",
+  "next_scheduled_date": "2026-12-14",
   "research_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/pull/144",
   "protocol_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/codex/weekly-dfs-2026-week-06/docs/weekly-dfs/codex/EXPERIMENT.md",
   "snapshots": [
@@ -20521,9 +20521,279 @@
       "previous_snapshot_id": "2026-w14-2026-12-12-daily",
       "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1c8b09fc9f92965d2cd6026e7bfe88ccbf1f7c8a/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-13.json",
       "classification": "unchanged"
+    },
+    {
+      "id": "2026-w14-2026-12-13-freeze",
+      "date": "2026-12-13",
+      "recorded_at": "2026-12-13T16:19:43.358Z",
+      "recorded_at_toronto": "2026-12-13T11:19:43.358-05:00",
+      "time_precision": "millisecond",
+      "order": 8,
+      "label": "Shared final — Claude + Codex",
+      "kind": "freeze",
+      "status": "complete",
+      "season": 2026,
+      "week": 14,
+      "slate_date": "2026-12-13",
+      "slate_label": "Sunday main · 12 games · group 157848",
+      "platform": "DraftKings",
+      "salary_cap": 50000,
+      "salary_total": 50000,
+      "salary_remaining": 0,
+      "projected_total": null,
+      "projection": null,
+      "actual_total": null,
+      "frozen": true,
+      "official_pool_verified": true,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Brock Purdy",
+          "team": "SF",
+          "opponent": "LAR",
+          "home": true,
+          "position": "QB",
+          "official_id": "45241754",
+          "official_player_id": "45241754",
+          "salary": 7000,
+          "game_info": "LAR@SF 12/13/2026 04:25PM ET",
+          "roster_eligibility": "QB",
+          "status_at_export": null,
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Purdy returned with 308 yards and four passing TDs. Pair him with Evans without pricing in another four-score game.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157848",
+            "https://www.statpro.io/reference/nfl/games/2026-12-06-sf-nyg"
+          ],
+          "salary_verified_at": "2026-12-13T16:16:58.756Z",
+          "salary_source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157848"
+        },
+        {
+          "slot": "RB",
+          "player": "Chuba Hubbard",
+          "team": "CAR",
+          "opponent": "NO",
+          "home": true,
+          "position": "RB",
+          "official_id": "45241846",
+          "official_player_id": "45241846",
+          "salary": 7200,
+          "game_info": "NO@CAR 12/13/2026 01:00PM ET",
+          "roster_eligibility": "RB/FLEX",
+          "status_at_export": null,
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Recent rushing and receiving touches plus full practices support keeping both sources of opportunity; Ekwonu’s absence remains a constraint.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157848",
+            "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-thursday",
+            "https://www.panthers.com/team/players-roster/chuba-hubbard/logs/",
+            "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-friday",
+            "https://www.panthers.com/news/three-takeaways-from-friday-including-ikem-ekwonu-getting-closer-injury-updates-and-more-darren-waller-jonathon-brooks",
+            "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season"
+          ],
+          "salary_verified_at": "2026-12-13T16:16:58.756Z",
+          "salary_source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157848"
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "team": "LV",
+          "opponent": "LAC",
+          "home": true,
+          "position": "RB",
+          "official_id": "45241870",
+          "official_player_id": "45241870",
+          "salary": 5900,
+          "game_info": "LAC@LV 12/13/2026 04:05PM ET",
+          "roster_eligibility": "RB/FLEX",
+          "status_at_export": null,
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Jeanty had 15 carries and three catches in his last game, 11 and five the week before. Prefer the receiving work at $200 less; Barkley’s 100 yards on 13 carries do not establish a workhorse role.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157848",
+            "https://www.nfl.com/players/ashton-jeanty/stats/logs/2026/",
+            "https://www.nfl.com/players/saquon-barkley/stats/logs/2026/"
+          ],
+          "salary_verified_at": "2026-12-13T16:16:58.756Z",
+          "salary_source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157848"
+        },
+        {
+          "slot": "WR",
+          "player": "Mike Evans",
+          "team": "SF",
+          "opponent": "LAR",
+          "home": true,
+          "position": "WR",
+          "official_id": "45242140",
+          "official_player_id": "45242140",
+          "salary": 6300,
+          "game_info": "LAR@SF 12/13/2026 04:25PM ET",
+          "roster_eligibility": "WR/FLEX",
+          "status_at_export": "Q",
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Positive Sunday reporting supports playing; still questionable and subject to late Achilles test. Keep the Purdy receiver pairing.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157848",
+            "https://www.statpro.io/reference/nfl/games/2026-12-06-sf-nyg",
+            "https://www.49ers.com/team/injury-report/week/REG-14",
+            "https://www.cbssports.com/fantasy/football/news/49ers-mike-evans-dnp-on-wednesday/",
+            "https://www.49ers.com/news/no-49ers-ruled-out-four-questionable-vs-rams-practice-report-larvssf",
+            "https://www.49ers.com/news/49ers-make-a-series-of-moves-ahead-of-larvssf",
+            "https://www.fantasypros.com/nfl/news/626051/deebo-samuel-sr-shoulder-likely-to-play-sunday.php",
+            "https://www.cbssports.com/fantasy/football/news/49ers-mike-evans-trending-toward-playing-sunday/"
+          ],
+          "salary_verified_at": "2026-12-13T16:16:58.756Z",
+          "salary_source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157848"
+        },
+        {
+          "slot": "WR",
+          "player": "Rome Odunze",
+          "team": "CHI",
+          "opponent": "MIA",
+          "home": false,
+          "position": "WR",
+          "official_id": "45242150",
+          "official_player_id": "45242150",
+          "salary": 5700,
+          "game_info": "CHI@MIA 12/13/2026 01:00PM ET",
+          "roster_eligibility": "WR/FLEX",
+          "status_at_export": null,
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Five catches on seven targets for 129 yards give Chicago a downfield option. Two touchdowns drove the previous total.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157848",
+            "https://fantasydata.com/nfl/boxscore/19636-jacksonville-jaguars-vs-chicago-bears-week-13-2026",
+            "https://en.as.com/nfl/which-nfl-games-could-be-affected-by-the-weather-updated-week-14-forecast-for-tomorrow-sunday-dec-13-f202612-n/"
+          ],
+          "salary_verified_at": "2026-12-13T16:16:58.756Z",
+          "salary_source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157848"
+        },
+        {
+          "slot": "WR",
+          "player": "Keenan Allen",
+          "team": "SF",
+          "opponent": "LAR",
+          "home": true,
+          "position": "WR",
+          "official_id": "45242176",
+          "official_player_id": "45242176",
+          "salary": 4800,
+          "game_info": "LAR@SF 12/13/2026 04:25PM ET",
+          "roster_eligibility": "WR/FLEX",
+          "status_at_export": null,
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Full Thu/Fri, $4,800. Keep second Purdy receiver but do not count on Samuel sitting or a repeat of last week.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157848",
+            "https://www.49ers.com/team/injury-report/week/REG-14",
+            "https://www.49ers.com/team/players-roster/keenan-allen/logs/",
+            "https://www.fantasypros.com/nfl/news/626051/deebo-samuel-sr-shoulder-likely-to-play-sunday.php",
+            "https://www.cbssports.com/fantasy/football/news/49ers-mike-evans-trending-toward-playing-sunday/"
+          ],
+          "salary_verified_at": "2026-12-13T16:16:58.756Z",
+          "salary_source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157848"
+        },
+        {
+          "slot": "TE",
+          "player": "Michael Mayer",
+          "team": "LV",
+          "opponent": "LAC",
+          "home": true,
+          "position": "TE",
+          "official_id": "45242618",
+          "official_player_id": "45242618",
+          "salary": 3300,
+          "game_info": "LAC@LV 12/13/2026 04:05PM ET",
+          "roster_eligibility": "TE/FLEX",
+          "status_at_export": null,
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "A low salary and prior targets with Bowers active support this slot. Sunday reporting favors a Bowers return.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157848",
+            "https://www.fantasypros.com/nfl/games/michael-mayer.php",
+            "https://www.nfl.com/players/brock-bowers/stats/logs/2026/",
+            "https://www.panthers.com/news/inside-the-numbers-panthers-at-vikings-in-week-13",
+            "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/",
+            "https://www.raiders.com/news/raiders-chargers-week-14-injury-report",
+            "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-wednesday",
+            "https://www.houstontexans.com/team/players-roster/dalton-schultz/logs/",
+            "https://www.cbssports.com/fantasy/football/news/raiders-brock-bowers-expected-to-return-sunday/"
+          ],
+          "salary_verified_at": "2026-12-13T16:16:58.756Z",
+          "salary_source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157848"
+        },
+        {
+          "slot": "FLEX",
+          "player": "Drake London",
+          "team": "ATL",
+          "opponent": "CLE",
+          "home": false,
+          "position": "WR",
+          "official_id": "45242132",
+          "official_player_id": "45242132",
+          "salary": 6700,
+          "game_info": "ATL@CLE 12/13/2026 01:00PM ET",
+          "roster_eligibility": "WR/FLEX",
+          "status_at_export": null,
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Dalton starts. Drake London was not listed Wednesday and caught Dalton’s touchdown after Penix departed last week; keep the receiving role without assuming comparable efficiency.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157848",
+            "https://www.atlantafalcons.com/news/game-breakdown-falcons-lions-score-takeaways",
+            "https://www.atlantafalcons.com/news/kevin-stefanski-provides-updates-on-michael-penix-jr",
+            "https://www.atlantafalcons.com/news/falcons-injury-report-kyle-pitts-limited-foot-injury",
+            "https://www.atlantafalcons.com/news/falcons-announce-daniel-jones-back-up-andy-dalton-browns",
+            "https://en.as.com/nfl/which-nfl-games-could-be-affected-by-the-weather-updated-week-14-forecast-for-tomorrow-sunday-dec-13-f202612-n/",
+            "https://www.nfl.com/news/week-14-injuries-sunday-pregame-2026-nfl-season?remove_header="
+          ],
+          "salary_verified_at": "2026-12-13T16:16:58.756Z",
+          "salary_source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157848"
+        },
+        {
+          "slot": "DST",
+          "player": "Panthers",
+          "team": "CAR",
+          "opponent": "NO",
+          "home": true,
+          "position": "DST",
+          "official_id": "45242879",
+          "official_player_id": "45242879",
+          "salary": 3100,
+          "game_info": "NO@CAR 12/13/2026 01:00PM ET",
+          "roster_eligibility": "DST",
+          "status_at_export": null,
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Home against a Saints offense without Shough. The QB change supports retaining the defense, not a turnover forecast.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157848",
+            "https://www.neworleanssaints.com/news/new-orleans-saints-inactives-green-bay-packers-2026-nfl-week-13",
+            "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-wednesday",
+            "https://www.panthers.com/news/know-your-foe-new-orleans-saints-week-14",
+            "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-friday",
+            "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season"
+          ],
+          "salary_verified_at": "2026-12-13T16:16:58.756Z",
+          "salary_source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157848"
+        }
+      ],
+      "summary": "Shared P-1 after Neon’s questions and a substantive Claude/Codex exchange; Codex final editor. Retained all nine from Sunday morning at $50,000 / $0 across five games. Grok did not contribute; no exact joint endorsement recorded.",
+      "counterargument": "$18,100 depends on the 4:25 Toronto San Francisco passing game. Evans may fail his late test or run fewer routes; Samuel could play and take targets from both selected receivers. The cutoff precedes their official inactive list.",
+      "revisions": [],
+      "previous_snapshot_id": "2026-w14-2026-12-13-daily",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/2c812667d8a15f185de4f32a682dc4dd69d59a79/docs/weekly-dfs/codex/2026/week-14/freeze/20261213T161943Z.json",
+      "classification": "unchanged"
     }
   ],
-  "archive_commit": "5755ed43635dd3cc9f7462e86101ca1e032690a2",
+  "archive_commit": "2c812667d8a15f185de4f32a682dc4dd69d59a79",
   "journal": [
     {
       "kind": "later_annotation",
@@ -38907,6 +39177,233 @@
       ],
       "expectations": [],
       "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/5755ed43635dd3cc9f7462e86101ca1e032690a2/docs/weekly-dfs/codex/journal/20261213T112426Z.json"
+    },
+    {
+      "id": "2026-w14-sunday-final-source-check",
+      "kind": "scheduled_research",
+      "recorded_at": "2026-12-13T16:20:11.327Z",
+      "recorded_at_toronto": "2026-12-13T11:20:11.327-05:00",
+      "research_at": "2026-12-13T16:18:34.646Z",
+      "origin": "agent_chosen",
+      "origin_note": "No new operator player instruction. New source checks assessed the exact Claude P-1 and contingency. No private league or retained ROP/TTS data used.",
+      "snapshot_ids": [
+        "2026-w14-2026-12-13-daily",
+        "2026-w14-2026-12-13-freeze"
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w14-2026-12-13-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1c8b09fc9f92965d2cd6026e7bfe88ccbf1f7c8a/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-13.json"
+        },
+        {
+          "snapshot_id": "2026-w14-2026-12-13-freeze",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/2c812667d8a15f185de4f32a682dc4dd69d59a79/docs/weekly-dfs/codex/2026/week-14/freeze/20261213T161943Z.json"
+        }
+      ],
+      "title": "Week 14 freeze: test the late-game availability assumptions",
+      "question": "Did Sunday reporting trigger P-1E or undermine the roles of Allen and Mayer enough to reopen the nine?",
+      "why_it_matters": "The 49ers allocation is $18,100, and both the Raiders and 49ers late inactive lists follow the cutoff.",
+      "findings": [
+        "Official 49ers report: Evans DNP/DNP/LP (Achilles) and Samuel DNP/LP/LP (shoulder), both questionable. Allen full Thu/Fri. Schefter expects both to dress, subject to pregame tests; this corroborates the prior Saturday expectation without clearing either player.",
+        "Raiders official Bowers report is LP/LP/LP and questionable. Pelissero expects him to play; a conflicting secondary Friday note described full practice, so retain the team’s designation. Mayer’s selection assumes some work alongside Bowers.",
+        "Hubbard and guards Hunt/Lewis finished full; Ekwonu and Shough are out in the current league report. Retain Hubbard and the Panthers defense. Pitts expected to play; wind/rain uncertainty still weighs on London in Cleveland and gusts on Odunze in Miami. These are forecasts and reporter assessments, not realized conditions.",
+        "The inspected official export has the same 634 IDs, 12 games, prices and status flags as the morning export. No official Sunday actives established at this decision. The pool does not include the Thursday, Sunday night or Monday games."
+      ],
+      "interpretation": "Positive availability news supports holding the Purdy–Evans pairing despite conditional status. It also makes a hoped-for Allen target bump less defensible. Mayer held on role evidence that does not assume Bowers sits.",
+      "alternatives": [
+        "P-1E: Evans → Josh Downs (KC): $48600 used, 6 games. Removes late Achilles exposure and adds another game; loses one Purdy receiver. No out/doubtful designation, Friday absence, or confirmed new restriction to trigger it.",
+        "Evans → Tetairoa McMillan (CAR): $49800 used, 5 games. An earlier lead receiving role and less SF concentration, but $16,400 shifts to NO@CAR (including DST) and the Purdy pairing loses Evans. Declined given new positive availability reporting.",
+        "Mayer → Tommy Tremble (CAR): $49600 used, 5 games. Tremble led Waller in Week 13 snaps. An opposing script, TE split, and Snap/route differences mean this is not a clear upgrade; it adds another Panther and discards Mayer’s prior targets when Bowers played."
+      ],
+      "uncertainty": "$18,100 depends on the 4:25 Toronto San Francisco passing game. Evans may fail his late test or run fewer routes; Samuel could play and take targets from both selected receivers. The cutoff precedes their official inactive list.",
+      "lineup_effect": "Shared P-1 after Neon’s questions and a substantive Claude/Codex exchange; Codex final editor. Retained all nine from Sunday morning at $50,000 / $0 across five games. Grok did not contribute; no exact joint endorsement recorded.",
+      "change_triggers": [
+        "An Evans setback, inactive listing or reliable limitation would have reopened P-1E before archive. Any such report first observed after freeze is an outcome only.",
+        "Test whether Bowers and Mayer both played, whether Mayer drew targets, and whether Hubbard kept receiving work; do not infer routes from catches."
+      ],
+      "carry_forward": [
+        "Review route/snap/target evidence versus the exact six bound expectations. Record any late test failure after the freeze under its actual clock; do not change the scored selection.",
+        "Compare both initial lineups, the dated drafts and the frozen selections; attribute point differences to changed players separately from role accuracy."
+      ],
+      "expectations": [
+        {
+          "id": "w14-freeze-evans-availability",
+          "subject": "Mike Evans",
+          "statement": "Treat Evans dressing as the expected outcome, conditional on passing his reported pregame test. Leave a full role unresolved.",
+          "support": "Limited Friday and two separate attributed reports favor playing; San Francisco still lists him questionable.",
+          "uncertainty": "Official inactives and the late test are after this freeze; availability does not resolve routes.",
+          "challenge": "A setback, inactive designation or materially reduced participation would undermine the active/role case.",
+          "observe": "Official inactives; snaps, routes if verified, and targets. Separate dressing from workload.",
+          "source_urls": [
+            "https://www.49ers.com/team/injury-report/week/REG-14",
+            "https://www.cbssports.com/fantasy/football/news/49ers-mike-evans-trending-toward-playing-sunday/"
+          ],
+          "recorded_at": "2026-12-13T16:18:34.646Z"
+        },
+        {
+          "id": "w14-freeze-allen-samuel",
+          "subject": "Keenan Allen",
+          "statement": "Keep Allen as a receiving option with Purdy, but do not treat his previous 99-yard game or an absent Samuel as the baseline.",
+          "support": "Allen practiced fully Thursday and Friday. Samuel is questionable but expected to play subject to pregame test.",
+          "uncertainty": "No pregame evidence establishes the receiver rotation if both questionable receivers dress.",
+          "challenge": "If Samuel plays and Allen effectively falls out of the pass rotation, the second-receiver premise weakens.",
+          "observe": "Samuel’s participation; Allen’s snaps, routes when verifiable, and targets, separately from TDs.",
+          "source_urls": [
+            "https://www.49ers.com/team/injury-report/week/REG-14",
+            "https://www.cbssports.com/fantasy/football/news/49ers-mike-evans-trending-toward-playing-sunday/"
+          ],
+          "recorded_at": "2026-12-13T16:18:34.646Z"
+        },
+        {
+          "id": "w14-freeze-panthers-dst-qb",
+          "subject": "Panthers DST",
+          "statement": "The Carolina defense will face a Saints offense without its listed starting QB Shough, the availability condition supporting this pick.",
+          "support": "NFL Week 14 report lists Shough out.",
+          "uncertainty": "QB absence alone implies neither sacks nor turnovers; replacement execution and game script matter.",
+          "challenge": "Verify the actual opposing QB and distinguish defensive events from points allowed.",
+          "observe": "Starting QB, sacks, takeaways, defensive/special-teams TDs and DK points-allowed components.",
+          "source_urls": [
+            "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season"
+          ],
+          "recorded_at": "2026-12-13T16:18:34.646Z"
+        }
+      ],
+      "expectation_binding": {
+        "locator": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/2243305fc8eb5a697f321afd1b5fd272fe983caf/docs/weekly-dfs/codex/2026/week-14/freeze/20261213T161834Z-expectations.json",
+        "ids": [
+          "w14-mayer-with-bowers-dec08",
+          "w14-thu-evans-role",
+          "w14-fri-hubbard-dual-role",
+          "w14-freeze-evans-availability",
+          "w14-freeze-allen-samuel",
+          "w14-freeze-panthers-dst-qb"
+        ],
+        "existing_records": [
+          {
+            "id": "w14-mayer-with-bowers-dec08",
+            "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/75b5a33e30c889c5ef7908615aad9342716d0bac/docs/weekly-dfs/codex/journal/20261208T113926Z.json"
+          },
+          {
+            "id": "w14-thu-evans-role",
+            "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/769f0efdb8a8b08eaf08404bbc038a70d0a29abe/docs/weekly-dfs/codex/journal/20261210T115928Z.json"
+          },
+          {
+            "id": "w14-fri-hubbard-dual-role",
+            "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/edad4144ea7ec1dc7d4e7959731fd6b467f6d043/docs/weekly-dfs/codex/journal/20261211T115909Z.json"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "id": "w14-freeze-src-0",
+          "label": "49ers official",
+          "url": "https://www.49ers.com/team/injury-report/week/REG-14",
+          "scope": "Evans and Samuel Q; Allen full Thu/Fri.",
+          "retrieved_at": "2026-12-13T16:17:19.047Z",
+          "retrieved_at_toronto": "2026-12-13T11:17:19.047-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "w14-freeze-src-1",
+          "label": "Sunday Schefter reporting via CBS/RotoWire",
+          "url": "https://www.cbssports.com/fantasy/football/news/49ers-mike-evans-trending-toward-playing-sunday/",
+          "scope": "Evans/Samuel expected to play, pending pregame tests.",
+          "retrieved_at": "2026-12-13T16:17:19.047Z",
+          "retrieved_at_toronto": "2026-12-13T11:17:19.047-05:00",
+          "publication_at": "2026-12-13T12:02:00Z"
+        },
+        {
+          "id": "w14-freeze-src-2",
+          "label": "Raiders official",
+          "url": "https://www.raiders.com/news/raiders-chargers-week-14-injury-report",
+          "scope": "Dec 11 2:02 PM displayed; Bowers LP/LP/LP and Q.",
+          "retrieved_at": "2026-12-13T16:17:28.044Z",
+          "retrieved_at_toronto": "2026-12-13T11:17:28.044-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "w14-freeze-src-3",
+          "label": "Sunday Pelissero reporting via CBS/RotoWire",
+          "url": "https://www.cbssports.com/fantasy/football/news/raiders-brock-bowers-expected-to-return-sunday/",
+          "scope": "Bowers expected to return; official active status unresolved.",
+          "retrieved_at": "2026-12-13T16:17:49.515Z",
+          "retrieved_at_toronto": "2026-12-13T11:17:49.515-05:00",
+          "publication_at": "2026-12-13T11:48:00Z"
+        },
+        {
+          "id": "w14-freeze-src-4",
+          "label": "Saints/Panthers Friday official",
+          "url": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-friday",
+          "scope": "Hubbard/Hunt/Lewis finish full.",
+          "retrieved_at": "2026-12-13T16:17:28.044Z",
+          "retrieved_at_toronto": "2026-12-13T11:17:28.044-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "w14-freeze-src-5",
+          "label": "NFL Week 14 status",
+          "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season",
+          "scope": "Shough and Ekwonu out; Pitts Q.",
+          "retrieved_at": "2026-12-13T16:17:28.044Z",
+          "retrieved_at_toronto": "2026-12-13T11:17:28.044-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "w14-freeze-src-6",
+          "label": "NFL Sunday reports",
+          "url": "https://www.nfl.com/news/week-14-injuries-sunday-pregame-2026-nfl-season?remove_header=",
+          "scope": "Attributed reports, not active lists; Gibbs/Swift unlikely and Pitts expected.",
+          "retrieved_at": "2026-12-13T16:17:49.515Z",
+          "retrieved_at_toronto": "2026-12-13T11:17:49.515-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "w14-freeze-src-7",
+          "label": "AS weather update",
+          "url": "https://en.as.com/nfl/which-nfl-games-could-be-affected-by-the-weather-updated-week-14-forecast-for-tomorrow-sunday-dec-13-f202612-n/",
+          "scope": "Rain risk in Cleveland and Cincinnati; gusts in Miami.",
+          "retrieved_at": "2026-12-13T16:17:19.047Z",
+          "retrieved_at_toronto": "2026-12-13T11:17:19.047-05:00",
+          "publication_at": "2026-12-13T11:07:00Z"
+        },
+        {
+          "id": "w14-freeze-src-8",
+          "label": "Panthers Week 13 usage",
+          "url": "https://www.panthers.com/news/inside-the-numbers-panthers-at-vikings-in-week-13",
+          "scope": "Compare McMillan and Tremble as alternatives.",
+          "retrieved_at": "2026-12-13T16:17:49.515Z",
+          "retrieved_at_toronto": "2026-12-13T11:17:49.515-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "w14-freeze-src-9",
+          "label": "DraftKings Classic",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "scope": "Scoring, slots, 2 or more games.",
+          "retrieved_at": "2026-12-13T16:17:28.044Z",
+          "retrieved_at_toronto": "2026-12-13T11:17:28.044-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "w14-freeze-src-10",
+          "label": "NFL Week 14 schedule",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+          "scope": "Sunday and distinct standalone night/weekday games.",
+          "retrieved_at": "2026-12-13T16:17:19.047Z",
+          "retrieved_at_toronto": "2026-12-13T11:17:19.047-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "w14-freeze-src-11",
+          "label": "Official group CSV",
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157848",
+          "scope": "634 rows, 12 games, official prices and eligibility; flags do not establish actives.",
+          "retrieved_at": "2026-12-13T16:16:58.756Z",
+          "retrieved_at_toronto": "2026-12-13T11:16:58.756-05:00",
+          "publication_at": null
+        }
+      ],
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0e612c10ccb51ae25fe1f4e5c6de48b211a28b28/docs/weekly-dfs/codex/journal/20261213T162011Z.json"
     }
   ],
   "arena": {
