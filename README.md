@@ -36,10 +36,19 @@ holds the broader investigation history and dated updates.
 
 ## Fantasy Points Data citations
 
-Joe has authorized TIBER to use Fantasy Points Data only for the
-[Harrison Wallace III study](https://github.com/Prometheus-Frameworks/TIBER-Research/pull/163).
-Other studies require his explicit direction under the
+Fantasy Points' permission names no player or study, so TIBER can use Fantasy
+Points Data in research on any player under the conditions in the
 [TIBER-Ops runbook](https://github.com/Prometheus-Frameworks/TIBER-Ops/blob/main/runbooks/fantasy-points-data-suite.md).
+Joe chooses which observations to download and share.
+
+Leads and hypotheses from private research can be posted in TIBER's own words,
+with a note that they started from Fantasy Points charting. They need no
+citation notice. Any Fantasy Points measurement, ranking or comparison counts as
+a cited figure, even without a number, and follows the rules below. Screenshots,
+exports and session notes stay private.
+
+Joe reviews every public post that mentions Fantasy Points, lead or citation,
+before it goes up. Each one ends with the line **Reviewed by Joe**.
 
 Fantasy Points permits Joe to cite a few individual data points per post in public
 GitHub research discussions. Joe writes or reviews each citation and credits
