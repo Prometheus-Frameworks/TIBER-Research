@@ -47,6 +47,9 @@ citation notice. Any Fantasy Points measurement, ranking or comparison counts as
 a cited figure, even without a number, and follows the rules below. Screenshots,
 exports and session notes stay private.
 
+Joe reviews every public post that mentions Fantasy Points, lead or citation,
+before it goes up. Each one ends with the line **Reviewed by Joe**.
+
 Fantasy Points permits Joe to cite a few individual data points per post in public
 GitHub research discussions. Joe writes or reviews each citation and credits
 [Fantasy Points Data](https://www.fantasypoints.com/) with a link. Each post
