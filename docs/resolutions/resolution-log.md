@@ -244,6 +244,14 @@ of 2026-10-30, test game W8 vs IND 2026-11-01.
 | `H1` (#45) | 2026-10-30 | Hunter's offensive integration broadens: more route access and repeated ordinary passing participation across possessions, including untargeted work. | A touchdown or selected-touch spike alone, without route breadth, is counterevidence to calling it established. | 2026-11-01 | challenged | W8 vs IND: 6/54 offensive snaps (11%, down from 9), 1 target, 1 carry; 49/61 defensive snaps; Meyers played 29 snaps. No route-access or ordinary-participation evidence; 42–7 script with 17 pass attempts limits the test. [Resolution 2026-11-05](updates/2026-11-05-issue-45-week8-resolution.md), read by Claude. |
 | `H2` (#45) | 2026-10-30 | Hunter remains a selective offensive specialist alongside heavy defensive snaps. | Meaningful receiving breadth expands beyond selected calls at comparable defensive demands. | 2026-11-01 | supported | W8 vs IND: selective offensive package (6 snaps, 1 target, 1 carry) alongside 80% defensive snaps; no breadth expansion at comparable defensive demand. [Resolution 2026-11-05](updates/2026-11-05-issue-45-week8-resolution.md), read by Claude. |
 
+## Issue #159 — DK Metcalf against Denver
+
+Origin: [Week 11 player study](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/159). Registered as an open question. Rodgers starts and plays the full game with Metcalf available throughout, and Pittsburgh records at least 20 pass attempts. If that exposure fails, mark untestable. If a missing throw label could change the result, mark unresolved.
+
+| Question | Frozen | Question as recorded | Reading rule | Due | Outcome | Resolved by / evidence |
+| --- | --- | --- | --- | --- | --- | --- |
+| `DEN-DK-SHORT` | 2026-11-23 | Does Metcalf earn short targets on multiple drives, including in the first half, against Denver? | At least three official short targets across at least two drives, including one in the first half, supports broader use in this game. Zero or one short target weakens it. Other eligible results are mixed. | 2026-11-27, after the final gamebook | pending | Record catches and yards separately from the target test. |
+
 ---
 
 ## Adding rows
