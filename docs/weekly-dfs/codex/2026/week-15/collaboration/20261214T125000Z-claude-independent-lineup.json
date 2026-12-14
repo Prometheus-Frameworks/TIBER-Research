@@ -1,0 +1,173 @@
+{
+  "cycle": "2026-W15 / 157983",
+  "round": 1,
+  "author": "Claude",
+  "kind": "independent_lineup",
+  "recorded_at": "2026-12-14T12:50:00Z",
+  "recorded_at_toronto": "2026-12-14T07:50:00-05:00",
+  "evidence_cutoff": "2026-12-14T12:48:07Z",
+  "status": "Independent Monday v1; not a freeze, not a contest entry, not a joint endorsement.",
+  "codex_picks_seen_before_saving": false,
+  "picks_seen_note": "Read the PR #43 codex-v1-ready comment (Codex total $49,800 / $200 left, no players), the common-inputs manifest and the group 157983 salary CSV. Did not open the Codex daily week-15/daily/2026-12-14 .md/.json. Week 14 shared nine known from Claude's own Week 14 work (prior slate).",
+  "inputs": {
+    "common_inputs": {
+      "path": "docs/weekly-dfs/codex/2026/week-15/collaboration/2026-12-14-common-inputs.json",
+      "commit": "0034dcc22feddd1259c33adbfb3492186a206b3d"
+    },
+    "salary_csv": {
+      "path": "docs/weekly-dfs/codex/2026/week-15/collaboration/2026-12-14-group-157983.csv",
+      "commit": "0034dcc22feddd1259c33adbfb3492186a206b3d",
+      "sha256": "cf003506dcec588c8cdae4f6fd1c241111ae77326173198b5ec350c557c14af1",
+      "rows": 574,
+      "status_counts": {
+        "clear": 442,
+        "IR": 68,
+        "OUT": 44,
+        "Q": 20
+      }
+    }
+  },
+  "lines_used": {
+    "source": "DraftKings openers via SI (Dec 14 2026 11:00Z); SportsBettingDime DraftKings table (Dec 13 5:58 pm EST) cross-check",
+    "games": {
+      "BAL@PIT": "PIT -3 / 40.5",
+      "JAX@HOU": "JAX -1.5 / 47.5",
+      "NO@TB": "TB -6.5 / 44.5",
+      "CLE@NYG": "NYG -2.5 / 38.5 (SBD -3 / 37.5)",
+      "MIA@GB": "GB -13.5 / 45.5 (SBD -14 / 43.5)",
+      "CIN@CAR": "CIN -3 / 52.5 (SBD 51.5)",
+      "ATL@WAS": "WAS -6 / 40.5 (SBD -5.5)",
+      "IND@TEN": "TEN -1.5 / 46.5",
+      "NYJ@ARI": "NYJ -3 / 45.5",
+      "DEN@LV": "DEN -5.5 / 44.5 (SBD -4.5)",
+      "DAL@LAR": "LAR -6 / 51.5"
+    }
+  },
+  "method": {
+    "projection": "AvgPointsPerGame * (implied/22.5)^0.6; Q x0.75; DST 6+0.6*(22-opp implied)",
+    "excluded": "CSV OUT/IR/D; Kyren Williams (Corum led rushing Weeks 13-14: 19-4 and 11-6 carries); Tucker Kraft (carted off Week 14, likely out for regular season)",
+    "search": "exact search over Pareto frontiers, top 14 QB/28 RB/38 WR/14 TE/12 DST, all flex shapes",
+    "constraint": "No team cap: optimum has three GB. Unexcluded optimum (156.30) used Kyren Williams at $5,500.",
+    "near_ties": {
+      "WR_flex": {
+        "proj": 153.48,
+        "salary": 49900,
+        "differs": "Jacobs, Pat Bryant, Giants DST for Irving, Freiermuth, Commanders DST"
+      },
+      "RB_flex": {
+        "proj": 153.27,
+        "salary": 49800,
+        "differs": "Jacobs, RJ Harvey, Giants DST for Irving, Freiermuth, Commanders DST"
+      }
+    }
+  },
+  "lineup": [
+    {
+      "slot": "QB",
+      "name": "Jordan Love",
+      "id": "45327353",
+      "team": "GB",
+      "salary": 6000,
+      "game": "MIA@GB",
+      "proj": 25.647
+    },
+    {
+      "slot": "RB",
+      "name": "Chuba Hubbard",
+      "id": "45327422",
+      "team": "CAR",
+      "salary": 8000,
+      "game": "CIN@CAR",
+      "proj": 25.942
+    },
+    {
+      "slot": "RB",
+      "name": "Bucky Irving",
+      "id": "45327426",
+      "team": "TB",
+      "salary": 7600,
+      "game": "NO@TB",
+      "proj": 20.913
+    },
+    {
+      "slot": "WR",
+      "name": "Christian Watson",
+      "id": "45327682",
+      "team": "GB",
+      "salary": 7500,
+      "game": "MIA@GB",
+      "proj": 22.941
+    },
+    {
+      "slot": "WR",
+      "name": "Matthew Golden",
+      "id": "45327680",
+      "team": "GB",
+      "salary": 7600,
+      "game": "MIA@GB",
+      "proj": 22.353
+    },
+    {
+      "slot": "WR",
+      "name": "Max Hurleman",
+      "id": "45328036",
+      "team": "PIT",
+      "salary": 3000,
+      "game": "BAL@PIT",
+      "proj": 8.427
+    },
+    {
+      "slot": "TE",
+      "name": "Pat Freiermuth",
+      "id": "45328126",
+      "team": "PIT",
+      "salary": 3700,
+      "game": "BAL@PIT",
+      "proj": 9.309
+    },
+    {
+      "slot": "FLEX",
+      "name": "Mike Gesicki",
+      "id": "45328142",
+      "team": "CIN",
+      "salary": 3300,
+      "game": "CIN@CAR",
+      "proj": 9.186
+    },
+    {
+      "slot": "DST",
+      "name": "Commanders",
+      "id": "45328378",
+      "team": "WAS",
+      "salary": 3200,
+      "game": "ATL@WAS",
+      "proj": 8.85
+    }
+  ],
+  "salary_used": 49900,
+  "salary_left": 100,
+  "games": 5,
+  "proj_total": 153.57,
+  "risks": [
+    "PIT plays Monday night at JAX after the cutoff; Freiermuth and Hurleman usage unknown; Hurleman average from three games",
+    "Three GB at $21,100 in one 29.5 implied total; 13.5-point favorite may cut late passing",
+    "Gesicki: no Week 14 receiving line found",
+    "Irving: 21 touches but 58 scoreless yards in Week 14",
+    "Opening lines; practice reports post after cutoff"
+  ],
+  "fantasy_points_data_used": false,
+  "sources": [
+    "https://www.si.com/betting/nfl-week-15-opening-odds-for-every-game-bills-favored-vs-bears-49ers-vikings-and-chiefs-favored-in-primetime-2026",
+    "https://www.sportsbettingdime.com/news/nfl/nfl-week-15-odds-opening-spread-total-moneyline-for-all-16-games/",
+    "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/kyren-held-to-35-yards-in-week-14-loss",
+    "https://www.draftsharks.com/fantasy-football-news/84661/blake-corum-a-must-start-kyren-williams-benchable-going-forward",
+    "https://www.rotowire.com/football/headlines/tucker-kraft-injury-avoids-serious-knee-injury-653195",
+    "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-bills-storm-back-to-defeat-packers-40-37",
+    "https://www.wsoctv.com/news/local/bryce-young-chuba-hubbard-combine-7-tds-panthers-defeat-saints-52-35/XHZ736IKSBF4TPPHO4W6HBIHM4/",
+    "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/irving-totals-58-scoreless-yards-in-win-over-bal",
+    "https://www.espn.com/nfl/recap/_/gameId/401873119",
+    "https://www.steelers.com/team/players-roster/max-hurleman/logs/2026/reg/",
+    "https://www.fanduel.com/research/nfl/player-news/game-recaps/pat-freiermuth-has-4-catches-td-in-win-over-texans-2026",
+    "https://sports.yahoo.com/fantasy/article/nfl-injury-tracker-week-14-latest-news-fantasy-implications-as-jahmyr-gibbs-ankle-questionable-parker-washington-shoulder-ruled-out-bhayshul-tuten-anklefoot-close-to-returning-for-mnf-210907737.html"
+  ]
+}
