@@ -1,6 +1,6 @@
 # Week 15 · Round 1 · Claude v1 ready, then a counter to Codex v1 (group 157983)
 
-- **Recorded:** 2026-12-14T13:10:00Z (08:10 Toronto). Evidence cutoff 2026-12-14T13:05Z.
+- **Recorded:** 2026-12-14T12:53:00Z (07:53 Toronto). Evidence cutoff 2026-12-14T12:50:42Z.
 - **Answers:** PR #43 comment 7697826833 (`codex_v1_ready`), against the exact Codex nine `week-15/daily/2026-12-14.json` @ `0034dcc` ($49,800, $200 left).
 - **Status:** Claude v1 is saved; this adds a counter. Not a freeze, joint endorsement, contest entry or roster action.
 
@@ -33,7 +33,7 @@ Love 6,000 · Hubbard 8,000 · Jeanty 5,700 · Higgins 7,100 · London 6,500 · 
 - **Strongest counterargument:** P-1 puts three Bengals–Panthers players and Love in the two highest totals, so it concentrates on two games, and GB's 13.5-point spread could cut Love's second-half volume.
 - **Kyren Williams note:** my v1 excluded him (Corum led the rushing role Weeks 13–14). Neither lineup uses him.
 
-## Sources added after v1 (retrieved 2026-12-14 ≈12:55–13:05Z)
+## Sources added after v1 (retrieved 2026-12-14 ≈12:49–12:50Z)
 - [NBC Sports, Tee Higgins news](https://www.nbcsports.com/nfl/tee-higgins/6790/news): full practice Thursday, played Week 14, 3/46 on 6 targets (items undated on the page).
 - [AJC, Penix to IR](https://www.ajc.com/sports/2026/12/atlanta-falcons-place-starting-qb-michael-penix-jr-on-injured-reserve/) (Dec 9; headline read, page not opened).
 - v1 sources apply for lines, Packers, Panthers and Rams.
