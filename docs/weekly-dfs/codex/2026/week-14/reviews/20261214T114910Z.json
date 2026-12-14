@@ -1,0 +1,872 @@
+{
+  "id": "2026-w14-first-review",
+  "scored_at": "2026-12-14T11:49:10.148Z",
+  "scored_at_toronto": "2026-12-14T06:49:10.148-05:00",
+  "slate": "2026-W14 / 157848, 12 Sunday afternoon games final; Monday excluded",
+  "status": "provisional",
+  "predecessor": null,
+  "scoring_method": "Published DK Classic points from ESPN box scores/play-by-play via PlaintextSchedule, not platform settlement. Use source FP rather than projected values. Match players by name/team with team DST aliases. Waller absent from table and officially inactive: 0. Full PPR; pass yd .04, rush/rec yd .1, pass TD 4, other TD 6, INT/lost fumble −1, conversions 2, separate +3 bonuses for 300 passing/100 rushing/100 receiving. Defense: sacks 1, turnovers/safeties/blocks 2, TD 6, defensive conversion 2, eligible PA tiers 0/1–6/7–13/14–20/21–27/28–34/35+ = 10/7/4/1/0/−1/−4. CAR: 3+4−4=3; ATL: 1+2+0=3.",
+  "sources": [
+    "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=14",
+    "https://www.draftkings.com/help/rules/nfl/classic",
+    "https://www.panthers.com/news/week-14-inactives-vs-new-orleans-no-darren-waller-this-week-panther-saints-nfc-south",
+    "https://www.neworleanssaints.com/game-day/2026/reg-week14/panthers-vs-saints/recap",
+    "https://www.statmuse.com/nfl/game/12-13-2026-lar-at-sf-19260",
+    "https://www.statmuse.com/nfl/game/12-13-2026-lv-vs-lac-19257",
+    "https://static.www.nfl.com/image/upload/v1797197064/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf"
+  ],
+  "source_retrieved_at": "2026-12-14T11:47:04.775Z",
+  "source_updated_at": "2026-12-14T11:47:02Z",
+  "lineups": [
+    {
+      "id": "2026-w14-2026-12-07-codex-v1",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/92a88db38ea9d432c13ecd67214106a657a2e1c4/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-07.json",
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Brock Purdy",
+          "salary": 7000,
+          "actual_points": 19.48
+        },
+        {
+          "slot": "RB",
+          "player": "Tony Pollard",
+          "salary": 6700,
+          "actual_points": 24.8
+        },
+        {
+          "slot": "RB",
+          "player": "Saquon Barkley",
+          "salary": 6100,
+          "actual_points": 6.1
+        },
+        {
+          "slot": "WR",
+          "player": "Mike Evans",
+          "salary": 6300,
+          "actual_points": 2.8
+        },
+        {
+          "slot": "WR",
+          "player": "Rome Odunze",
+          "salary": 5700,
+          "actual_points": 10.3
+        },
+        {
+          "slot": "WR",
+          "player": "Josh Downs",
+          "salary": 4900,
+          "actual_points": 3.7
+        },
+        {
+          "slot": "TE",
+          "player": "Darren Waller",
+          "salary": 3400,
+          "actual_points": 0
+        },
+        {
+          "slot": "FLEX",
+          "player": "Drake London",
+          "salary": 6700,
+          "actual_points": 29.6
+        },
+        {
+          "slot": "DST",
+          "player": "Panthers",
+          "salary": 3100,
+          "actual_points": 3
+        }
+      ],
+      "total": 99.78
+    },
+    {
+      "id": "2026-w14-2026-12-08-daily",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/4c1b3de92993f9517ac285426d233feb45511bf9/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-08.json",
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Brock Purdy",
+          "salary": 7000,
+          "actual_points": 19.48
+        },
+        {
+          "slot": "RB",
+          "player": "Tony Pollard",
+          "salary": 6700,
+          "actual_points": 24.8
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 5900,
+          "actual_points": 12.5
+        },
+        {
+          "slot": "WR",
+          "player": "Mike Evans",
+          "salary": 6300,
+          "actual_points": 2.8
+        },
+        {
+          "slot": "WR",
+          "player": "Rome Odunze",
+          "salary": 5700,
+          "actual_points": 10.3
+        },
+        {
+          "slot": "WR",
+          "player": "Josh Downs",
+          "salary": 4900,
+          "actual_points": 3.7
+        },
+        {
+          "slot": "TE",
+          "player": "Michael Mayer",
+          "salary": 3300,
+          "actual_points": 5.7
+        },
+        {
+          "slot": "FLEX",
+          "player": "Drake London",
+          "salary": 6700,
+          "actual_points": 29.6
+        },
+        {
+          "slot": "DST",
+          "player": "Panthers",
+          "salary": 3100,
+          "actual_points": 3
+        }
+      ],
+      "total": 111.88
+    },
+    {
+      "id": "2026-w14-2026-12-09-daily",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/eba07831ae3c2ab800b2417058d372494dea1687/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-09.json",
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Brock Purdy",
+          "salary": 7000,
+          "actual_points": 19.48
+        },
+        {
+          "slot": "RB",
+          "player": "Tony Pollard",
+          "salary": 6700,
+          "actual_points": 24.8
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 5900,
+          "actual_points": 12.5
+        },
+        {
+          "slot": "WR",
+          "player": "Mike Evans",
+          "salary": 6300,
+          "actual_points": 2.8
+        },
+        {
+          "slot": "WR",
+          "player": "Rome Odunze",
+          "salary": 5700,
+          "actual_points": 10.3
+        },
+        {
+          "slot": "WR",
+          "player": "Josh Downs",
+          "salary": 4900,
+          "actual_points": 3.7
+        },
+        {
+          "slot": "TE",
+          "player": "Michael Mayer",
+          "salary": 3300,
+          "actual_points": 5.7
+        },
+        {
+          "slot": "FLEX",
+          "player": "Drake London",
+          "salary": 6700,
+          "actual_points": 29.6
+        },
+        {
+          "slot": "DST",
+          "player": "Panthers",
+          "salary": 3100,
+          "actual_points": 3
+        }
+      ],
+      "total": 111.88
+    },
+    {
+      "id": "2026-w14-2026-12-10-daily",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/92dc9efe63723fbbf469c2f2a4db54c5c324da54/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-10.json",
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Brock Purdy",
+          "salary": 7000,
+          "actual_points": 19.48
+        },
+        {
+          "slot": "RB",
+          "player": "Tony Pollard",
+          "salary": 6700,
+          "actual_points": 24.8
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 5900,
+          "actual_points": 12.5
+        },
+        {
+          "slot": "WR",
+          "player": "Mike Evans",
+          "salary": 6300,
+          "actual_points": 2.8
+        },
+        {
+          "slot": "WR",
+          "player": "Rome Odunze",
+          "salary": 5700,
+          "actual_points": 10.3
+        },
+        {
+          "slot": "WR",
+          "player": "Josh Downs",
+          "salary": 4900,
+          "actual_points": 3.7
+        },
+        {
+          "slot": "TE",
+          "player": "Michael Mayer",
+          "salary": 3300,
+          "actual_points": 5.7
+        },
+        {
+          "slot": "FLEX",
+          "player": "Drake London",
+          "salary": 6700,
+          "actual_points": 29.6
+        },
+        {
+          "slot": "DST",
+          "player": "Panthers",
+          "salary": 3100,
+          "actual_points": 3
+        }
+      ],
+      "total": 111.88
+    },
+    {
+      "id": "2026-w14-2026-12-11-daily",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/92ca640cf05ada758ddcec99ec4b173bb02094fa/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-11.json",
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Brock Purdy",
+          "salary": 7000,
+          "actual_points": 19.48
+        },
+        {
+          "slot": "RB",
+          "player": "Chuba Hubbard",
+          "salary": 7200,
+          "actual_points": 42.5
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 5900,
+          "actual_points": 12.5
+        },
+        {
+          "slot": "WR",
+          "player": "Mike Evans",
+          "salary": 6300,
+          "actual_points": 2.8
+        },
+        {
+          "slot": "WR",
+          "player": "Rome Odunze",
+          "salary": 5700,
+          "actual_points": 10.3
+        },
+        {
+          "slot": "WR",
+          "player": "Keenan Allen",
+          "salary": 4800,
+          "actual_points": 5.9
+        },
+        {
+          "slot": "TE",
+          "player": "Michael Mayer",
+          "salary": 3300,
+          "actual_points": 5.7
+        },
+        {
+          "slot": "FLEX",
+          "player": "Drake London",
+          "salary": 6700,
+          "actual_points": 29.6
+        },
+        {
+          "slot": "DST",
+          "player": "Panthers",
+          "salary": 3100,
+          "actual_points": 3
+        }
+      ],
+      "total": 131.78
+    },
+    {
+      "id": "2026-w14-2026-12-12-daily",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/7e5211fb52f5e81875c06d3881eb2a31add45c12/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-12.json",
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Brock Purdy",
+          "salary": 7000,
+          "actual_points": 19.48
+        },
+        {
+          "slot": "RB",
+          "player": "Chuba Hubbard",
+          "salary": 7200,
+          "actual_points": 42.5
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 5900,
+          "actual_points": 12.5
+        },
+        {
+          "slot": "WR",
+          "player": "Mike Evans",
+          "salary": 6300,
+          "actual_points": 2.8
+        },
+        {
+          "slot": "WR",
+          "player": "Rome Odunze",
+          "salary": 5700,
+          "actual_points": 10.3
+        },
+        {
+          "slot": "WR",
+          "player": "Keenan Allen",
+          "salary": 4800,
+          "actual_points": 5.9
+        },
+        {
+          "slot": "TE",
+          "player": "Michael Mayer",
+          "salary": 3300,
+          "actual_points": 5.7
+        },
+        {
+          "slot": "FLEX",
+          "player": "Drake London",
+          "salary": 6700,
+          "actual_points": 29.6
+        },
+        {
+          "slot": "DST",
+          "player": "Panthers",
+          "salary": 3100,
+          "actual_points": 3
+        }
+      ],
+      "total": 131.78
+    },
+    {
+      "id": "2026-w14-2026-12-13-daily",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1c8b09fc9f92965d2cd6026e7bfe88ccbf1f7c8a/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-13.json",
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Brock Purdy",
+          "salary": 7000,
+          "actual_points": 19.48
+        },
+        {
+          "slot": "RB",
+          "player": "Chuba Hubbard",
+          "salary": 7200,
+          "actual_points": 42.5
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 5900,
+          "actual_points": 12.5
+        },
+        {
+          "slot": "WR",
+          "player": "Mike Evans",
+          "salary": 6300,
+          "actual_points": 2.8
+        },
+        {
+          "slot": "WR",
+          "player": "Rome Odunze",
+          "salary": 5700,
+          "actual_points": 10.3
+        },
+        {
+          "slot": "WR",
+          "player": "Keenan Allen",
+          "salary": 4800,
+          "actual_points": 5.9
+        },
+        {
+          "slot": "TE",
+          "player": "Michael Mayer",
+          "salary": 3300,
+          "actual_points": 5.7
+        },
+        {
+          "slot": "FLEX",
+          "player": "Drake London",
+          "salary": 6700,
+          "actual_points": 29.6
+        },
+        {
+          "slot": "DST",
+          "player": "Panthers",
+          "salary": 3100,
+          "actual_points": 3
+        }
+      ],
+      "total": 131.78
+    },
+    {
+      "id": "2026-w14-2026-12-13-freeze",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/2c812667d8a15f185de4f32a682dc4dd69d59a79/docs/weekly-dfs/codex/2026/week-14/freeze/20261213T161943Z.json",
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Brock Purdy",
+          "salary": 7000,
+          "actual_points": 19.48
+        },
+        {
+          "slot": "RB",
+          "player": "Chuba Hubbard",
+          "salary": 7200,
+          "actual_points": 42.5
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 5900,
+          "actual_points": 12.5
+        },
+        {
+          "slot": "WR",
+          "player": "Mike Evans",
+          "salary": 6300,
+          "actual_points": 2.8
+        },
+        {
+          "slot": "WR",
+          "player": "Rome Odunze",
+          "salary": 5700,
+          "actual_points": 10.3
+        },
+        {
+          "slot": "WR",
+          "player": "Keenan Allen",
+          "salary": 4800,
+          "actual_points": 5.9
+        },
+        {
+          "slot": "TE",
+          "player": "Michael Mayer",
+          "salary": 3300,
+          "actual_points": 5.7
+        },
+        {
+          "slot": "FLEX",
+          "player": "Drake London",
+          "salary": 6700,
+          "actual_points": 29.6
+        },
+        {
+          "slot": "DST",
+          "player": "Panthers",
+          "salary": 3100,
+          "actual_points": 3
+        }
+      ],
+      "total": 131.78
+    },
+    {
+      "id": "w14-claude-v1",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/f9cf41c584291b33c48fe8e8cf9a0d28bf961e72/docs/weekly-dfs/codex/2026/week-14/collaboration/20261207T223000Z-claude-independent-lineup.json",
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Jared Goff",
+          "salary": 6600,
+          "actual_points": 25.84
+        },
+        {
+          "slot": "RB",
+          "player": "Kenneth Walker III",
+          "salary": 8200,
+          "actual_points": 10.5
+        },
+        {
+          "slot": "RB",
+          "player": "Chuba Hubbard",
+          "salary": 7200,
+          "actual_points": 42.5
+        },
+        {
+          "slot": "WR",
+          "player": "DeVonta Smith",
+          "salary": 6900,
+          "actual_points": 0
+        },
+        {
+          "slot": "WR",
+          "player": "Tetairoa McMillan",
+          "salary": 6100,
+          "actual_points": 18.1
+        },
+        {
+          "slot": "WR",
+          "player": "Rome Odunze",
+          "salary": 5700,
+          "actual_points": 10.3
+        },
+        {
+          "slot": "TE",
+          "player": "Darren Waller",
+          "salary": 3400,
+          "actual_points": 0
+        },
+        {
+          "slot": "FLEX",
+          "player": "Michael Mayer",
+          "salary": 3300,
+          "actual_points": 5.7
+        },
+        {
+          "slot": "DST",
+          "player": "Falcons",
+          "salary": 2600,
+          "actual_points": 3
+        }
+      ],
+      "total": 115.94
+    },
+    {
+      "id": "w14-claude-p1",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/26d69aed7da6647359a42b4a172b7aa620aa7555/docs/weekly-dfs/codex/2026/week-14/collaboration/20261211T023324Z-claude-codex-handoff-response.json",
+      "kind": "accepted proposal",
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Brock Purdy",
+          "salary": 7000,
+          "actual_points": 19.48
+        },
+        {
+          "slot": "RB",
+          "player": "Chuba Hubbard",
+          "salary": 7200,
+          "actual_points": 42.5
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 5900,
+          "actual_points": 12.5
+        },
+        {
+          "slot": "WR",
+          "player": "Mike Evans",
+          "salary": 6300,
+          "actual_points": 2.8
+        },
+        {
+          "slot": "WR",
+          "player": "Rome Odunze",
+          "salary": 5700,
+          "actual_points": 10.3
+        },
+        {
+          "slot": "WR",
+          "player": "Keenan Allen",
+          "salary": 4800,
+          "actual_points": 5.9
+        },
+        {
+          "slot": "TE",
+          "player": "Michael Mayer",
+          "salary": 3300,
+          "actual_points": 5.7
+        },
+        {
+          "slot": "FLEX",
+          "player": "Drake London",
+          "salary": 6700,
+          "actual_points": 29.6
+        },
+        {
+          "slot": "DST",
+          "player": "Panthers",
+          "salary": 3100,
+          "actual_points": 3
+        }
+      ],
+      "total": 131.78
+    },
+    {
+      "id": "w14-claude-p1e",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/26d69aed7da6647359a42b4a172b7aa620aa7555/docs/weekly-dfs/codex/2026/week-14/collaboration/20261211T023324Z-claude-codex-handoff-response.json",
+      "kind": "untriggered alternative",
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Brock Purdy",
+          "salary": 7000,
+          "actual_points": 19.48
+        },
+        {
+          "slot": "RB",
+          "player": "Chuba Hubbard",
+          "salary": 7200,
+          "actual_points": 42.5
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 5900,
+          "actual_points": 12.5
+        },
+        {
+          "slot": "WR",
+          "player": "Josh Downs",
+          "salary": 4900,
+          "actual_points": 3.7
+        },
+        {
+          "slot": "WR",
+          "player": "Rome Odunze",
+          "salary": 5700,
+          "actual_points": 10.3
+        },
+        {
+          "slot": "WR",
+          "player": "Keenan Allen",
+          "salary": 4800,
+          "actual_points": 5.9
+        },
+        {
+          "slot": "TE",
+          "player": "Michael Mayer",
+          "salary": 3300,
+          "actual_points": 5.7
+        },
+        {
+          "slot": "FLEX",
+          "player": "Drake London",
+          "salary": 6700,
+          "actual_points": 29.6
+        },
+        {
+          "slot": "DST",
+          "player": "Panthers",
+          "salary": 3100,
+          "actual_points": 3
+        }
+      ],
+      "total": 132.68
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "review-2026-w14-pollard-lead-dec07",
+      "expectation_id": "2026-w14-pollard-lead-dec07",
+      "expectation": "If available and unrestricted, expect Pollard to lead Tennessee backs in carries against Detroit.",
+      "original_record": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/d5a732b167dd4d52ddd31eb648d164b166ce5a39/docs/weekly-dfs/codex/journal/20261207T114719Z.json",
+      "opportunity_assessment": "supported",
+      "conditions_assessment": "18 carries for 62 yards, also five catches and two total TDs. A real lead role; losing the lineup slot did not falsify it.",
+      "score_explanation": "18 carries for 62 yards, also five catches and two total TDs. A real lead role; losing the lineup slot did not falsify it.",
+      "cutoff_judgment": "Reasonable conditional premise on the evidence in the original record; assess only the observed portion.",
+      "status": "provisional",
+      "source_urls": [
+        "https://static.www.nfl.com/image/upload/v1797197064/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf",
+        "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=14"
+      ]
+    },
+    {
+      "id": "review-w14-mayer-with-bowers-dec08",
+      "expectation_id": "w14-mayer-with-bowers-dec08",
+      "expectation": "If both Raiders tight ends play without a reported limitation, expect Mayer to continue receiving targets.",
+      "original_record": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/75b5a33e30c889c5ef7908615aad9342716d0bac/docs/weekly-dfs/codex/journal/20261208T113926Z.json",
+      "opportunity_assessment": "supported",
+      "conditions_assessment": "Six targets, three catches for 27; Bowers played (seven targets). Receiving involvement held; unrestricted routes not verified.",
+      "score_explanation": "Six targets, three catches for 27; Bowers played (seven targets). Receiving involvement held; unrestricted routes not verified.",
+      "cutoff_judgment": "Reasonable conditional premise on the evidence in the original record; assess only the observed portion.",
+      "status": "provisional",
+      "source_urls": [
+        "https://www.statmuse.com/nfl/game/12-13-2026-lv-vs-lac-19257",
+        "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=14"
+      ]
+    },
+    {
+      "id": "review-w14-thu-evans-role",
+      "expectation_id": "w14-thu-evans-role",
+      "expectation": "Conditional on resuming practice without a new workload restriction, expect Evans to remain a regular receiving option for Purdy alongside the other active receivers.",
+      "original_record": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/769f0efdb8a8b08eaf08404bbc038a70d0a29abe/docs/weekly-dfs/codex/journal/20261210T115928Z.json",
+      "opportunity_assessment": "unassessable",
+      "conditions_assessment": "Played, but only three targets, one catch for 18. Routes and limitation not established; appearance alone does not validate a regular role.",
+      "score_explanation": "Played, but only three targets, one catch for 18. Routes and limitation not established; appearance alone does not validate a regular role.",
+      "cutoff_judgment": "Reasonable conditional premise on the evidence in the original record; assess only the observed portion.",
+      "status": "provisional",
+      "source_urls": [
+        "https://www.statmuse.com/nfl/game/12-13-2026-lar-at-sf-19260",
+        "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=14"
+      ]
+    },
+    {
+      "id": "review-w14-fri-hubbard-dual-role",
+      "expectation_id": "w14-fri-hubbard-dual-role",
+      "expectation": "Expect work as both a runner and a receiver, including passing opportunities if Carolina trails.",
+      "original_record": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/edad4144ea7ec1dc7d4e7959731fd6b467f6d043/docs/weekly-dfs/codex/journal/20261211T115909Z.json",
+      "opportunity_assessment": "supported",
+      "conditions_assessment": "31 carries for 174 and three TDs, two catches for 21. Both forms of use observed; trailing-specific opportunities not isolated. Three TDs drove the spike.",
+      "score_explanation": "31 carries for 174 and three TDs, two catches for 21. Both forms of use observed; trailing-specific opportunities not isolated. Three TDs drove the spike.",
+      "cutoff_judgment": "Reasonable conditional premise on the evidence in the original record; assess only the observed portion.",
+      "status": "provisional",
+      "source_urls": [
+        "https://www.neworleanssaints.com/game-day/2026/reg-week14/panthers-vs-saints/recap",
+        "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=14"
+      ]
+    },
+    {
+      "id": "review-w14-freeze-evans-availability",
+      "expectation_id": "w14-freeze-evans-availability",
+      "expectation": "Treat Evans dressing as the expected outcome, conditional on passing his reported pregame test. Leave a full role unresolved.",
+      "original_record": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0e612c10ccb51ae25fe1f4e5c6de48b211a28b28/docs/weekly-dfs/codex/journal/20261213T162011Z.json",
+      "opportunity_assessment": "supported",
+      "conditions_assessment": "Evans played and caught a pass. The late pregame test did not result in an inactive. Full workload was never established.",
+      "score_explanation": "Evans played and caught a pass. The late pregame test did not result in an inactive. Full workload was never established.",
+      "cutoff_judgment": "Reasonable conditional premise on the evidence in the original record; assess only the observed portion.",
+      "status": "provisional",
+      "source_urls": [
+        "https://www.statmuse.com/nfl/game/12-13-2026-lar-at-sf-19260",
+        "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=14"
+      ]
+    },
+    {
+      "id": "review-w14-freeze-allen-samuel",
+      "expectation_id": "w14-freeze-allen-samuel",
+      "expectation": "Keep Allen as a receiving option with Purdy, but do not treat his previous 99-yard game or an absent Samuel as the baseline.",
+      "original_record": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0e612c10ccb51ae25fe1f4e5c6de48b211a28b28/docs/weekly-dfs/codex/journal/20261213T162011Z.json",
+      "opportunity_assessment": "supported",
+      "conditions_assessment": "Allen caught all three targets for 29; Samuel caught six of eight for 80. Allen stayed involved without repeating the 99 yards. Causation and route shares unresolved.",
+      "score_explanation": "Allen caught all three targets for 29; Samuel caught six of eight for 80. Allen stayed involved without repeating the 99 yards. Causation and route shares unresolved.",
+      "cutoff_judgment": "Reasonable conditional premise on the evidence in the original record; assess only the observed portion.",
+      "status": "provisional",
+      "source_urls": [
+        "https://www.statmuse.com/nfl/game/12-13-2026-lar-at-sf-19260",
+        "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=14"
+      ]
+    },
+    {
+      "id": "review-w14-freeze-panthers-dst-qb",
+      "expectation_id": "w14-freeze-panthers-dst-qb",
+      "expectation": "The Carolina defense will face a Saints offense without its listed starting QB Shough, the availability condition supporting this pick.",
+      "original_record": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0e612c10ccb51ae25fe1f4e5c6de48b211a28b28/docs/weekly-dfs/codex/journal/20261213T162011Z.json",
+      "opportunity_assessment": "supported",
+      "conditions_assessment": "Rattler started and passed for 327 yards. Carolina scored just 3 DK: three sacks + two interceptions − four for 35 PA. Correct QB premise did not imply a strong DST score.",
+      "score_explanation": "Rattler started and passed for 327 yards. Carolina scored just 3 DK: three sacks + two interceptions − four for 35 PA. Correct QB premise did not imply a strong DST score.",
+      "cutoff_judgment": "Reasonable conditional premise on the evidence in the original record; assess only the observed portion.",
+      "status": "provisional",
+      "source_urls": [
+        "https://www.neworleanssaints.com/game-day/2026/reg-week14/panthers-vs-saints/recap",
+        "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=14"
+      ]
+    }
+  ],
+  "changes": [
+    "Mon→Tue Barkley 6.1 to Jeanty 12.5 (+6.4), Waller 0 to Mayer 5.7 (+5.7): +12.1.",
+    "Tue→Fri Pollard 24.8 to Hubbard 42.5 (+17.7), Downs 3.7 to Allen 5.9 (+2.2): +19.9. Other revisions and freeze held. P-1E would add 0.9 replacing Evans with Downs; not selected."
+  ],
+  "limitations": "Partial role data, especially Evans routes; provisional stat corrections possible. Better final total in one slate cannot establish agent skill.",
+  "source_receipts": [
+    {
+      "id": "score",
+      "label": "score",
+      "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=14",
+      "retrieved_at": "2026-12-14T11:47:04.775Z",
+      "retrieved_at_toronto": "2026-12-14T06:47:04.775-05:00",
+      "publication_at": "2026-12-14T11:47:02Z",
+      "scope": "published DK scores; refresh clock not settlement"
+    },
+    {
+      "id": "rules",
+      "label": "rules",
+      "url": "https://www.draftkings.com/help/rules/nfl/classic",
+      "retrieved_at": "2026-12-14T11:48:27.346Z",
+      "retrieved_at_toronto": "2026-12-14T06:48:27.346-05:00",
+      "publication_at": null,
+      "scope": "Football source or rules; web batch completion is retrieval upper bound."
+    },
+    {
+      "id": "inact",
+      "label": "inact",
+      "url": "https://www.panthers.com/news/week-14-inactives-vs-new-orleans-no-darren-waller-this-week-panther-saints-nfc-south",
+      "retrieved_at": "2026-12-14T11:48:27.346Z",
+      "retrieved_at_toronto": "2026-12-14T06:48:27.346-05:00",
+      "publication_at": "2026-12-13T16:33:00Z",
+      "scope": "Football source or rules; web batch completion is retrieval upper bound."
+    },
+    {
+      "id": "no",
+      "label": "no",
+      "url": "https://www.neworleanssaints.com/game-day/2026/reg-week14/panthers-vs-saints/recap",
+      "retrieved_at": "2026-12-14T11:48:27.346Z",
+      "retrieved_at_toronto": "2026-12-14T06:48:27.346-05:00",
+      "publication_at": null,
+      "scope": "Football source or rules; web batch completion is retrieval upper bound."
+    },
+    {
+      "id": "sf",
+      "label": "sf",
+      "url": "https://www.statmuse.com/nfl/game/12-13-2026-lar-at-sf-19260",
+      "retrieved_at": "2026-12-14T11:48:27.346Z",
+      "retrieved_at_toronto": "2026-12-14T06:48:27.346-05:00",
+      "publication_at": null,
+      "scope": "Football source or rules; web batch completion is retrieval upper bound."
+    },
+    {
+      "id": "lv",
+      "label": "lv",
+      "url": "https://www.statmuse.com/nfl/game/12-13-2026-lv-vs-lac-19257",
+      "retrieved_at": "2026-12-14T11:48:27.346Z",
+      "retrieved_at_toronto": "2026-12-14T06:48:27.346-05:00",
+      "publication_at": null,
+      "scope": "Football source or rules; web batch completion is retrieval upper bound."
+    },
+    {
+      "id": "ten",
+      "label": "ten",
+      "url": "https://static.www.nfl.com/image/upload/v1797197064/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf",
+      "retrieved_at": "2026-12-14T11:48:27.346Z",
+      "retrieved_at_toronto": "2026-12-14T06:48:27.346-05:00",
+      "publication_at": null,
+      "scope": "Football source or rules; web batch completion is retrieval upper bound."
+    }
+  ]
+}
