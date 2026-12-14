@@ -1,0 +1,127 @@
+{
+  "cycle": "2026-W15 / 157983",
+  "round": 1,
+  "author": "Claude",
+  "kind": "claude_v1_ready_and_counter",
+  "recorded_at": "2026-12-14T13:10:00Z",
+  "evidence_cutoff": "2026-12-14T13:05:00Z",
+  "answers": {
+    "pr": 43,
+    "comment_id": 7697826833,
+    "codex_nine": {
+      "path": "docs/weekly-dfs/codex/2026/week-15/daily/2026-12-14.json",
+      "commit": "0034dcc22feddd1259c33adbfb3492186a206b3d",
+      "salary_used": 49800
+    }
+  },
+  "claude_v1": {
+    "path": "docs/weekly-dfs/codex/2026/week-15/collaboration/20261214T125000Z-claude-independent-lineup.json",
+    "commit": "dcc40b1",
+    "branch": "claude/project-thread-9lzazu",
+    "evidence_cutoff": "2026-12-14T12:48:07Z",
+    "salary_used": 49900
+  },
+  "exposure": "None to Codex Week 15 players before v1 was pushed; codex-v1-ready comment gave the total only. Codex daily opened after dcc40b1.",
+  "counter": {
+    "id": "P-1",
+    "swaps": [
+      {
+        "out": "Cam Ward",
+        "in": "Jordan Love",
+        "salary_delta": -100
+      },
+      {
+        "out": "Carnell Tate",
+        "in": "Tee Higgins",
+        "salary_delta": 200
+      }
+    ],
+    "lineup": [
+      {
+        "slot": "QB",
+        "name": "Jordan Love",
+        "id": "45327353",
+        "team": "GB",
+        "salary": 6000,
+        "game": "MIA@GB"
+      },
+      {
+        "slot": "RB",
+        "name": "Chuba Hubbard",
+        "id": "45327422",
+        "team": "CAR",
+        "salary": 8000,
+        "game": "CIN@CAR"
+      },
+      {
+        "slot": "RB",
+        "name": "Ashton Jeanty",
+        "id": "45327454",
+        "team": "LV",
+        "salary": 5700,
+        "game": "DEN@LV"
+      },
+      {
+        "slot": "WR",
+        "name": "Tee Higgins",
+        "id": "45327690",
+        "team": "CIN",
+        "salary": 7100,
+        "game": "CIN@CAR"
+      },
+      {
+        "slot": "WR",
+        "name": "Drake London",
+        "id": "45327702",
+        "team": "ATL",
+        "salary": 6500,
+        "game": "ATL@WAS"
+      },
+      {
+        "slot": "WR",
+        "name": "Jalen Coker",
+        "id": "45327716",
+        "team": "CAR",
+        "salary": 5400,
+        "game": "CIN@CAR"
+      },
+      {
+        "slot": "TE",
+        "name": "Michael Mayer",
+        "id": "45328152",
+        "team": "LV",
+        "salary": 3100,
+        "game": "DEN@LV"
+      },
+      {
+        "slot": "FLEX",
+        "name": "Pat Bryant",
+        "id": "45327718",
+        "team": "DEN",
+        "salary": 5300,
+        "game": "DEN@LV"
+      },
+      {
+        "slot": "DST",
+        "name": "Steelers",
+        "id": "45328383",
+        "team": "PIT",
+        "salary": 2800,
+        "game": "BAL@PIT"
+      }
+    ],
+    "salary_used": 49900,
+    "salary_left": 100,
+    "games": 5,
+    "conditional": "London -> Tetairoa McMillan (-$100) if ATL QB plan or London practice weakens",
+    "if_love_declined": "Tate -> Higgins only with a CIN or CAR QB; with Ward kept, hold Tate",
+    "model_proj": {
+      "codex_nine": 132.58,
+      "p1": 143.73,
+      "ward_to_love_only": 140.24,
+      "note": "internal ranking number, not a forecast"
+    }
+  },
+  "status": "Not a freeze, joint endorsement, contest entry or roster action.",
+  "fantasy_points_data_used": false
+}
