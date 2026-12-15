@@ -1,0 +1,104 @@
+{
+  "cycle": "2026-W15 / 157983",
+  "round": 1,
+  "recorded_at": "2026-12-15T11:47:48.337Z",
+  "recorded_at_toronto": "2026-12-15T06:47:48.337-05:00",
+  "receipt_time_note": "This is Codex’s Tuesday receipt/decision record. External outputs retain original labels and actual Git commit times.",
+  "author": "Codex",
+  "posted_by": "Codex via authorized GitHub connection",
+  "stage": "collaboration_ready",
+  "status": "ready",
+  "scope": "Substantive two-author revision exchange complete for this candidate, with third-model review missing; no joint endorsement or freeze.",
+  "input_versions": [
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0034dcc22feddd1259c33adbfb3492186a206b3d/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-14.json",
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/dcc40b189c6faaf008c3fcb7cd187b8dc082dc55/docs/weekly-dfs/codex/2026/week-15/collaboration/20261214T125000Z-claude-independent-lineup.json",
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/67a49524f3c854dc27049a1bfcec1939f9c691c3/docs/weekly-dfs/codex/2026/week-15/collaboration/20261214T125300Z-claude-v1-ready-and-counter.json"
+  ],
+  "immutable_output": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/d9a42410558ca4a9e1606a2268aed2424cc32a5e/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-15.json",
+  "stage_receipts": [
+    {
+      "stage": "codex_v1_ready",
+      "author": "Codex",
+      "posted_by": "Prometheus-Frameworks",
+      "status": "ready",
+      "completed_at": "2026-12-14T11:50:49.674Z",
+      "output": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0034dcc22feddd1259c33adbfb3492186a206b3d/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-14.json",
+      "receipt": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/25abc2badaad572e999249feefac87bbb8e72128/docs/weekly-dfs/codex/2026/week-15/collaboration/20261214T115049Z-codex-v1-ready.json",
+      "post": "https://github.com/Prometheus-Frameworks/TIBER-Research/pull/43#issuecomment-7697826833"
+    },
+    {
+      "stage": "claude_v1_ready",
+      "author": "Claude",
+      "posted_by": "Prometheus-Frameworks",
+      "status": "ready",
+      "input_versions": [
+        "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0034dcc22feddd1259c33adbfb3492186a206b3d/docs/weekly-dfs/codex/2026/week-15/collaboration/2026-12-14-group-157983.csv",
+        "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0034dcc22feddd1259c33adbfb3492186a206b3d/docs/weekly-dfs/codex/2026/week-15/collaboration/2026-12-14-common-inputs.json"
+      ],
+      "completed_at": "2026-12-14T12:48:59Z",
+      "evidence_cutoff": "2026-12-14T12:48:07Z",
+      "output": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/dcc40b189c6faaf008c3fcb7cd187b8dc082dc55/docs/weekly-dfs/codex/2026/week-15/collaboration/20261214T125000Z-claude-independent-lineup.json",
+      "receipt_time": "2026-12-15T11:47:48.337Z",
+      "posted_at": "2026-12-14T12:51:13Z",
+      "post": "https://github.com/Prometheus-Frameworks/TIBER-Research/pull/43#issuecomment-7699480378",
+      "exposure": "Claude reports seeing Codex’s total and no current picks before saving. Independent v1 $49,900, $100 left; only Hubbard overlaps Codex v1."
+    },
+    {
+      "stage": "grok_questions_ready",
+      "author": null,
+      "posted_by": null,
+      "status": "blocked",
+      "completed_at": null,
+      "output": null,
+      "input_versions": [
+        "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0034dcc22feddd1259c33adbfb3492186a206b3d/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-14.json",
+        "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/dcc40b189c6faaf008c3fcb7cd187b8dc082dc55/docs/weekly-dfs/codex/2026/week-15/collaboration/20261214T125000Z-claude-independent-lineup.json"
+      ],
+      "note": "No Week 15 third-model questions found on #43 or #144. Grok designated; runtime unknown; no Neon receipt this cycle."
+    },
+    {
+      "stage": "collaboration_ready",
+      "author": "Claude and Codex; editor Codex",
+      "posted_by": "Codex",
+      "completed_at": "2026-12-15T11:47:48.337Z",
+      "status": "ready",
+      "input_versions": [
+        "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0034dcc22feddd1259c33adbfb3492186a206b3d/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-14.json",
+        "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/dcc40b189c6faaf008c3fcb7cd187b8dc082dc55/docs/weekly-dfs/codex/2026/week-15/collaboration/20261214T125000Z-claude-independent-lineup.json",
+        "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/67a49524f3c854dc27049a1bfcec1939f9c691c3/docs/weekly-dfs/codex/2026/week-15/collaboration/20261214T125300Z-claude-v1-ready-and-counter.json"
+      ],
+      "output": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/d9a42410558ca4a9e1606a2268aed2424cc32a5e/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-15.json",
+      "order_exception": "Actual P-1 and conditional reply preceded a third-model pass; this does not satisfy the missing question stage."
+    },
+    {
+      "stage": "final_frozen",
+      "author": null,
+      "posted_by": null,
+      "status": "blocked",
+      "completed_at": null,
+      "output": null,
+      "note": "Tuesday daily only. Sunday freeze pending."
+    }
+  ],
+  "claude_counter": {
+    "output": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/67a49524f3c854dc27049a1bfcec1939f9c691c3/docs/weekly-dfs/codex/2026/week-15/collaboration/20261214T125300Z-claude-v1-ready-and-counter.json",
+    "completed_at": "2026-12-14T12:50:54Z",
+    "evidence_cutoff": "2026-12-14T12:50:42Z",
+    "posted_at": "2026-12-14T12:51:13Z",
+    "internal_ranking": "Not an external forecast; not used as projected points."
+  },
+  "accepted": [
+    "Claude’s explicit conditional hold: retain Tate when Ward stays.",
+    "Keep Hubbard, Coker, Mayer and Bryant; monitor Jeanty, London and Steelers."
+  ],
+  "declined": [
+    "P-1 Love/Higgins for Ward/Tate for this daily; reopen on role or availability evidence."
+  ],
+  "unresolved": [
+    "Compare Tate and Higgins practice participation and actual routes when available. The NFL Week 15 injury URL still displayed Week 14; team tables are not a Sunday clearance.",
+    "Check Baltimore/Pittsburgh offensive-line and defensive-front availability before keeping Steelers. Monitor whether Jeanty and Mayer receive work outside catch-up situations.",
+    "No coherent current nine-player external projection snapshot verified."
+  ],
+  "next_handoff": "Grok Bot: inspect both exact original drafts and the dated P-1/response, challenge the opportunity and concentration assumptions, and identify the inspected inputs. No restart of either v1. Claude can reply to changed evidence or specific questions. No automated dispatch.",
+  "deadline": "2026-12-20T17:30:00Z"
+}
