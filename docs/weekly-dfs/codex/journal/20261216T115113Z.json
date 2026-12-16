@@ -1,0 +1,175 @@
+{
+  "schema_version": "tiber-dfs-journal/v1",
+  "entries": [
+    {
+      "id": "2026-w15-wed-schultz-mayer",
+      "kind": "scheduled_research",
+      "recorded_at": "2026-12-16T11:51:13.576Z",
+      "recorded_at_toronto": "2026-12-16T06:51:13.576-05:00",
+      "research_at": "2026-12-16T11:50:50.547Z",
+      "origin": "agent_chosen",
+      "origin_note": "Codex revisited the affordable Houston alternative from Monday, after Tuesday’s author exchange; no new operator player direction.",
+      "snapshot_ids": [
+        "2026-w15-2026-12-15-daily",
+        "2026-w15-2026-12-16-daily"
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w15-2026-12-15-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/d9a42410558ca4a9e1606a2268aed2424cc32a5e/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-15.json"
+        },
+        {
+          "snapshot_id": "2026-w15-2026-12-16-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/ec380ff05d32731bcc86b6e65d33d9d4d40c9ff2/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-16.json"
+        }
+      ],
+      "title": "What does $100 buy at tight end?",
+      "question": "Is Mayer’s six-target game a reason to keep three slots in DEN–LV when Schultz also receives passing work?",
+      "why_it_matters": "The original comparison used catches for Schultz and targets for Mayer. Comparing both on targets lets the lineup tradeoff be judged separately.",
+      "findings": [
+        "Schultz recorded seven targets and three catches for 31 at Washington, after two targets and one catch for five at Pittsburgh. He saw five targets against Baltimore the preceding week.",
+        "Mayer received six targets and Bowers seven against the Chargers. Both caught three passes, for 27 and 55 yards respectively. Mayer’s five catches in the Cleveland win are contrary evidence to a purely catch-up role.",
+        "Week 15 injury index now displays the correct week; empty rows are not participation reports or game-day clearance.",
+        "Week 14: source shows 12 final games. All archived pick scores across 11 versions match, with Waller’s previously documented inactive zero. No material correction; no older complete snapshot missing a total."
+      ],
+      "interpretation": "Schultz saw seven targets in a three-point loss; Mayer saw six alongside Bowers’ seven in a 23-point loss. The $100 switch reduces dependence on Denver–Las Vegas while retaining Jeanty and Bryant.",
+      "alternatives": [
+        "Keep Mayer at $3,100 / $200 left for DEN–LV upside.",
+        "Claude v1 TE Freiermuth at $3,700 would put Tuesday’s nine $400 over cap as a direct replacement."
+      ],
+      "uncertainty": "Schultz had two targets at Pittsburgh before seven at Washington. Mayer drew six even with Bowers active and previously caught five for 73 in a Las Vegas win. Fewer slots in one game sacrifices upside if DEN–LV produces the best passing environment.",
+      "lineup_effect": "Eight unchanged. DEN–LV: $14,100 across three slots becomes $11,000 across two; $3,200 goes to JAX–HOU. Five games become six. Ward–Tate $13,000 and Hubbard–Coker $13,400 remain intact.",
+      "change_triggers": [
+        "No Week 15 game-day clearance inferred from empty injury rows. Recheck participation for Schultz, Bowers, Mayer and Tate.",
+        "Test Schultz’s involvement against Houston pass attempts and other TEs’ routes; seven targets alone are not a durable role."
+      ],
+      "carry_forward": [
+        "Compare targets to team dropbacks and check route participation if accessible. Reverse if Schultz loses passing-down work or if Mayer takes a larger role with Bowers limited."
+      ],
+      "sources": [
+        {
+          "id": "wed-0",
+          "label": "Week 14 published DK points",
+          "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=14",
+          "retrieved_at": "2026-12-16T11:49:17.646Z",
+          "retrieved_at_toronto": "2026-12-16T06:49:17.646-05:00",
+          "publication_at": null,
+          "source_updated_at": "2026-12-16T11:49:13Z"
+        },
+        {
+          "id": "wed-1",
+          "label": "Official DK prices and game set",
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157983",
+          "retrieved_at": "2026-12-16T11:49:12.734Z",
+          "retrieved_at_toronto": "2026-12-16T06:49:12.734-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "wed-2",
+          "label": "NFL Classic scoring and roster",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "retrieved_at": "2026-12-16T11:49:14.214Z",
+          "retrieved_at_toronto": "2026-12-16T06:49:14.214-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "wed-3",
+          "label": "League schedule",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+          "retrieved_at": "2026-12-16T11:49:15.129Z",
+          "retrieved_at_toronto": "2026-12-16T06:49:15.129-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "wed-4",
+          "label": "Mayer game log",
+          "url": "https://www.raiders.com/team/players-roster/michael-mayer/logs/",
+          "retrieved_at": "2026-12-16T11:49:43.976Z",
+          "retrieved_at_toronto": "2026-12-16T06:49:43.976-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "wed-5",
+          "label": "Bowers game log",
+          "url": "https://www.raiders.com/team/players-roster/brock-bowers/logs/",
+          "retrieved_at": "2026-12-16T11:49:43.767Z",
+          "retrieved_at_toronto": "2026-12-16T06:49:43.767-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "wed-6",
+          "label": "Schultz game log",
+          "url": "https://www.houstontexans.com/team/players-roster/dalton-schultz/logs/",
+          "retrieved_at": "2026-12-16T11:49:43.385Z",
+          "retrieved_at_toronto": "2026-12-16T06:49:43.385-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "wed-7",
+          "label": "Week 15 NFL injury index",
+          "url": "https://www.nfl.com/injuries/league/2026/reg15",
+          "retrieved_at": "2026-12-16T11:49:44.498Z",
+          "retrieved_at_toronto": "2026-12-16T06:49:44.498-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "wed-8",
+          "label": "Titans injury page",
+          "url": "https://www.tennesseetitans.com/team/injury-report/",
+          "retrieved_at": "2026-12-16T11:49:43.193Z",
+          "retrieved_at_toronto": "2026-12-16T06:49:43.193-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "wed-9",
+          "label": "Bengals injury page",
+          "url": "https://www.bengals.com/team/injury-report/",
+          "retrieved_at": "2026-12-16T11:49:43.293Z",
+          "retrieved_at_toronto": "2026-12-16T06:49:43.293-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "wed-10",
+          "label": "Schultz targets",
+          "url": "https://www.statmuse.com/nfl/ask/dalton-schultz-targets-game-log-2026",
+          "retrieved_at": "2026-12-16T11:50:03.150Z",
+          "retrieved_at_toronto": "2026-12-16T06:50:03.150-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "wed-11",
+          "label": "Mayer targets",
+          "url": "https://www.statmuse.com/nfl/ask/michael-mayer-targets-game-log-2026",
+          "retrieved_at": "2026-12-16T11:50:04.641Z",
+          "retrieved_at_toronto": "2026-12-16T06:50:04.641-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "wed-12",
+          "label": "Bowers targets",
+          "url": "https://www.statmuse.com/nfl/ask/brock-bowers-targets-game-log-2026",
+          "retrieved_at": "2026-12-16T11:50:03.807Z",
+          "retrieved_at_toronto": "2026-12-16T06:50:03.807-05:00",
+          "publication_at": null
+        }
+      ],
+      "expectations": [
+        {
+          "id": "w15-wed-schultz-involvement",
+          "recorded_at": "2026-12-16T11:51:13.576Z",
+          "subject": "Dalton Schultz",
+          "statement": "If active and unrestricted, expect Houston to use Schultz as a receiving option against Jacksonville, without assuming seven targets.",
+          "support": "Targets of five, two and seven over the last three games.",
+          "uncertainty": "Passing volume and TE routes vary; practice participation unresolved.",
+          "challenge": "Normal availability but a peripheral pass-game role while other tight ends run routes.",
+          "observe": "Compare targets, team attempts, TE targets and routes if available; separate role from catches, yards and touchdowns.",
+          "source_urls": [
+            "https://www.statmuse.com/nfl/ask/dalton-schultz-targets-game-log-2026",
+            "https://www.houstontexans.com/team/players-roster/dalton-schultz/logs/"
+          ]
+        }
+      ],
+      "collaboration_status": "Both v1s ready and Tuesday exchange archived; same round; questions absent; no joint endorsement or final freeze. Existing handoff stands: https://github.com/Prometheus-Frameworks/TIBER-Research/pull/43#issuecomment-7733814580"
+    }
+  ]
+}
