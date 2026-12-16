@@ -14,6 +14,9 @@ to understand, then read the linked record's scope, cutoff, findings, and limits
 
 **[Browse 2026 football research by week, team, or player](docs/football/2026/README.md)**
 
+**[Who gets to make the fifth chart?](docs/essays/the-fifth-chart.md)** is a personal
+essay by Joe on curiosity, access to AI and who gets to shape the next study.
+
 ## Explore the research
 
 | Area | Main question | Where to start |
