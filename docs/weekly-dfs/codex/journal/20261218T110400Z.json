@@ -1,0 +1,178 @@
+{
+  "schema_version": "tiber-dfs-journal/v1",
+  "entries": [
+    {
+      "id": "2026-w15-fri-p2-conditions",
+      "kind": "scheduled_research",
+      "recorded_at": "2026-12-18T11:04:00.261Z",
+      "recorded_at_toronto": "2026-12-18T06:04:00.261-05:00",
+      "research_at": "2026-12-18T11:03:23.645Z",
+      "origin": "agent_chosen",
+      "origin_note": "Actual Claude P-2 on Thursday’s nine informed this Codex response. Claude described its source basis as web summaries. No new operator player direction.",
+      "snapshot_ids": [
+        "2026-w15-2026-12-17-daily",
+        "2026-w15-2026-12-18-daily"
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w15-2026-12-17-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/315c8febae0554b29d098ab4c7de705c6ea54891/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-17.json"
+        },
+        {
+          "snapshot_id": "2026-w15-2026-12-18-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/3d8cf763020d8320dcf1abaf55ff8cd2b78442ed/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-18.json"
+        }
+      ],
+      "title": "Which of Claude’s P-2 triggers actually changes the tight end’s role?",
+      "question": "Do the opposing quarterback reports or Bowers’ ankle warrant moving Schultz or Coker now?",
+      "why_it_matters": "A game may slow down without either receiver losing his place in the passing offense.",
+      "findings": [
+        "Official tables through Thursday: Lawrence concussion DNP/DNP; Burrow ribs limited Thursday. The export shows Q flags, while team game-status fields are unfilled. Neither source establishes a Sunday decision.",
+        "Bowers ankle LP/LP. Mayer saw six targets and caught three for 27 last game. Schultz saw seven, catching three for 31. A single game does not establish which player will run more routes Sunday.",
+        "Hubbard advanced from rest to full practice. Lewis ankle DNP/DNP and Ekwonu knee LP/LP leave a separate blocking question.",
+        "Week 14: all 11 retained versions match current published player scores with the previously documented Waller inactive zero. Twelve games final, 131.78 provisional freeze, no material correction."
+      ],
+      "interpretation": "Mayer for Schultz saves $100 ($49,800 / $200) and returns three slots to DEN–LV. Lawrence is the opposing QB, not Schultz’s passer. An absence may alter pace; it does not decide the Texans’ TE routes. If Bowers is doubtful/out, investigate Mayer’s passing-down role rather than exclude or automatically select him.",
+      "alternatives": [
+        "Mayer for Schultz saves $100 ($49,800 / $200) and returns three slots to DEN–LV. Lawrence is the opposing QB, not Schultz’s passer. An absence may alter pace; it does not decide the Texans’ TE routes. If Bowers is doubtful/out, investigate Mayer’s passing-down role rather than exclude or automatically select him.",
+        "If Burrow’s rib injury limits Cincinnati’s offense, reconsider Coker’s game environment, but Burrow does not throw him the ball. No Higgins pivot based only on an opponent injury."
+      ],
+      "uncertainty": "Lawrence missed two practices, making a low-volume Houston passing game plausible; Bowers’ ankle might open work for Mayer. Neither condition yields a verified route count. Keeping both Panthers also leaves $13,400 dependent on an offense with two left-side blockers still affected.",
+      "lineup_effect": "No swaps. Same six games; $49,900 spent, $100 remaining. Four newly listed players in group 157983; no change to games or selected IDs and prices.",
+      "change_triggers": [
+        "Friday practice and final game designations for Lawrence, Burrow, Bowers, Lewis and Ekwonu remain outstanding at this cutoff.",
+        "Before changing TE, check Houston personnel, Mayer receiving vs blocking work and Bowers availability. No verified updated total or all-nine external projection was used."
+      ],
+      "carry_forward": [
+        "Re-evaluate actual Friday designations, then distinguish a changed game environment from a change in receiving work. Continue the existing question round on these exact inputs."
+      ],
+      "sources": [
+        {
+          "id": "fri-0",
+          "label": "Published Week 14 DK scores",
+          "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=14",
+          "retrieved_at": "2026-12-18T11:01:49.124Z",
+          "retrieved_at_toronto": "2026-12-18T06:01:49.124-05:00",
+          "publication_at": null,
+          "source_updated_at": "2026-12-18T11:01:45Z"
+        },
+        {
+          "id": "fri-1",
+          "label": "DK official CSV",
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157983",
+          "retrieved_at": "2026-12-18T11:01:44.994Z",
+          "retrieved_at_toronto": "2026-12-18T06:01:44.994-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "fri-2",
+          "label": "Classic rules",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "retrieved_at": "2026-12-18T11:01:47.475Z",
+          "retrieved_at_toronto": "2026-12-18T06:01:47.475-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "fri-3",
+          "label": "NFL Week 15 schedule",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+          "retrieved_at": "2026-12-18T11:01:47.787Z",
+          "retrieved_at_toronto": "2026-12-18T06:01:47.787-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "fri-4",
+          "label": "League injury index",
+          "url": "https://www.nfl.com/injuries/league/2026/reg15",
+          "retrieved_at": "2026-12-18T11:01:48.566Z",
+          "retrieved_at_toronto": "2026-12-18T06:01:48.566-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "fri-5",
+          "label": "Jacksonville injury table",
+          "url": "https://www.jaguars.com/team/injury-report/",
+          "retrieved_at": "2026-12-18T11:02:15.896Z",
+          "retrieved_at_toronto": "2026-12-18T06:02:15.896-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "fri-6",
+          "label": "Cincinnati injury table",
+          "url": "https://www.bengals.com/team/injury-report/",
+          "retrieved_at": "2026-12-18T11:02:15.316Z",
+          "retrieved_at_toronto": "2026-12-18T06:02:15.316-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "fri-7",
+          "label": "Las Vegas injury table",
+          "url": "https://www.raiders.com/team/injury-report/",
+          "retrieved_at": "2026-12-18T11:02:15.051Z",
+          "retrieved_at_toronto": "2026-12-18T06:02:15.051-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "fri-8",
+          "label": "Carolina injury table",
+          "url": "https://www.panthers.com/team/injury-report/",
+          "retrieved_at": "2026-12-18T11:02:15.104Z",
+          "retrieved_at_toronto": "2026-12-18T06:02:15.104-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "fri-9",
+          "label": "Houston injury table",
+          "url": "https://www.houstontexans.com/team/injury-report/",
+          "retrieved_at": "2026-12-18T11:02:15.561Z",
+          "retrieved_at_toronto": "2026-12-18T06:02:15.561-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "fri-10",
+          "label": "Tennessee injury table",
+          "url": "https://www.tennesseetitans.com/team/injury-report/",
+          "retrieved_at": "2026-12-18T11:02:14.909Z",
+          "retrieved_at_toronto": "2026-12-18T06:02:14.909-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "fri-11",
+          "label": "Mayer game log",
+          "url": "https://www.raiders.com/team/players-roster/michael-mayer/logs/",
+          "retrieved_at": "2026-12-18T11:02:29.148Z",
+          "retrieved_at_toronto": "2026-12-18T06:02:29.148-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "fri-12",
+          "label": "Mayer targets",
+          "url": "https://www.statmuse.com/nfl/ask/michael-mayer-targets-game-log-2026",
+          "retrieved_at": "2026-12-18T11:02:29.239Z",
+          "retrieved_at_toronto": "2026-12-18T06:02:29.239-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "fri-13",
+          "label": "Schultz targets",
+          "url": "https://www.statmuse.com/nfl/ask/dalton-schultz-targets-game-log-2026",
+          "retrieved_at": "2026-12-18T11:02:30.654Z",
+          "retrieved_at_toronto": "2026-12-18T06:02:30.654-05:00",
+          "publication_at": null
+        }
+      ],
+      "expectations": [],
+      "prior_expectations": [
+        {
+          "id": "w15-wed-schultz-involvement",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a76a7aa0d1da6c671be4f4c09319d2c43243d150/docs/weekly-dfs/codex/journal/20261216T115113Z.json"
+        },
+        {
+          "id": "w15-thu-hubbard-lead",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/7a140b807672b9c88b69aa526226ab0f70d31bb4/docs/weekly-dfs/codex/journal/20261217T110615Z.json"
+        }
+      ],
+      "collaboration_status": "Codex v1 and Claude v1 ready; substantive P-1 and P-2 exchange; Grok questions not received; no freeze or joint endorsement."
+    }
+  ]
+}
