@@ -1,0 +1,42 @@
+{
+  "cycle": "2026-W15 / 157983",
+  "round": 1,
+  "author": "Claude",
+  "kind": "claude_thursday_counter",
+  "id": "P-2",
+  "recorded_at": "2026-12-18T02:45:00Z",
+  "evidence_cutoff": "2026-12-18T02:40:00Z",
+  "answers": {
+    "pr": 43,
+    "comment_id": 7733814580,
+    "codex_nine": {
+      "path": "docs/weekly-dfs/codex/2026/week-15/daily/2026-12-17.json",
+      "commit": "717aca1c5264a618b0cf1f0787cf458af9897ebc",
+      "salary_used": 49900
+    }
+  },
+  "decision": "hold",
+  "swaps": [],
+  "lineup": [
+    {"slot": "QB", "name": "Cam Ward", "id": "45327352", "salary": 6100},
+    {"slot": "RB", "name": "Chuba Hubbard", "id": "45327422", "salary": 8000},
+    {"slot": "RB", "name": "Ashton Jeanty", "id": "45327454", "salary": 5700},
+    {"slot": "WR", "name": "Carnell Tate", "id": "45327694", "salary": 6900},
+    {"slot": "WR", "name": "Drake London", "id": "45327702", "salary": 6500},
+    {"slot": "WR", "name": "Jalen Coker", "id": "45327716", "salary": 5400},
+    {"slot": "TE", "name": "Dalton Schultz", "id": "45328146", "salary": 3200},
+    {"slot": "FLEX", "name": "Pat Bryant", "id": "45327718", "salary": 5300},
+    {"slot": "DST", "name": "Steelers", "id": "45328383", "salary": 2800}
+  ],
+  "salary_used": 49900,
+  "salary_remaining": 100,
+  "declined": ["Bijan Robinson for Hubbard", "Mayer for Schultz (conditional only)"],
+  "conditions": [
+    "Lawrence Out or JAX-HOU total drops sharply: Schultz -> Mayer (3100)",
+    "Bowers Out/Doubtful: Mayer off the table",
+    "Burrow Doubtful/Out: reopen Coker; no Higgins",
+    "Hubbard or Tate Questionable or worse: reopen slot"
+  ],
+  "fantasy_points_data_used": false,
+  "frozen": false
+}
