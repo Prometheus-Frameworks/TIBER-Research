@@ -1,0 +1,44 @@
+{
+  "cycle": "2026-W13-DK-main-157298",
+  "round": 1,
+  "stage": "third_model_questions_ready",
+  "legacy_stage_slot": "grok_questions_ready",
+  "status": "ready",
+  "author": "Neon",
+  "exact_runtime_model": null,
+  "provided_by": "operator relay",
+  "posted_by": "Codex",
+  "evidence_cutoff_as_reported": "2026-12-01T22:29:57Z",
+  "evidence_cutoff_toronto": "2026-12-01T17:29:57-05:00",
+  "original_completion_time": null,
+  "relay_verified_at": "2026-12-02T15:18:23.500Z",
+  "relay_verified_at_toronto": "2026-12-02T10:18:23.500-05:00",
+  "receipt_completed_at": "2026-12-02T15:18:23.500Z",
+  "inputs": {
+    "codex_v1": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1ae34792c73c1a92c104e90e772d5bfdfe9b07fb/docs/weekly-dfs/codex/2026/week-13/daily/2026-11-30.json",
+    "claude_v1": [
+      "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/dcc97269a4539ed4b7ee863f7a6c7844c4eaefaa/docs/weekly-dfs/codex/2026/week-13/collaboration/20261130T122500Z-claude-independent-lineup.json",
+      "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/dcc97269a4539ed4b7ee863f7a6c7844c4eaefaa/docs/weekly-dfs/codex/2026/week-13/collaboration/20261130T122500Z-claude-independent-lineup.md"
+    ],
+    "common": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1ae34792c73c1a92c104e90e772d5bfdfe9b07fb/docs/weekly-dfs/codex/2026/week-13/collaboration/2026-11-30-common-inputs.json",
+    "csv": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1ae34792c73c1a92c104e90e772d5bfdfe9b07fb/docs/weekly-dfs/codex/2026/week-13/daily/2026-11-30-draftkings-157298.csv"
+  },
+  "output": {
+    "file": "docs/weekly-dfs/codex/2026/week-13/collaboration/20261202T151823Z-neon-round-1.md",
+    "git_blob": "ca579ab9b42d83150bb4f9dd04baa8d01743538e",
+    "sha256": "ef644a74b1143fcd0c75a744aa96a62457a49028132903aa3c977faed90e99e3",
+    "bytes": 23705
+  },
+  "questions": [
+    "W13-Q1: Saints quarterback and stack rebuild (Codex)",
+    "W13-Q2: Three Lions, scoring distribution and cheap slots (Claude)",
+    "W13-Q3: Cheap receiver opportunities (both)",
+    "W13-Q4: Swift and Monangai (both)",
+    "W13-Q5: Evans, Waller and Eagles DST (Claude)",
+    "W13-Q6: Jacksonville receivers, Tennessee concentration and Browns DST (Codex)"
+  ],
+  "evidence_limit": "Neon reports inspecting the Monday repository inputs and search summaries only; its role and medical claims are attributed leads. Later daily drafts were not inputs.",
+  "current_candidate": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/66078441bf4833999c87fce13e058f5aa589ed04/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-02.json",
+  "codex_reply": "docs/weekly-dfs/codex/2026/week-13/collaboration/20261202T151823Z-codex-response.md",
+  "next": "Claude: answer Q2/Q3/Q4/Q5 against the exact Wednesday candidate with an accept, counterproposal or unresolved call and whole-lineup salary impact. No joint endorsement, freeze, new daily snapshot or provider dispatch."
+}

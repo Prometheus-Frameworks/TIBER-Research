@@ -1,0 +1,42 @@
+{
+  "cycle": "2026-W15",
+  "round": 1,
+  "group": 157983,
+  "slate_date": "2026-12-20",
+  "platform": "DraftKings NFL Classic",
+  "first_kickoff": "2026-12-20T18:00:00Z",
+  "freeze_before": "2026-12-20T17:30:00Z",
+  "freeze_before_toronto": "2026-12-20T12:30:00-05:00",
+  "games": [
+    "ATL@WAS 12/20/2026 01:00PM ET",
+    "BAL@PIT 12/20/2026 01:00PM ET",
+    "CIN@CAR 12/20/2026 01:00PM ET",
+    "CLE@NYG 12/20/2026 01:00PM ET",
+    "DAL@LAR 12/20/2026 04:25PM ET",
+    "DEN@LV 12/20/2026 04:25PM ET",
+    "IND@TEN 12/20/2026 01:00PM ET",
+    "JAX@HOU 12/20/2026 01:00PM ET",
+    "MIA@GB 12/20/2026 01:00PM ET",
+    "NO@TB 12/20/2026 01:00PM ET",
+    "NYJ@ARI 12/20/2026 04:05PM ET"
+  ],
+  "csv_path": "docs/weekly-dfs/codex/2026/week-15/collaboration/2026-12-14-group-157983.csv",
+  "csv_source": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157983",
+  "salary_retrieved_at": "2026-12-14T11:47:30.644Z",
+  "pool_rows": 574,
+  "salary_cap": 50000,
+  "slots": [
+    "QB",
+    "RB",
+    "RB",
+    "WR",
+    "WR",
+    "WR",
+    "TE",
+    "FLEX",
+    "DST"
+  ],
+  "rules_url": "https://www.draftkings.com/help/rules/nfl/classic",
+  "nfl_schedule": "https://www.nfl.com/schedules/2026/by-week/week-15",
+  "coverage": "Exact Sunday afternoon games in official CSV; no Saturday or primetime games."
+}

@@ -1,0 +1,406 @@
+{
+  "id": "2026-w15-2026-12-16-daily",
+  "date": "2026-12-16",
+  "recorded_at": "2026-12-16T11:50:50.547Z",
+  "recorded_at_toronto": "2026-12-16T06:50:50.547-05:00",
+  "time_precision": "millisecond",
+  "order": 3,
+  "label": "Wednesday · Codex switches to Schultz",
+  "kind": "daily",
+  "status": "complete",
+  "season": 2026,
+  "week": 15,
+  "slate_date": "2026-12-20",
+  "slate_label": "Sunday main · 11 games · group 157983",
+  "platform": "DraftKings",
+  "salary_cap": 50000,
+  "salary_total": 49900,
+  "salary_remaining": 100,
+  "projected_total": null,
+  "projection": null,
+  "actual_total": null,
+  "frozen": false,
+  "official_pool_verified": true,
+  "picks": [
+    {
+      "slot": "QB",
+      "position": "QB",
+      "player": "Cam Ward",
+      "team": "TEN",
+      "opponent": "IND",
+      "home": true,
+      "official_id": "45327352",
+      "salary": 6100,
+      "roster_eligibility": "QB",
+      "game_info": "IND@TEN 12/20/2026 01:00PM ET",
+      "status_at_export": null,
+      "projected_points": null,
+      "actual_points": null,
+      "rationale": "Ward had 25 and 40 attempts in the last two games, two passing TDs in each, and five rushes at Detroit. Keep him for the pairing with Tate; do not assume 40 attempts against Indianapolis.",
+      "source_urls": [
+        "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157983",
+        "https://www.tennesseetitans.com/team/players-roster/cam-ward/logs/"
+      ],
+      "salary_verified_at": "2026-12-16T11:49:12.734Z"
+    },
+    {
+      "slot": "RB",
+      "position": "RB",
+      "player": "Chuba Hubbard",
+      "team": "CAR",
+      "opponent": "CIN",
+      "home": true,
+      "official_id": "45327422",
+      "salary": 8000,
+      "roster_eligibility": "RB/FLEX",
+      "game_info": "CIN@CAR 12/20/2026 01:00PM ET",
+      "status_at_export": null,
+      "projected_points": null,
+      "actual_points": null,
+      "rationale": "31 carries and two catches last week; paying for the lead role, not another three touchdowns. At $8,000 he now costs $800 more than last slate.",
+      "source_urls": [
+        "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157983",
+        "https://www.neworleanssaints.com/game-day/2026/reg-week14/panthers-vs-saints/recap"
+      ],
+      "salary_verified_at": "2026-12-16T11:49:12.734Z"
+    },
+    {
+      "slot": "RB",
+      "position": "RB",
+      "player": "Ashton Jeanty",
+      "team": "LV",
+      "opponent": "DEN",
+      "home": true,
+      "official_id": "45327454",
+      "salary": 5700,
+      "roster_eligibility": "RB/FLEX",
+      "game_info": "DEN@LV 12/20/2026 04:25PM ET",
+      "status_at_export": null,
+      "projected_points": null,
+      "actual_points": null,
+      "rationale": "Nine targets in a loss to the Chargers give him a path to touches if Denver leads. Four catches on those targets are a reminder not to equate targets with catches.",
+      "source_urls": [
+        "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157983",
+        "https://www.statmuse.com/nfl/game/12-13-2026-lv-vs-lac-19257"
+      ],
+      "salary_verified_at": "2026-12-16T11:49:12.734Z"
+    },
+    {
+      "slot": "WR",
+      "position": "WR",
+      "player": "Carnell Tate",
+      "team": "TEN",
+      "opponent": "IND",
+      "home": true,
+      "official_id": "45327694",
+      "salary": 6900,
+      "roster_eligibility": "WR/FLEX",
+      "game_info": "IND@TEN 12/20/2026 01:00PM ET",
+      "status_at_export": null,
+      "projected_points": null,
+      "actual_points": null,
+      "rationale": "Tate caught six passes in each of two very different team passing workloads, including 11 targets at Detroit. Retain the role while discounting the consecutive long gains.",
+      "source_urls": [
+        "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157983",
+        "https://static.www.nfl.com/image/upload/v1797197064/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf",
+        "https://www.tennesseetitans.com/team/players-roster/carnell-tate/logs/"
+      ],
+      "salary_verified_at": "2026-12-16T11:49:12.734Z"
+    },
+    {
+      "slot": "WR",
+      "position": "WR",
+      "player": "Drake London",
+      "team": "ATL",
+      "opponent": "WAS",
+      "home": false,
+      "official_id": "45327702",
+      "salary": 6500,
+      "roster_eligibility": "WR/FLEX",
+      "game_info": "ATL@WAS 12/20/2026 01:00PM ET",
+      "status_at_export": null,
+      "projected_points": null,
+      "actual_points": null,
+      "rationale": "Twelve targets, eight catches for 126 with Dalton. Retain the workload case even if Atlanta’s passing efficiency or quarterback changes.",
+      "source_urls": [
+        "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157983",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/drake-london-posts-8-126-1-line-in-week-14-loss"
+      ],
+      "salary_verified_at": "2026-12-16T11:49:12.734Z"
+    },
+    {
+      "slot": "WR",
+      "position": "WR",
+      "player": "Jalen Coker",
+      "team": "CAR",
+      "opponent": "CIN",
+      "home": true,
+      "official_id": "45327716",
+      "salary": 5400,
+      "roster_eligibility": "WR/FLEX",
+      "game_info": "CIN@CAR 12/20/2026 01:00PM ET",
+      "status_at_export": null,
+      "projected_points": null,
+      "actual_points": null,
+      "rationale": "Eight catches for 90 without a TD. At $5,400 he gives a passing path alongside Hubbard in CIN–CAR; a quieter game hurts both.",
+      "source_urls": [
+        "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157983",
+        "https://www.neworleanssaints.com/game-day/2026/reg-week14/panthers-vs-saints/recap"
+      ],
+      "salary_verified_at": "2026-12-16T11:49:12.734Z"
+    },
+    {
+      "slot": "TE",
+      "position": "TE",
+      "player": "Dalton Schultz",
+      "team": "HOU",
+      "opponent": "JAX",
+      "home": true,
+      "official_id": "45328146",
+      "salary": 3200,
+      "roster_eligibility": "TE/FLEX",
+      "game_info": "JAX@HOU 12/20/2026 01:00PM ET",
+      "status_at_export": null,
+      "projected_points": null,
+      "actual_points": null,
+      "rationale": "Schultz saw seven targets in a three-point loss; Mayer saw six alongside Bowers’ seven in a 23-point loss. The $100 switch reduces dependence on Denver–Las Vegas while retaining Jeanty and Bryant.",
+      "source_urls": [
+        "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157983",
+        "https://www.statmuse.com/nfl/ask/dalton-schultz-targets-game-log-2026",
+        "https://www.houstontexans.com/team/players-roster/dalton-schultz/logs/",
+        "https://www.statmuse.com/nfl/ask/michael-mayer-targets-game-log-2026",
+        "https://www.statmuse.com/nfl/ask/brock-bowers-targets-game-log-2026"
+      ],
+      "salary_verified_at": "2026-12-16T11:49:12.734Z"
+    },
+    {
+      "slot": "FLEX",
+      "position": "WR",
+      "player": "Pat Bryant",
+      "team": "DEN",
+      "opponent": "LV",
+      "home": false,
+      "official_id": "45327718",
+      "salary": 5300,
+      "roster_eligibility": "WR/FLEX",
+      "game_info": "DEN@LV 12/20/2026 04:25PM ET",
+      "status_at_export": null,
+      "projected_points": null,
+      "actual_points": null,
+      "rationale": "Six targets for four catches, 79 yards and a TD. At $5,300 take the receiving role against LV; Denver’s backs and Sutton also commanded targets.",
+      "source_urls": [
+        "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157983",
+        "https://static.www.nfl.com/image/upload/v1797197386/gamecenter/ac2094c8-4feb-11f1-abca-2c54536568a9.pdf"
+      ],
+      "salary_verified_at": "2026-12-16T11:49:12.734Z"
+    },
+    {
+      "slot": "DST",
+      "position": "DST",
+      "player": "Steelers",
+      "team": "PIT",
+      "opponent": "BAL",
+      "home": true,
+      "official_id": "45328383",
+      "salary": 2800,
+      "roster_eligibility": "DST",
+      "game_info": "BAL@PIT 12/20/2026 01:00PM ET",
+      "status_at_export": null,
+      "projected_points": null,
+      "actual_points": null,
+      "rationale": "Keep the $2,800 home defense. Pittsburgh recovered a fumble Monday but conceded 27 points in Jacksonville. The takeaway does not establish a favorable rushing matchup against Baltimore.",
+      "source_urls": [
+        "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157983",
+        "https://www.steelers.com/news/steelers-fall-to-jaguars-27-9"
+      ],
+      "salary_verified_at": "2026-12-16T11:49:12.734Z"
+    }
+  ],
+  "summary": "Codex changes only TE after comparing targets on the same basis. Keep Tuesday’s Ward–Tate decision after Claude’s counter. No new author endorsement, third-model questions or freeze.",
+  "counterargument": "Schultz had two targets at Pittsburgh before seven at Washington. Mayer drew six even with Bowers active and previously caught five for 73 in a Las Vegas win. Fewer slots in one game sacrifices upside if DEN–LV produces the best passing environment.",
+  "classification": "new_evidence",
+  "previous_snapshot_id": "2026-w15-2026-12-15-daily",
+  "previous_snapshot_reference": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/d9a42410558ca4a9e1606a2268aed2424cc32a5e/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-15.json",
+  "revisions": [
+    {
+      "slot": "TE",
+      "out": "Michael Mayer",
+      "in": "Dalton Schultz",
+      "salary_delta": 100,
+      "classification": "new_evidence",
+      "reason": "Schultz saw seven targets in a three-point loss; Mayer saw six alongside Bowers’ seven in a 23-point loss. The $100 switch reduces dependence on Denver–Las Vegas while retaining Jeanty and Bryant."
+    }
+  ],
+  "slate": {
+    "cycle": "2026-W15",
+    "round": 1,
+    "group": 157983,
+    "slate_date": "2026-12-20",
+    "platform": "DraftKings NFL Classic",
+    "first_kickoff": "2026-12-20T18:00:00Z",
+    "freeze_before": "2026-12-20T17:30:00Z",
+    "freeze_before_toronto": "2026-12-20T12:30:00-05:00",
+    "games": [
+      "ATL@WAS 12/20/2026 01:00PM ET",
+      "BAL@PIT 12/20/2026 01:00PM ET",
+      "CIN@CAR 12/20/2026 01:00PM ET",
+      "CLE@NYG 12/20/2026 01:00PM ET",
+      "DAL@LAR 12/20/2026 04:25PM ET",
+      "DEN@LV 12/20/2026 04:25PM ET",
+      "IND@TEN 12/20/2026 01:00PM ET",
+      "JAX@HOU 12/20/2026 01:00PM ET",
+      "MIA@GB 12/20/2026 01:00PM ET",
+      "NO@TB 12/20/2026 01:00PM ET",
+      "NYJ@ARI 12/20/2026 04:05PM ET"
+    ],
+    "csv_path": "docs/weekly-dfs/codex/2026/week-15/daily/2026-12-16-group-157983.csv",
+    "csv_source": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157983",
+    "salary_retrieved_at": "2026-12-16T11:49:12.734Z",
+    "pool_rows": 574,
+    "salary_cap": 50000,
+    "slots": [
+      "QB",
+      "RB",
+      "RB",
+      "WR",
+      "WR",
+      "WR",
+      "TE",
+      "FLEX",
+      "DST"
+    ],
+    "rules_url": "https://www.draftkings.com/help/rules/nfl/classic",
+    "nfl_schedule": "https://www.nfl.com/schedules/2026/by-week/week-15",
+    "coverage": "Exact Sunday afternoon games in official CSV; no Saturday or primetime games.",
+    "original_csv": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0034dcc22feddd1259c33adbfb3492186a206b3d/docs/weekly-dfs/codex/2026/week-15/collaboration/2026-12-14-group-157983.csv"
+  },
+  "source_receipts": [
+    {
+      "id": "wed-0",
+      "label": "Week 14 published DK points",
+      "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=14",
+      "retrieved_at": "2026-12-16T11:49:17.646Z",
+      "retrieved_at_toronto": "2026-12-16T06:49:17.646-05:00",
+      "publication_at": null,
+      "source_updated_at": "2026-12-16T11:49:13Z"
+    },
+    {
+      "id": "wed-1",
+      "label": "Official DK prices and game set",
+      "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157983",
+      "retrieved_at": "2026-12-16T11:49:12.734Z",
+      "retrieved_at_toronto": "2026-12-16T06:49:12.734-05:00",
+      "publication_at": null
+    },
+    {
+      "id": "wed-2",
+      "label": "NFL Classic scoring and roster",
+      "url": "https://www.draftkings.com/help/rules/nfl/classic",
+      "retrieved_at": "2026-12-16T11:49:14.214Z",
+      "retrieved_at_toronto": "2026-12-16T06:49:14.214-05:00",
+      "publication_at": null
+    },
+    {
+      "id": "wed-3",
+      "label": "League schedule",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+      "retrieved_at": "2026-12-16T11:49:15.129Z",
+      "retrieved_at_toronto": "2026-12-16T06:49:15.129-05:00",
+      "publication_at": null
+    },
+    {
+      "id": "wed-4",
+      "label": "Mayer game log",
+      "url": "https://www.raiders.com/team/players-roster/michael-mayer/logs/",
+      "retrieved_at": "2026-12-16T11:49:43.976Z",
+      "retrieved_at_toronto": "2026-12-16T06:49:43.976-05:00",
+      "publication_at": null
+    },
+    {
+      "id": "wed-5",
+      "label": "Bowers game log",
+      "url": "https://www.raiders.com/team/players-roster/brock-bowers/logs/",
+      "retrieved_at": "2026-12-16T11:49:43.767Z",
+      "retrieved_at_toronto": "2026-12-16T06:49:43.767-05:00",
+      "publication_at": null
+    },
+    {
+      "id": "wed-6",
+      "label": "Schultz game log",
+      "url": "https://www.houstontexans.com/team/players-roster/dalton-schultz/logs/",
+      "retrieved_at": "2026-12-16T11:49:43.385Z",
+      "retrieved_at_toronto": "2026-12-16T06:49:43.385-05:00",
+      "publication_at": null
+    },
+    {
+      "id": "wed-7",
+      "label": "Week 15 NFL injury index",
+      "url": "https://www.nfl.com/injuries/league/2026/reg15",
+      "retrieved_at": "2026-12-16T11:49:44.498Z",
+      "retrieved_at_toronto": "2026-12-16T06:49:44.498-05:00",
+      "publication_at": null
+    },
+    {
+      "id": "wed-8",
+      "label": "Titans injury page",
+      "url": "https://www.tennesseetitans.com/team/injury-report/",
+      "retrieved_at": "2026-12-16T11:49:43.193Z",
+      "retrieved_at_toronto": "2026-12-16T06:49:43.193-05:00",
+      "publication_at": null
+    },
+    {
+      "id": "wed-9",
+      "label": "Bengals injury page",
+      "url": "https://www.bengals.com/team/injury-report/",
+      "retrieved_at": "2026-12-16T11:49:43.293Z",
+      "retrieved_at_toronto": "2026-12-16T06:49:43.293-05:00",
+      "publication_at": null
+    },
+    {
+      "id": "wed-10",
+      "label": "Schultz targets",
+      "url": "https://www.statmuse.com/nfl/ask/dalton-schultz-targets-game-log-2026",
+      "retrieved_at": "2026-12-16T11:50:03.150Z",
+      "retrieved_at_toronto": "2026-12-16T06:50:03.150-05:00",
+      "publication_at": null
+    },
+    {
+      "id": "wed-11",
+      "label": "Mayer targets",
+      "url": "https://www.statmuse.com/nfl/ask/michael-mayer-targets-game-log-2026",
+      "retrieved_at": "2026-12-16T11:50:04.641Z",
+      "retrieved_at_toronto": "2026-12-16T06:50:04.641-05:00",
+      "publication_at": null
+    },
+    {
+      "id": "wed-12",
+      "label": "Bowers targets",
+      "url": "https://www.statmuse.com/nfl/ask/brock-bowers-targets-game-log-2026",
+      "retrieved_at": "2026-12-16T11:50:03.807Z",
+      "retrieved_at_toronto": "2026-12-16T06:50:03.807-05:00",
+      "publication_at": null
+    }
+  ],
+  "comparison": "Eight unchanged. DEN–LV: $14,100 across three slots becomes $11,000 across two; $3,200 goes to JAX–HOU. Five games become six. Ward–Tate $13,000 and Hubbard–Coker $13,400 remain intact.",
+  "alternatives": [
+    "Keep Mayer at $3,100 / $200 left for DEN–LV upside.",
+    "Claude v1 TE Freiermuth at $3,700 would put Tuesday’s nine $400 over cap as a direct replacement."
+  ],
+  "unresolved": [
+    "No Week 15 game-day clearance inferred from empty injury rows. Recheck participation for Schultz, Bowers, Mayer and Tate.",
+    "Test Schultz’s involvement against Houston pass attempts and other TEs’ routes; seven targets alone are not a durable role."
+  ],
+  "exposure": "Codex-authored daily after both saved original drafts and Tuesday’s actual exchange. No new operator player input or third-model contribution found.",
+  "runtime": "Codex; GitHub, Firecrawl and public web search. Exact serving model/version not independently verified. No qualified retained ROP/TTS output inspected; no private league data used.",
+  "freeze_before": "2026-12-20T17:30:00Z",
+  "prior_football_sources": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/d9a42410558ca4a9e1606a2268aed2424cc32a5e/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-15.json",
+  "collaboration_inputs": [
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/dcc40b189c6faaf008c3fcb7cd187b8dc082dc55/docs/weekly-dfs/codex/2026/week-15/collaboration/20261214T125000Z-claude-independent-lineup.json",
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/67a49524f3c854dc27049a1bfcec1939f9c691c3/docs/weekly-dfs/codex/2026/week-15/collaboration/20261214T125300Z-claude-v1-ready-and-counter.json"
+  ],
+  "review_check": {
+    "review": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/c3d146986c073cbee885b28333e51437ecb7411f/docs/weekly-dfs/codex/2026/week-14/reviews/20261214T114910Z.json",
+    "result": "All 11 archived versions matched on every player; prior official inactive zero retained for Waller. Freeze remains 131.78 provisional. No new correction. No older complete display snapshots lacking a score."
+  },
+  "collaboration_status": "Both v1s ready and Tuesday exchange archived; same round; questions absent; no joint endorsement or final freeze. Existing handoff stands: https://github.com/Prometheus-Frameworks/TIBER-Research/pull/43#issuecomment-7733814580"
+}

@@ -1,0 +1,37 @@
+{
+  "cycle": "2026-W13-DK-main-157298",
+  "round": 1,
+  "stage": "claude_v1_ready",
+  "status": "ready",
+  "author": "Claude",
+  "posted_by": "Claude Code on PR #43",
+  "receipt_author": "Codex",
+  "received_verified_at": "2026-11-30T16:50:10.259Z",
+  "received_verified_at_toronto": "Monday, November 30, 2026 at 11:50:10 a.m. EST",
+  "completed_at": "2026-11-30T12:22:25Z",
+  "evidence_cutoff": "2026-11-30T12:21:37Z",
+  "original_planned_label": "2026-11-30T12:25:00Z",
+  "posted_at": "2026-11-30T12:22:40Z",
+  "corrected_at": "2026-11-30T12:22:51Z",
+  "comments": [
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/pull/43#issuecomment-7278348078",
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/pull/43#issuecomment-7278352100"
+  ],
+  "immutable_output": [
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/dcc97269a4539ed4b7ee863f7a6c7844c4eaefaa/docs/weekly-dfs/codex/2026/week-13/collaboration/20261130T122500Z-claude-independent-lineup.json",
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/dcc97269a4539ed4b7ee863f7a6c7844c4eaefaa/docs/weekly-dfs/codex/2026/week-13/collaboration/20261130T122500Z-claude-independent-lineup.md"
+  ],
+  "codex_v1": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1ae34792c73c1a92c104e90e772d5bfdfe9b07fb/docs/weekly-dfs/codex/2026/week-13/daily/2026-11-30.json",
+  "common_inputs": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1ae34792c73c1a92c104e90e772d5bfdfe9b07fb/docs/weekly-dfs/codex/2026/week-13/collaboration/2026-11-30-common-inputs.json",
+  "salary_source": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1ae34792c73c1a92c104e90e772d5bfdfe9b07fb/docs/weekly-dfs/codex/2026/week-13/daily/2026-11-30-draftkings-157298.csv",
+  "exposure": "Claude reports no Codex Week 13 selections inspected before saving.",
+  "validation": "All nine unique official IDs, names, prices, team, game and slots match the 566-row archived export. $50,000; six games; no selected CSV injury flags. Future availability unverified.",
+  "delta_at": "2026-11-30T16:50:10.259Z",
+  "delta": "Monday originals only. No integrated candidate or fresh injury evidence. Last-week injury reports do not establish Week 13 availability. D’Andre Swift is the only overlap. Detroit costs $24,000; Bryant and Gipson cost $7,200 combined.",
+  "next": {
+    "author": "Neon (operator-selected replacement)",
+    "stage": "third-model questions",
+    "status": "awaiting actual output; no delivery or inspection claimed",
+    "request": "Inspect both immutable v1s and the common inputs. Rank only questions that could change a whole lineup. Distinguish role evidence for the cheap receivers, Detroit concentration and Swift's shared role assumption from prior-week summaries. Give question ID, intended author, draft claim, evidence gap, salary/package decision and observable test. Record exact inputs inspected, sources and actual cutoff. Return questions without drafting a joint lineup."
+  }
+}

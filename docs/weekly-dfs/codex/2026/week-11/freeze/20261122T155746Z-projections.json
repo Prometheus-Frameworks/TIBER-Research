@@ -1,0 +1,71 @@
+{
+  "provider": "FullTime Fantasy / FFToolbox",
+  "model": "FullTime Fantasy weekly DraftKings projections; version unknown",
+  "as_of": "2026-11-21T23:00:00Z",
+  "as_of_display": "Sat 6:00 PM ET · Week 11",
+  "as_of_note": "November21 date resolved from Saturday of Week11; provider news ingestion/version unknown.",
+  "source_url": "https://fftoolbox.fulltimefantasy.com/football/draftkings-fulltimefantasy-scores.php?dgi=156561",
+  "observed_at": "2026-11-22T15:57:46Z",
+  "annotation_at": "2026-11-22T15:57:46Z",
+  "scoring_basis": "Provider labels DraftKings Main Slate (10 games), group156561. Rounded displayed estimates; not Codex forecasts.",
+  "coverage": "Nine coherent current Main156561 estimates;200 unique rendered model rows, not a complete519-player projection pool or optimal lineup.",
+  "player_estimates": [
+    {
+      "player": "Dak Prescott",
+      "official_player_id": "44943629",
+      "salary": 6700,
+      "projected_points": 29
+    },
+    {
+      "player": "James Cook III",
+      "official_player_id": "44943700",
+      "salary": 7900,
+      "projected_points": 21.5
+    },
+    {
+      "player": "Emmett Johnson",
+      "official_player_id": "44943722",
+      "salary": 6000,
+      "projected_points": 27.2
+    },
+    {
+      "player": "George Pickens",
+      "official_player_id": "44943942",
+      "salary": 6800,
+      "projected_points": 20.4
+    },
+    {
+      "player": "Jordyn Tyson",
+      "official_player_id": "44943970",
+      "salary": 5200,
+      "projected_points": 8.7
+    },
+    {
+      "player": "Elic Ayomanor",
+      "official_player_id": "44944030",
+      "salary": 3700,
+      "projected_points": 9
+    },
+    {
+      "player": "Sam LaPorta",
+      "official_player_id": "44944318",
+      "salary": 4400,
+      "projected_points": 14
+    },
+    {
+      "player": "Jakobi Meyers",
+      "official_player_id": "44944000",
+      "salary": 4500,
+      "projected_points": 12
+    },
+    {
+      "player": "Pittsburgh Steelers",
+      "official_player_id": "44944534",
+      "salary": 3300,
+      "projected_points": 5.8
+    }
+  ],
+  "total": 147.6,
+  "unique_rendered_rows": 200,
+  "full_pool_verified": false
+}

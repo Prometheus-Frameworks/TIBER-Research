@@ -1,0 +1,190 @@
+{
+  "schema_version": "tiber-dfs-journal/v1",
+  "entries": [
+    {
+      "id": "2026-w15-sat-ewers-dst",
+      "kind": "scheduled_research",
+      "recorded_at": "2026-12-19T11:29:20.980Z",
+      "recorded_at_toronto": "2026-12-19T06:29:20.980-05:00",
+      "research_at": "2026-12-19T11:28:58.073Z",
+      "origin": "agent_chosen",
+      "origin_note": "Codex chose the DST comparison after reading Claude’s actual P-2 hold/conditional TE proposal and Friday’s response. No new operator player direction.",
+      "snapshot_ids": [
+        "2026-w15-2026-12-18-daily",
+        "2026-w15-2026-12-19-daily"
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w15-2026-12-18-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/3d8cf763020d8320dcf1abaf55ff8cd2b78442ed/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-18.json"
+        },
+        {
+          "snapshot_id": "2026-w15-2026-12-19-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/b423b69ad99d7c74fa3d90ea6ad0d40175c38d60/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-19.json"
+        }
+      ],
+      "title": "Lawrence out: change the defense or the tight end?",
+      "question": "Which slot is directly exposed to Jacksonville’s quarterback change?",
+      "why_it_matters": "Claude’s proposed TE trigger occurred. Houston’s cheaper DST now faces the replacement quarterback; Schultz’s own quarterback did not change.",
+      "findings": [
+        "Jacksonville ruled Lawrence out and announced Ewers’ first start for the Jaguars. This resolves QB availability but supplies no measured turnover tendency.",
+        "Houston recorded three sacks at Washington after zero against Pittsburgh and Baltimore. Its defensive linemen Christian Barmore and Logan Hall are questionable. Pittsburgh lists Watt full Friday with no game designation.",
+        "Bowers limited three days with no game designation. No verified transfer of routes to Mayer. Burrow ended limited without a game designation. Hubbard ended full; Lewis and Ekwonu are questionable.",
+        "Week 14 12 finals: all 11 archived versions still match published points, retaining the documented Waller inactive zero. No material correction and no older complete snapshot missing a total."
+      ],
+      "interpretation": "Houston gets Quinn Ewers in his first Jaguars start after Lawrence was ruled out. Pay $2,600 for that changed opponent rather than $2,800 for Pittsburgh. Houston’s three sacks last week followed two sackless games; no takeaway is assumed.",
+      "alternatives": [
+        "Keep Pittsburgh with Watt full: $49,900/$100 across six games. Prefer Houston for the direct opposing QB change, with modest conviction.",
+        "Mayer for Schultz alongside Houston DST would cost $49,600 with $400 left. Bowers was limited all week but has no game designation; Mayer’s six targets last game keep him plausible without establishing a role expansion. No new Schultz restriction identified."
+      ],
+      "uncertainty": "A run-heavy Jacksonville plan could give Houston few chances for sacks. Houston had zero sacks in two of its last three games; Barmore and Hall are questionable. Pittsburgh’s Watt finished Friday full with no game designation. Houston and Schultz now both depend on JAX–HOU, where an early Houston lead could reduce Schultz’s targets.",
+      "lineup_effect": "Eight unchanged. Six games become five. $5,800 in JAX–HOU, $49,700 total and $300 remaining. Same 581 platform IDs and eleven games.",
+      "change_triggers": [
+        "Check Barmore and Hall against inactives or other official pre-cutoff news before retaining Houston. Reassess Pittsburgh if Houston loses its front-line depth.",
+        "Carolina’s Lewis and Ekwonu are both questionable, while Hubbard finished full. Separate blocking risk from his expected lead role."
+      ],
+      "carry_forward": [
+        "Check the defensive front before freeze. For postgame review separate dropback opportunities, sacks, takeaways and points allowed; an opposing QB substitution alone does not establish that Houston capitalized."
+      ],
+      "sources": [
+        {
+          "id": "sat-0",
+          "label": "Week 14 published DK points",
+          "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=14",
+          "retrieved_at": "2026-12-19T11:27:22.531Z",
+          "retrieved_at_toronto": "2026-12-19T06:27:22.531-05:00",
+          "publication_at": null,
+          "source_updated_at": "2026-12-19T11:27:19Z"
+        },
+        {
+          "id": "sat-1",
+          "label": "Official salary pool",
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157983",
+          "retrieved_at": "2026-12-19T11:27:19.395Z",
+          "retrieved_at_toronto": "2026-12-19T06:27:19.395-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sat-2",
+          "label": "NFL Classic rules",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "retrieved_at": "2026-12-19T11:27:20.454Z",
+          "retrieved_at_toronto": "2026-12-19T06:27:20.454-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sat-3",
+          "label": "League schedule",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+          "retrieved_at": "2026-12-19T11:27:22.237Z",
+          "retrieved_at_toronto": "2026-12-19T06:27:22.237-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sat-4",
+          "label": "NFL injury designations",
+          "url": "https://www.nfl.com/injuries/league/2026/reg15",
+          "retrieved_at": "2026-12-19T11:27:22.683Z",
+          "retrieved_at_toronto": "2026-12-19T06:27:22.683-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sat-5",
+          "label": "Jaguars injury report",
+          "url": "https://www.jaguars.com/team/injury-report/",
+          "retrieved_at": "2026-12-19T11:27:53.542Z",
+          "retrieved_at_toronto": "2026-12-19T06:27:53.542-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sat-6",
+          "label": "Raiders injury report",
+          "url": "https://www.raiders.com/team/injury-report/",
+          "retrieved_at": "2026-12-19T11:27:53.557Z",
+          "retrieved_at_toronto": "2026-12-19T06:27:53.557-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sat-7",
+          "label": "Panthers injury report",
+          "url": "https://www.panthers.com/team/injury-report/",
+          "retrieved_at": "2026-12-19T11:27:54.640Z",
+          "retrieved_at_toronto": "2026-12-19T06:27:54.640-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sat-8",
+          "label": "Texans injury report",
+          "url": "https://www.houstontexans.com/team/injury-report/",
+          "retrieved_at": "2026-12-19T11:27:53.707Z",
+          "retrieved_at_toronto": "2026-12-19T06:27:53.707-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sat-9",
+          "label": "Schultz targets",
+          "url": "https://www.statmuse.com/nfl/ask/dalton-schultz-targets-game-log-2026",
+          "retrieved_at": "2026-12-19T11:27:53.735Z",
+          "retrieved_at_toronto": "2026-12-19T06:27:53.735-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sat-10",
+          "label": "Mayer targets",
+          "url": "https://www.statmuse.com/nfl/ask/michael-mayer-targets-game-log-2026",
+          "retrieved_at": "2026-12-19T11:27:53.682Z",
+          "retrieved_at_toronto": "2026-12-19T06:27:53.682-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sat-11",
+          "label": "Jaguars confirm Ewers start",
+          "url": "https://www.jaguars.com/news/jaguars-friday-ewers-super-comfortable-entering-sunday",
+          "retrieved_at": "2026-12-19T11:28:11.719Z",
+          "retrieved_at_toronto": "2026-12-19T06:28:11.719-05:00",
+          "publication_at": "2026-12-18T22:59:00Z"
+        },
+        {
+          "id": "sat-12",
+          "label": "Houston sack log",
+          "url": "https://www.statmuse.com/nfl/ask/houston-texans-defensive-sacks-game-log-2026",
+          "retrieved_at": "2026-12-19T11:28:11.884Z",
+          "retrieved_at_toronto": "2026-12-19T06:28:11.884-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sat-13",
+          "label": "Pittsburgh injury report",
+          "url": "https://www.steelers.com/team/injury-report/",
+          "retrieved_at": "2026-12-19T11:28:12.676Z",
+          "retrieved_at_toronto": "2026-12-19T06:28:12.676-05:00",
+          "publication_at": null
+        }
+      ],
+      "expectations": [
+        {
+          "id": "w15-sat-ewers-start",
+          "recorded_at": "2026-12-19T11:29:20.980Z",
+          "subject": "Houston DST / Jacksonville QB",
+          "statement": "Expect Ewers to start against Houston. The defensive selection depends on facing him in normal passing situations; it assumes no fixed number of sacks or turnovers.",
+          "support": "Jacksonville ruled Lawrence out and named Ewers.",
+          "uncertainty": "Run-heavy play calling or Houston defensive absences can limit pass-rush opportunities.",
+          "challenge": "Another QB starts or handles most passing work; a low-attempt game can also undermine the opportunity premise even with Ewers starting.",
+          "observe": "Check starting QB, attempts and sacks by QB, Houston inactives, takeaways and DST scoring components separately.",
+          "source_urls": [
+            "https://www.jaguars.com/news/jaguars-friday-ewers-super-comfortable-entering-sunday",
+            "https://www.houstontexans.com/team/injury-report/",
+            "https://www.statmuse.com/nfl/ask/houston-texans-defensive-sacks-game-log-2026"
+          ]
+        }
+      ],
+      "collaboration_status": "Both v1s and P-1/P-2 exchange archived. No newer reply on PRs 43/144; no Grok questions, endorsement of Saturday’s DST change, or freeze. Existing round-one question handoff remains open: https://github.com/Prometheus-Frameworks/TIBER-Research/pull/43#issuecomment-7838487935",
+      "collaboration_inputs": [
+        "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/dcc40b189c6faaf008c3fcb7cd187b8dc082dc55/docs/weekly-dfs/codex/2026/week-15/collaboration/20261214T125000Z-claude-independent-lineup.json",
+        "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/67a49524f3c854dc27049a1bfcec1939f9c691c3/docs/weekly-dfs/codex/2026/week-15/collaboration/20261214T125300Z-claude-v1-ready-and-counter.json",
+        "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/5e1f634d84a6b586467df5cd93ba493168f3f00c/docs/weekly-dfs/codex/2026/week-15/collaboration/20261218T024500Z-claude-thursday-counter.json"
+      ],
+      "next_handoff": "Continue existing round 1: Grok’s questions remain outstanding. For any author reply, use the Saturday nine linked here and separate the new DST decision from Friday’s P-2 hold. Do not restart v1."
+    }
+  ]
+}

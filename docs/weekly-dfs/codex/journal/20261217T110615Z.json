@@ -1,0 +1,170 @@
+{
+  "schema_version": "tiber-dfs-journal/v1",
+  "entries": [
+    {
+      "id": "2026-w15-thu-hubbard-rest",
+      "kind": "scheduled_research",
+      "recorded_at": "2026-12-17T11:06:15.532Z",
+      "recorded_at_toronto": "2026-12-17T06:06:15.532-05:00",
+      "research_at": "2026-12-17T11:05:48.542Z",
+      "origin": "agent_chosen",
+      "origin_note": "Agent-chosen follow-up to Wednesday’s uncertainty. No new operator player direction or Week 15 question/author response observed since Tuesday’s handoff.",
+      "snapshot_ids": [
+        "2026-w15-2026-12-16-daily",
+        "2026-w15-2026-12-17-daily"
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w15-2026-12-16-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/ec380ff05d32731bcc86b6e65d33d9d4d40c9ff2/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-16.json"
+        },
+        {
+          "snapshot_id": "2026-w15-2026-12-17-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/315c8febae0554b29d098ab4c7de705c6ea54891/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-17.json"
+        }
+      ],
+      "title": "Does Hubbard’s DNP change the $8,000 RB slot?",
+      "question": "Separate routine rest from a threat to Hubbard’s workload, and test whether Bowers’ ankle limitation changes the cheap TE choice.",
+      "why_it_matters": "Hubbard is the most expensive player in the nine and the only overlap between the independent drafts. Wednesday’s TE decision depended on Mayer remaining the secondary option.",
+      "findings": [
+        "The league table shows DNP; Carolina specifies non-injury rest. Lewis (ankle) DNP and Ekwonu (knee) limited are separate supporting-condition concerns.",
+        "Hubbard logged 11 carries and four receptions in Week 13, 31 carries and two receptions in Week 14. The latter game included three rushing TDs.",
+        "Las Vegas lists Bowers limited (ankle), without a game designation. That is evidence to monitor, not proof of a larger Mayer role.",
+        "Week 14: 12 finals and all archived player points across 11 versions still matched, retaining the previously documented Waller inactive zero. No material correction or older complete lineup missing a score."
+      ],
+      "interpretation": "Retain Hubbard for his role while checking the blocking conditions separately. Retain Schultz: a Wednesday limitation alone cannot allocate Bowers’ routes to Mayer.",
+      "alternatives": [
+        "Bijan Robinson ($7,700) fits for Hubbard alone: $49,600 used, $400 left. His six catches in Week 13 and three in Week 14 support receiving usage, but eight carries in the latter game do not establish a stronger rushing role. This would move concentration to Robinson and London ($14,200 in ATL–WAS).",
+        "Mayer ($3,100) for Schultz would leave $200 and restore three slots in DEN–LV. A limited Wednesday for Bowers is not a lost Sunday route; retain the Houston option pending a material change."
+      ],
+      "uncertainty": "Carolina’s left guard Damien Lewis missed practice (ankle) and LT Ikem Ekwonu was limited (knee). A weakened line could hurt both Hubbard and Coker. Hubbard carried only 11 times in Week 13 before 31 in Week 14; Sunday volume is not assured.",
+      "lineup_effect": "Same nine, $49,900 used, $100 left, six games. $13,400 in CIN–CAR. No scored selection frozen.",
+      "change_triggers": [
+        "Recheck Hubbard’s reason and participation, plus Lewis and Ekwonu, against later Carolina reports; absence of a game designation today is not clearance.",
+        "Reopen Schultz versus Mayer if Bowers regresses or is ruled out, or Houston reports a Schultz restriction."
+      ],
+      "carry_forward": [
+        "Record later Carolina OL participation separately from Hubbard’s own participation. Check actual Sunday touches apart from touchdown and yardage efficiency.",
+        "Track the Bowers ankle report before revisiting Wednesday’s TE comparison."
+      ],
+      "sources": [
+        {
+          "id": "thu-0",
+          "label": "Published Week 14 DK scores",
+          "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=14",
+          "retrieved_at": "2026-12-17T11:04:13.484Z",
+          "retrieved_at_toronto": "2026-12-17T06:04:13.484-05:00",
+          "publication_at": null,
+          "source_updated_at": "2026-12-17T11:04:10Z"
+        },
+        {
+          "id": "thu-1",
+          "label": "DK official CSV",
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157983",
+          "retrieved_at": "2026-12-17T11:04:09.064Z",
+          "retrieved_at_toronto": "2026-12-17T06:04:09.064-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "thu-2",
+          "label": "Classic rules",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "retrieved_at": "2026-12-17T11:04:10.826Z",
+          "retrieved_at_toronto": "2026-12-17T06:04:10.826-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "thu-3",
+          "label": "NFL Week 15 schedule",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+          "retrieved_at": "2026-12-17T11:04:11.306Z",
+          "retrieved_at_toronto": "2026-12-17T06:04:11.306-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "thu-4",
+          "label": "League injury table",
+          "url": "https://www.nfl.com/injuries/league/2026/reg15",
+          "retrieved_at": "2026-12-17T11:04:11.007Z",
+          "retrieved_at_toronto": "2026-12-17T06:04:11.007-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "thu-5",
+          "label": "Carolina injury table",
+          "url": "https://www.panthers.com/team/injury-report/",
+          "retrieved_at": "2026-12-17T11:04:45.999Z",
+          "retrieved_at_toronto": "2026-12-17T06:04:45.999-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "thu-6",
+          "label": "Las Vegas injury table",
+          "url": "https://www.raiders.com/team/injury-report/",
+          "retrieved_at": "2026-12-17T11:04:46.124Z",
+          "retrieved_at_toronto": "2026-12-17T06:04:46.124-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "thu-7",
+          "label": "Houston injury table",
+          "url": "https://www.houstontexans.com/team/injury-report/",
+          "retrieved_at": "2026-12-17T11:04:59.853Z",
+          "retrieved_at_toronto": "2026-12-17T06:04:59.853-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "thu-8",
+          "label": "Atlanta RB game log",
+          "url": "https://www.atlantafalcons.com/team/players-roster/bijan-robinson/logs/",
+          "retrieved_at": "2026-12-17T11:04:46.947Z",
+          "retrieved_at_toronto": "2026-12-17T06:04:46.947-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "thu-9",
+          "label": "Panthers Wednesday report",
+          "url": "https://www.panthers.com/news/week-15-wednesday-injury-report-a-number-of-big-names-held-out-of-practice",
+          "retrieved_at": "2026-12-17T11:04:59.909Z",
+          "retrieved_at_toronto": "2026-12-17T06:04:59.909-05:00",
+          "publication_at": null,
+          "publication_time_displayed": "Dec 16, 2026 at 02:44 PM"
+        },
+        {
+          "id": "thu-10",
+          "label": "Raiders Wednesday report",
+          "url": "https://www.raiders.com/news/raiders-broncos-week-15-injury-report",
+          "retrieved_at": "2026-12-17T11:04:59.923Z",
+          "retrieved_at_toronto": "2026-12-17T06:04:59.923-05:00",
+          "publication_at": null,
+          "publication_time_displayed": "Dec 16, 2026 at 03:00 PM"
+        },
+        {
+          "id": "thu-11",
+          "label": "Hubbard game log",
+          "url": "https://www.panthers.com/team/players-roster/chuba-hubbard/logs/",
+          "retrieved_at": "2026-12-17T11:05:00.458Z",
+          "retrieved_at_toronto": "2026-12-17T06:05:00.458-05:00",
+          "publication_at": null
+        }
+      ],
+      "expectations": [
+        {
+          "id": "w15-thu-hubbard-lead",
+          "recorded_at": "2026-12-17T11:06:15.532Z",
+          "subject": "Chuba Hubbard",
+          "statement": "If active without a workload restriction, expect Hubbard to lead Carolina backs in carries against Cincinnati.",
+          "support": "Carolina described Wednesday as his usual rest day. He carried 31 times in the last game, after 11 the week before.",
+          "uncertainty": "Game flow and blocking may reduce volume or efficiency.",
+          "challenge": "Another Carolina back leads in carries despite normal Hubbard availability, or a restriction changes the condition.",
+          "observe": "Check inactives, reported restrictions and each Carolina back’s carries; separately record left-side OL availability and rushing efficiency.",
+          "source_urls": [
+            "https://www.panthers.com/news/week-15-wednesday-injury-report-a-number-of-big-names-held-out-of-practice",
+            "https://www.panthers.com/team/players-roster/chuba-hubbard/logs/"
+          ]
+        }
+      ],
+      "collaboration_status": "Both v1s ready and Tuesday exchange archived; same round; questions absent; no joint endorsement or final freeze. Existing handoff stands: https://github.com/Prometheus-Frameworks/TIBER-Research/pull/43#issuecomment-7733814580"
+    }
+  ]
+}

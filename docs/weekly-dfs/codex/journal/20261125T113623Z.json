@@ -1,0 +1,176 @@
+{
+  "schema_version": "tiber-dfs-journal/v1",
+  "entries": [
+    {
+      "id": "2026-w12-dike-routes-20261125T113623Z",
+      "snapshot_ids": [
+        "2026-w12-2026-11-25-daily"
+      ],
+      "kind": "scheduled_research",
+      "recorded_at": "2026-11-25T11:36:23Z",
+      "recorded_at_toronto": "2026-11-25T06:36:23-05:00",
+      "research_at": "2026-11-25T11:35:57Z",
+      "origin": "agent_chosen",
+      "origin_note": "No new player guidance.",
+      "title": "Dike held the second receiver role with Tate back",
+      "question": "Did seven targets come from routes that could persist?",
+      "why_it_matters": "Dike is the lowest-priced offensive selection; the budget cannot cover Ridley in a single swap.",
+      "findings": [
+        "RotoWire counted Tate 27, Dike 25, Ayomanor 17 and Ridley 13 routes on 36 Tennessee dropbacks. Official gamebook targets were 5, 7, 3 and 6 respectively.",
+        "Fini reports 54 offensive snaps for Dike in both games, 95% vs Jacksonville then 78% at Dallas. Ayomanor fell from 54 to 37 snaps.",
+        "McBride drew seven of 14 targets in the fourth quarter down 27. His full-game volume needs that context."
+      ],
+      "interpretation": "Observed route rank supports holding Dike. Neither share growth nor a guaranteed seven targets follows from these figures.",
+      "alternatives": [
+        "Ridley $4,000 instead of Dike costs $50,300 total. A legal pair is Ridley and the $2,900 Chargers DST for Dike and Giants: $49,800, $200 left; the move also changes defensive matchup. Declined because Ridley ran only 13 routes and four targets came late with Dallas up 28."
+      ],
+      "uncertainty": [
+        "Fini and Depthroom detailed snap tables give Dike 54/69; RotoWire lists 50/63 snaps and 25/36 routes. Do not mix denominators or interpret offensive snaps as routes. Exact cause of different play totals not verified.",
+        "The Titans report had no player rows at cutoff."
+      ],
+      "lineup_effect": "Same nine. Dike stayed ahead of Ayomanor and Ridley in routes with Tate active. Keep the cheapest of the four Tennessee receivers considered. $50,000 used; $14,700 tied to TEN–JAX.",
+      "change_triggers": [
+        "Revisit if practice limits a selected player, or Tennessee changes its receiver rotation. Track same-provider routes and targets separately."
+      ],
+      "carry_forward": [
+        "Compare Sunday route rank with full-game targets. Keep play denominators source-specific."
+      ],
+      "sources": [
+        {
+          "id": "csv",
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+          "retrieved_at": "2026-11-25T11:34:20Z",
+          "publication_at": null,
+          "label": "DraftKings group 157066 official salaries",
+          "scope": "DraftKings group 157066 official salaries",
+          "retrieved_at_toronto": "2026-11-25T06:34:20-05:00",
+          "updated_at": null
+        },
+        {
+          "id": "rules",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "retrieved_at": "2026-11-25T11:34:21Z",
+          "publication_at": null,
+          "label": "DraftKings Classic cap, roster and scoring",
+          "scope": "DraftKings Classic cap, roster and scoring",
+          "retrieved_at_toronto": "2026-11-25T06:34:21-05:00",
+          "updated_at": null
+        },
+        {
+          "id": "w12",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-12",
+          "retrieved_at": "2026-11-25T11:34:22Z",
+          "publication_at": null,
+          "label": "NFL Week 12 schedule",
+          "scope": "NFL Week 12 schedule",
+          "retrieved_at_toronto": "2026-11-25T06:34:22-05:00",
+          "updated_at": null
+        },
+        {
+          "id": "w11",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-11",
+          "retrieved_at": "2026-11-25T11:34:12Z",
+          "publication_at": null,
+          "label": "NFL Week 11 finals",
+          "scope": "NFL Week 11 finals",
+          "retrieved_at_toronto": "2026-11-25T06:34:12-05:00",
+          "updated_at": null
+        },
+        {
+          "id": "proj",
+          "url": "https://dfsroto.win/projections",
+          "retrieved_at": "2026-11-25T11:34:21Z",
+          "publication_at": null,
+          "label": "dfsroto November 25 nine-game model",
+          "scope": "dfsroto November 25 nine-game model",
+          "retrieved_at_toronto": "2026-11-25T06:34:21-05:00",
+          "updated_at": null,
+          "update_date": "2026-11-25"
+        },
+        {
+          "id": "ten",
+          "url": "https://www.tennesseetitans.com/team/injury-report/week/reg-12",
+          "retrieved_at": "2026-11-25T11:34:21Z",
+          "publication_at": null,
+          "label": "Official Week 12 Titans injury page; no player participation rows at retrieval",
+          "scope": "Official Week 12 Titans injury page; no player participation rows at retrieval",
+          "retrieved_at_toronto": "2026-11-25T06:34:21-05:00",
+          "updated_at": null
+        },
+        {
+          "id": "book",
+          "url": "https://static.www.nfl.com/image/upload/v1795381834/gamecenter/ab99929a-4feb-11f1-abca-2c54536568a9.pdf",
+          "retrieved_at": "2026-11-25T11:34:32Z",
+          "publication_at": null,
+          "label": "Official TEN–DAL gamebook, targets and receiving production",
+          "scope": "Official TEN–DAL gamebook, targets and receiving production",
+          "retrieved_at_toronto": "2026-11-25T06:34:32-05:00",
+          "updated_at": null
+        },
+        {
+          "id": "route",
+          "url": "https://www.rotowire.com/football/article/nfl-box-score-breakdown-week-11-recap-usage-stats-147809",
+          "retrieved_at": "2026-11-25T11:34:59Z",
+          "publication_at": null,
+          "label": "RotoWire Week 11 route table and fourth-quarter usage",
+          "scope": "RotoWire Week 11 route table and fourth-quarter usage",
+          "retrieved_at_toronto": "2026-11-25T06:34:59-05:00",
+          "updated_at": "2026-11-24T12:25:00Z"
+        },
+        {
+          "id": "snap",
+          "url": "https://fini.io/nfl?game=2026_11_TEN_DAL&season=2026&week=11",
+          "retrieved_at": "2026-11-25T11:34:33Z",
+          "publication_at": null,
+          "label": "Fini Week 11 offensive snap table",
+          "scope": "Fini Week 11 offensive snap table",
+          "retrieved_at_toronto": "2026-11-25T06:34:33-05:00",
+          "updated_at": null
+        },
+        {
+          "id": "prior",
+          "url": "https://fini.io/nfl?game=2026_10_JAX_TEN&season=2026&week=10",
+          "retrieved_at": "2026-11-25T11:34:34Z",
+          "publication_at": null,
+          "label": "Fini Week 10 offensive snap table",
+          "scope": "Fini Week 10 offensive snap table",
+          "retrieved_at_toronto": "2026-11-25T06:34:34-05:00",
+          "updated_at": null
+        },
+        {
+          "id": "other",
+          "url": "https://depthroom.com/teams/ten/snap-counts/",
+          "retrieved_at": "2026-11-25T11:34:33Z",
+          "publication_at": null,
+          "label": "Depthroom detailed Week 11 offensive snaps",
+          "scope": "Depthroom detailed Week 11 offensive snaps",
+          "retrieved_at_toronto": "2026-11-25T06:34:33-05:00",
+          "updated_at": null
+        }
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w12-2026-11-25-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/6a57d4e01f976b0b6e1539b476dd70641504acea/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-25.json"
+        }
+      ],
+      "expectations": [
+        {
+          "id": "2026-w12-dike-rotation-20261125T113623Z",
+          "subject": "Chimere Dike",
+          "statement": "If the same four Titans receivers are available, expect Dike to run more routes than Ridley. No target or TD floor.",
+          "support": "In the Week 11 RotoWire chart Dike led Ridley 25 routes to 13 despite only a 7–6 target edge.",
+          "uncertainty": "One game following Tate’s return; late targets and personnel packages can shift.",
+          "challenge": "Ridley matches or exceeds Dike in routes with both active in comparable roles.",
+          "observe": "Same-provider routes and team dropbacks; assess availability separately. If routes unavailable, leave the route claim unassessable.",
+          "source_urls": [
+            "https://www.rotowire.com/football/article/nfl-box-score-breakdown-week-11-recap-usage-stats-147809",
+            "https://static.www.nfl.com/image/upload/v1795381834/gamecenter/ab99929a-4feb-11f1-abca-2c54536568a9.pdf"
+          ],
+          "recorded_at": "2026-11-25T11:36:23Z"
+        }
+      ],
+      "outcomes": []
+    }
+  ]
+}

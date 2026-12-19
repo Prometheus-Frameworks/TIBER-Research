@@ -1,0 +1,63 @@
+{
+  "cycle": "2026-W12-DK-main-157066",
+  "round": 1,
+  "recorded_at": "2026-11-23T11:46:10Z",
+  "recorded_at_toronto": "2026-11-23T06:46:10-05:00",
+  "scope": "Shared neutral inputs; no author picks. Export retrieved as public CSV text.",
+  "slate_date": "2026-11-29",
+  "earliest_kickoff": "2026-11-29T18:00:00Z",
+  "freeze_before": "2026-11-29T17:30:00Z",
+  "slate_games": [
+    "SEA@SF 11/29/2026 04:25PM ET",
+    "NO@CIN 11/29/2026 01:00PM ET",
+    "ATL@MIN 11/29/2026 01:00PM ET",
+    "NYG@IND 11/29/2026 01:00PM ET",
+    "TEN@JAX 11/29/2026 01:00PM ET",
+    "BAL@HOU 11/29/2026 01:00PM ET",
+    "WAS@ARI 11/29/2026 04:25PM ET",
+    "NYJ@MIA 11/29/2026 01:00PM ET",
+    "NE@LAC 11/29/2026 04:05PM ET"
+  ],
+  "rules": "DraftKings Classic $50,000; QB/RB/RB/WR/WR/WR/TE/FLEX (RB,WR,TE)/DST; at least two games.",
+  "official_salary_rows": 472,
+  "salary_file": "2026/week-12/daily/2026-11-23-draftkings-157066.csv",
+  "sources": [
+    {
+      "id": "dklist",
+      "label": "DraftKings NFL lobby",
+      "url": "https://www.draftkings.com/lobby/getcontests?sport=NFL",
+      "retrieved_at": "2026-11-23T11:42:34Z",
+      "retrieved_at_toronto": "2026-11-23T06:42:34-05:00",
+      "publication_at": null,
+      "scope": "Featured nine-game Classic, draft group 157066, contest type 21."
+    },
+    {
+      "id": "salaries",
+      "label": "Official DraftKings CSV",
+      "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+      "retrieved_at": "2026-11-23T11:42:53Z",
+      "retrieved_at_toronto": "2026-11-23T06:42:53-05:00",
+      "publication_at": null,
+      "scope": "All 472 unique IDs and nine game labels in the downloaded text."
+    },
+    {
+      "id": "wk12",
+      "label": "NFL schedule",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-12",
+      "retrieved_at": "2026-11-23T11:42:12Z",
+      "retrieved_at_toronto": "2026-11-23T06:42:12-05:00",
+      "publication_at": null,
+      "scope": "Cross-check Sunday windows; Wednesday, Thanksgiving, Friday, SNF and MNF excluded."
+    },
+    {
+      "id": "dk",
+      "label": "DraftKings NFL Classic",
+      "url": "https://www.draftkings.com/help/rules/nfl/classic",
+      "retrieved_at": "2026-11-23T11:42:11Z",
+      "retrieved_at_toronto": "2026-11-23T06:42:11-05:00",
+      "publication_at": null,
+      "scope": "Slots, cap and scoring including bonuses and DST."
+    }
+  ],
+  "lesson": "Separate usage from points; record uncertainty where a receiver role has changed. No Week 12 author selections in this packet."
+}

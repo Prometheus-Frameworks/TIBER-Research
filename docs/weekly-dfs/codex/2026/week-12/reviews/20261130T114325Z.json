@@ -1,0 +1,647 @@
+{
+  "recorded_at": "2026-11-30T11:43:25.566Z",
+  "recorded_at_toronto": "2026-11-30T06:43:25-05:00",
+  "season": 2026,
+  "week": 12,
+  "scoring_status": "provisional",
+  "stat_correction_status": "Sunday games final; not a platform settlement. Append a correction if underlying stats change.",
+  "scope": "All seven dated daily records, freeze and separately archived author/collaboration candidates. No earlier complete unscored slate found in full feed.",
+  "method": "Plain Text NFL published DK Classic box/play calculations. Match actual player/team to original selection; no generic fantasy points. Offense: pass yards .04, rush/rec .1, PPR, passing TD 4/other TD 6, 300 pass or 100 rush or receive bonus +3 independently, INT/FL −1, two-point +2. NYG DST 1 INT (+2), punt-return TD (+6), 30 PA (−1), 0 sacks = 7. LAC DST two sacks (+2), INT (+2), 35 PA (−4) = 0. Burrow one passing/one rushing TD. Inactives are zero only with verification.",
+  "source_updated": "2026-11-30T11:39:26Z",
+  "sources": [
+    {
+      "id": "s3",
+      "url": "https://www.draftkings.com/help/rules/nfl/classic",
+      "label": "Classic scoring/slots",
+      "scope": "Classic scoring/slots",
+      "retrieved_at": "2026-11-30T11:39:27.367Z",
+      "retrieved_at_toronto": "2026-11-30T06:39:27-05:00",
+      "retrieval_window": null,
+      "publication_at": null
+    },
+    {
+      "id": "s5",
+      "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=12",
+      "label": "Completed Sunday games and DK-format scoring",
+      "scope": "Completed Sunday games and DK-format scoring",
+      "retrieved_at": "2026-11-30T11:39:28.202Z",
+      "retrieved_at_toronto": "2026-11-30T06:39:28-05:00",
+      "retrieval_window": null,
+      "publication_at": null
+    },
+    {
+      "id": "s6",
+      "url": "https://fantasydata.com/nfl/boxscore/19629-tennessee-titans-vs-jacksonville-jaguars-week-12-2026",
+      "label": "Week 12 opportunity evidence",
+      "scope": "Week 12 opportunity evidence",
+      "retrieved_at": null,
+      "retrieved_at_toronto": null,
+      "retrieval_window": [
+        "2026-11-30T11:39:28.202Z",
+        "2026-11-30T11:41:50.047Z"
+      ],
+      "publication_at": null
+    },
+    {
+      "id": "s9",
+      "url": "https://static.www.nfl.com/image/upload/v1795986707/gamecenter/abbf3917-4feb-11f1-abca-2c54536568a9.pdf",
+      "label": "Week 12 opportunity evidence",
+      "scope": "Week 12 opportunity evidence",
+      "retrieved_at": null,
+      "retrieved_at_toronto": null,
+      "retrieval_window": [
+        "2026-11-30T11:39:28.202Z",
+        "2026-11-30T11:41:50.047Z"
+      ],
+      "publication_at": null
+    },
+    {
+      "id": "w12-0",
+      "url": "https://static.www.nfl.com/image/upload/v1795987787/gamecenter/abdfc3c2-4feb-11f1-abca-2c54536568a9.pdf",
+      "label": "Week 12 role/availability and game completion",
+      "scope": "postgame evidence",
+      "retrieved_at": null,
+      "retrieval_window": [
+        "2026-11-30T11:39:26.787Z",
+        "2026-11-30T11:43:25.566Z"
+      ],
+      "publication_at": null
+    },
+    {
+      "id": "w12-1",
+      "url": "https://www.jaguars.com/news/in-and-out-2026-week-12-hainsey-active-washington-and-tuten-inactive-for-titans-vs-jaguars",
+      "label": "Week 12 role/availability and game completion",
+      "scope": "postgame evidence",
+      "retrieved_at": null,
+      "retrieval_window": [
+        "2026-11-30T11:39:26.787Z",
+        "2026-11-30T11:43:25.566Z"
+      ],
+      "publication_at": "2026-11-29T16:30:00Z"
+    },
+    {
+      "id": "w12-2",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-12",
+      "label": "Week 12 role/availability and game completion",
+      "scope": "postgame evidence",
+      "retrieved_at": null,
+      "retrieval_window": [
+        "2026-11-30T11:39:26.787Z",
+        "2026-11-30T11:43:25.566Z"
+      ],
+      "publication_at": null
+    }
+  ],
+  "actuals": {
+    "Jacoby Brissett": {
+      "points": 14.44,
+      "pass": "251",
+      "rush": "4",
+      "rec": "0",
+      "yards": "0",
+      "all_off_TD": "1",
+      "interceptions": "0",
+      "lost_fumbles": "0",
+      "two_point": "0",
+      "returns": "0",
+      "DST": "—"
+    },
+    "Tony Pollard": {
+      "points": 14.2,
+      "pass": "0",
+      "rush": "75",
+      "rec": "5",
+      "yards": "17",
+      "all_off_TD": "0",
+      "interceptions": "0",
+      "lost_fumbles": "0",
+      "two_point": "0",
+      "returns": "0",
+      "DST": "—"
+    },
+    "Cam Skattebo": {
+      "points": 7.3,
+      "pass": "0",
+      "rush": "53",
+      "rec": "1",
+      "yards": "10",
+      "all_off_TD": "0",
+      "interceptions": "0",
+      "lost_fumbles": "0",
+      "two_point": "0",
+      "returns": "0",
+      "DST": "—"
+    },
+    "Zay Flowers": {
+      "points": 25,
+      "pass": "0",
+      "rush": "0",
+      "rec": "5",
+      "yards": "110",
+      "all_off_TD": "1",
+      "interceptions": "0",
+      "lost_fumbles": "0",
+      "two_point": "0",
+      "returns": "0",
+      "DST": "—"
+    },
+    "Chris Olave": {
+      "points": 22.9,
+      "pass": "0",
+      "rush": "0",
+      "rec": "7",
+      "yards": "129",
+      "all_off_TD": "0",
+      "interceptions": "0",
+      "lost_fumbles": "0",
+      "two_point": "0",
+      "returns": "0",
+      "DST": "—"
+    },
+    "Jakobi Meyers": {
+      "points": 12,
+      "pass": "0",
+      "rush": "0",
+      "rec": "6",
+      "yards": "60",
+      "all_off_TD": "0",
+      "interceptions": "0",
+      "lost_fumbles": "0",
+      "two_point": "0",
+      "returns": "0",
+      "DST": "—"
+    },
+    "Trey McBride": {
+      "points": 18.7,
+      "pass": "0",
+      "rush": "0",
+      "rec": "6",
+      "yards": "67",
+      "all_off_TD": "1",
+      "interceptions": "0",
+      "lost_fumbles": "0",
+      "two_point": "0",
+      "returns": "0",
+      "DST": "—"
+    },
+    "Chimere Dike": {
+      "points": 8.9,
+      "pass": "0",
+      "rush": "2",
+      "rec": "6",
+      "yards": "27",
+      "all_off_TD": "0",
+      "interceptions": "0",
+      "lost_fumbles": "0",
+      "two_point": "0",
+      "returns": "0",
+      "DST": "—"
+    },
+    "Giants": {
+      "points": 7,
+      "pass": "—",
+      "rush": "—",
+      "rec": "—",
+      "yards": "—",
+      "all_off_TD": "—",
+      "interceptions": "—",
+      "lost_fumbles": "—",
+      "two_point": "—",
+      "returns": "—",
+      "DST": "0 SK · 1 INT · 0 FR · 1 TD · 0 SFT · 0 BLK · 0 2PT · 30 PA"
+    },
+    "Joe Burrow": {
+      "points": 19.14,
+      "pass": "141",
+      "rush": "35",
+      "rec": "0",
+      "yards": "0",
+      "all_off_TD": "2",
+      "interceptions": "0",
+      "lost_fumbles": "0",
+      "two_point": "0",
+      "returns": "0",
+      "DST": "—"
+    },
+    "Breece Hall": {
+      "points": 2.3,
+      "pass": "0",
+      "rush": "23",
+      "rec": "0",
+      "yards": "0",
+      "all_off_TD": "0",
+      "interceptions": "0",
+      "lost_fumbles": "0",
+      "two_point": "0",
+      "returns": "0",
+      "DST": "—"
+    },
+    "Mike Gesicki": {
+      "points": 2.1,
+      "pass": "0",
+      "rush": "0",
+      "rec": "1",
+      "yards": "11",
+      "all_off_TD": "0",
+      "interceptions": "0",
+      "lost_fumbles": "0",
+      "two_point": "0",
+      "returns": "0",
+      "DST": "—"
+    },
+    "Chase Brown": {
+      "points": 4,
+      "pass": "0",
+      "rush": "27",
+      "rec": "1",
+      "yards": "3",
+      "all_off_TD": "0",
+      "interceptions": "0",
+      "lost_fumbles": "0",
+      "two_point": "0",
+      "returns": "0",
+      "DST": "—"
+    },
+    "Tee Higgins": {
+      "points": 0,
+      "reason": "Confirmed inactive"
+    },
+    "Parker Washington": {
+      "points": 0,
+      "reason": "Confirmed inactive"
+    },
+    "Tank Dell": {
+      "points": 10.4,
+      "pass": "0",
+      "rush": "0",
+      "rec": "4",
+      "yards": "64",
+      "all_off_TD": "0",
+      "interceptions": "0",
+      "lost_fumbles": "0",
+      "two_point": "0",
+      "returns": "0",
+      "DST": "—"
+    },
+    "T.J. Hockenson": {
+      "points": 18.3,
+      "pass": "0",
+      "rush": "0",
+      "rec": "5",
+      "yards": "73",
+      "all_off_TD": "1",
+      "interceptions": "0",
+      "lost_fumbles": "0",
+      "two_point": "0",
+      "returns": "0",
+      "DST": "—"
+    },
+    "Chargers": {
+      "points": 0,
+      "pass": "—",
+      "rush": "—",
+      "rec": "—",
+      "yards": "—",
+      "all_off_TD": "—",
+      "interceptions": "—",
+      "lost_fumbles": "—",
+      "two_point": "—",
+      "returns": "—",
+      "DST": "2 SK · 1 INT · 0 FR · 0 TD · 0 SFT · 0 BLK · 0 2PT · 35 PA"
+    }
+  },
+  "comparisons": [
+    {
+      "id": "2026-w12-2026-11-23-codex-v1",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a55d419cb8dd6e2d36f5bcaaa48e440f8a53503e/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-23.md",
+      "picks": [
+        "Jacoby Brissett",
+        "Tony Pollard",
+        "Cam Skattebo",
+        "Zay Flowers",
+        "Chris Olave",
+        "Jakobi Meyers",
+        "Trey McBride",
+        "Chimere Dike",
+        "Giants"
+      ],
+      "original_projection": 88.8,
+      "total": 130.44
+    },
+    {
+      "id": "2026-w12-2026-11-24-daily",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/5e3741d266e5d5bc4bbcbeb9e1a255fdc69521d3/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-24.md",
+      "picks": [
+        "Jacoby Brissett",
+        "Tony Pollard",
+        "Cam Skattebo",
+        "Zay Flowers",
+        "Chris Olave",
+        "Jakobi Meyers",
+        "Trey McBride",
+        "Chimere Dike",
+        "Giants"
+      ],
+      "original_projection": 88.8,
+      "total": 130.44
+    },
+    {
+      "id": "2026-w12-2026-11-25-daily",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/6a57d4e01f976b0b6e1539b476dd70641504acea/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-25.md",
+      "picks": [
+        "Jacoby Brissett",
+        "Tony Pollard",
+        "Cam Skattebo",
+        "Zay Flowers",
+        "Chris Olave",
+        "Jakobi Meyers",
+        "Trey McBride",
+        "Chimere Dike",
+        "Giants"
+      ],
+      "original_projection": 89.8,
+      "total": 130.44
+    },
+    {
+      "id": "2026-w12-2026-11-26-daily",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/31f7d298840d163fbd9b65544aa97cbe1f24d6ca/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-26.md",
+      "picks": [
+        "Jacoby Brissett",
+        "Tony Pollard",
+        "Cam Skattebo",
+        "Zay Flowers",
+        "Chris Olave",
+        "Jakobi Meyers",
+        "Trey McBride",
+        "Chimere Dike",
+        "Giants"
+      ],
+      "original_projection": 87.9,
+      "total": 130.44
+    },
+    {
+      "id": "2026-w12-2026-11-27-daily",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/ae4e56f324fe14aa0e5104880461b81513857d00/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-27.md",
+      "picks": [
+        "Joe Burrow",
+        "Breece Hall",
+        "Cam Skattebo",
+        "Zay Flowers",
+        "Chris Olave",
+        "Jakobi Meyers",
+        "Mike Gesicki",
+        "Chimere Dike",
+        "Giants"
+      ],
+      "original_projection": 97,
+      "total": 106.64
+    },
+    {
+      "id": "2026-w12-2026-11-28-daily",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/6daf7e07bdffbac314d177a00533932b3dccb521/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-28.md",
+      "picks": [
+        "Joe Burrow",
+        "Breece Hall",
+        "Cam Skattebo",
+        "Zay Flowers",
+        "Chris Olave",
+        "Jakobi Meyers",
+        "Mike Gesicki",
+        "Chimere Dike",
+        "Giants"
+      ],
+      "original_projection": 97.4,
+      "total": 106.64
+    },
+    {
+      "id": "2026-w12-2026-11-29-daily",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/4fac23c790a4614cab0cd62d9ab65e1f693849b3/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-29.json",
+      "picks": [
+        "Joe Burrow",
+        "Breece Hall",
+        "Cam Skattebo",
+        "Zay Flowers",
+        "Chris Olave",
+        "Jakobi Meyers",
+        "Mike Gesicki",
+        "Chimere Dike",
+        "Giants"
+      ],
+      "original_projection": 96.6,
+      "total": 106.64
+    },
+    {
+      "id": "2026-w12-2026-11-29-freeze",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/79451d717e96995cd5a7dc6c8e235630f4db915d/docs/weekly-dfs/codex/2026/week-12/freeze/20261129T161358Z.json",
+      "picks": [
+        "Joe Burrow",
+        "Breece Hall",
+        "Cam Skattebo",
+        "Zay Flowers",
+        "Chris Olave",
+        "Jakobi Meyers",
+        "Mike Gesicki",
+        "Chimere Dike",
+        "Giants"
+      ],
+      "original_projection": 96.9,
+      "total": 106.64
+    },
+    {
+      "id": "claude_v1",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/d5377392d562cdc143ed8bbc2963732a5dd9b017/docs/weekly-dfs/codex/2026/week-12/collaboration/20261126T125000Z-claude-independent-lineup.json",
+      "picks": [
+        "Joe Burrow",
+        "Chase Brown",
+        "Breece Hall",
+        "Tee Higgins",
+        "Parker Washington",
+        "Tank Dell",
+        "Mike Gesicki",
+        "T.J. Hockenson",
+        "Chargers"
+      ],
+      "total": 56.24
+    },
+    {
+      "id": "codex_P1",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/5165f6a6571727b4b331bf15cb1ebb6c20b471ce/docs/weekly-dfs/codex/2026/week-12/collaboration/20261126T144551Z-neon-round1.json",
+      "picks": [
+        "Jacoby Brissett",
+        "Breece Hall",
+        "Cam Skattebo",
+        "Zay Flowers",
+        "Chris Olave",
+        "Jakobi Meyers",
+        "Trey McBride",
+        "Chimere Dike",
+        "Giants"
+      ],
+      "total": 118.54
+    },
+    {
+      "id": "claude_counterproposal",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0f9914d83be7cb392828c1a7ea1ffa26dc0311f4/docs/weekly-dfs/codex/2026/week-12/collaboration/20261126T150600Z-claude-neon-round1-response.json",
+      "picks": [
+        "Joe Burrow",
+        "Breece Hall",
+        "Cam Skattebo",
+        "Zay Flowers",
+        "Chris Olave",
+        "Jakobi Meyers",
+        "Mike Gesicki",
+        "Chimere Dike",
+        "Giants"
+      ],
+      "total": 106.64
+    },
+    {
+      "id": "shared_P2",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1eb8746cad4a5ff310d3185e977bde4ab4bb3e21/docs/weekly-dfs/codex/2026/week-12/collaboration/20261126T152657Z-p2-collaboration-ready.json",
+      "picks": [
+        "Joe Burrow",
+        "Breece Hall",
+        "Cam Skattebo",
+        "Zay Flowers",
+        "Chris Olave",
+        "Jakobi Meyers",
+        "Mike Gesicki",
+        "Chimere Dike",
+        "Giants"
+      ],
+      "total": 106.64
+    }
+  ],
+  "change_contribution": [
+    {
+      "out": "Jacoby Brissett",
+      "in": "Joe Burrow",
+      "delta": 4.7
+    },
+    {
+      "out": "Tony Pollard",
+      "in": "Breece Hall",
+      "delta": -11.9
+    },
+    {
+      "out": "Trey McBride",
+      "in": "Mike Gesicki",
+      "delta": -16.6
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "review-2026-w12-flowers-20261123T114841Z",
+      "expectation_id": "2026-w12-flowers-20261123T114841Z",
+      "expectation": "A meaningful share of Baltimore’s pass volume, conditional on the current QB context.",
+      "immutable_input": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/975d861b249d095c5829a7e1c3d5bd8ffaad49a4/docs/weekly-dfs/codex/journal/20261123T114841Z.json",
+      "opportunity_assessment": "supported",
+      "conditions_assessment": "Flowers caught five passes for 110 yards and the Ravens’ only passing TD on 27 Brissett attempts.",
+      "score_explanation": "Flowers caught five passes for 110 yards and the Ravens’ only passing TD on 27 Brissett attempts.",
+      "cutoff_judgment": "Prospective claim retained with its original conditions; no touchdown or point total establishes a route count.",
+      "status": "provisional",
+      "source_urls": [
+        "https://static.www.nfl.com/image/upload/v1795987787/gamecenter/abdfc3c2-4feb-11f1-abca-2c54536568a9.pdf"
+      ]
+    },
+    {
+      "id": "review-2026-w12-dike-20261123T114841Z",
+      "expectation_id": "2026-w12-dike-20261123T114841Z",
+      "expectation": "Enough passing work to merit the value slot while Tate is available.",
+      "immutable_input": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/975d861b249d095c5829a7e1c3d5bd8ffaad49a4/docs/weekly-dfs/codex/journal/20261123T114841Z.json",
+      "opportunity_assessment": "supported",
+      "conditions_assessment": "Dike earned eight targets with Tate also involved (nine); six catches yielded only 27 yards.",
+      "score_explanation": "Dike earned eight targets with Tate also involved (nine); six catches yielded only 27 yards.",
+      "cutoff_judgment": "Prospective claim retained with its original conditions; no touchdown or point total establishes a route count.",
+      "status": "provisional",
+      "source_urls": [
+        "https://fantasydata.com/nfl/boxscore/19629-tennessee-titans-vs-jacksonville-jaguars-week-12-2026"
+      ]
+    },
+    {
+      "id": "review-2026-w12-pollard-rushing-20261124T113734Z",
+      "expectation_id": "2026-w12-pollard-rushing-20261124T113734Z",
+      "expectation": "If available, expect Pollard to remain Tennessee’s leading RB by carries; a receiving floor is not assumed.",
+      "immutable_input": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/4f4b7ee1ce88f0751af7af0fc42360e9b297c55b/docs/weekly-dfs/codex/journal/20261124T113734Z.json",
+      "opportunity_assessment": "supported",
+      "conditions_assessment": "Pollard led Tennessee with 20 of the team's 29 carries in a loss; five receptions added 17 yards.",
+      "score_explanation": "Pollard led Tennessee with 20 of the team's 29 carries in a loss; five receptions added 17 yards.",
+      "cutoff_judgment": "Prospective claim retained with its original conditions; no touchdown or point total establishes a route count.",
+      "status": "provisional",
+      "source_urls": [
+        "https://fantasydata.com/nfl/boxscore/19629-tennessee-titans-vs-jacksonville-jaguars-week-12-2026"
+      ]
+    },
+    {
+      "id": "review-2026-w12-dike-rotation-20261125T113623Z",
+      "expectation_id": "2026-w12-dike-rotation-20261125T113623Z",
+      "expectation": "If the same four Titans receivers are available, expect Dike to run more routes than Ridley. No target or TD floor.",
+      "immutable_input": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0e131f37ed4146233db98c2c6051d28a090a1723/docs/weekly-dfs/codex/journal/20261125T113623Z.json",
+      "opportunity_assessment": "unassessable",
+      "conditions_assessment": "Eight targets do not settle whether Dike outrouted Ridley. Matched route counts missing.",
+      "score_explanation": "Eight targets do not settle whether Dike outrouted Ridley. Matched route counts missing.",
+      "cutoff_judgment": "Prospective claim retained with its original conditions; no touchdown or point total establishes a route count.",
+      "status": "unassessable",
+      "source_urls": [
+        "https://fantasydata.com/nfl/boxscore/19629-tennessee-titans-vs-jacksonville-jaguars-week-12-2026"
+      ]
+    },
+    {
+      "id": "review-2026-w12-flowers-role-20261126T111929Z",
+      "expectation_id": "2026-w12-flowers-role-20261126T111929Z",
+      "expectation": "If cleared to play without a reported workload restriction and Brissett starts, expect Flowers to run more routes than Bateman if both play.",
+      "immutable_input": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/92cc8acf79b95cc90c752268b753490db34dfd6d/docs/weekly-dfs/codex/journal/20261126T111929Z.json",
+      "opportunity_assessment": "unassessable",
+      "conditions_assessment": "Brissett started; Flowers produced. Comparable Flowers/Bateman routes not verified.",
+      "score_explanation": "Brissett started; Flowers produced. Comparable Flowers/Bateman routes not verified.",
+      "cutoff_judgment": "Prospective claim retained with its original conditions; no touchdown or point total establishes a route count.",
+      "status": "unassessable",
+      "source_urls": [
+        "https://static.www.nfl.com/image/upload/v1795987787/gamecenter/abdfc3c2-4feb-11f1-abca-2c54536568a9.pdf"
+      ]
+    },
+    {
+      "id": "review-2026-w12-meyers-routes-20261127T115320Z",
+      "expectation_id": "2026-w12-meyers-routes-20261127T115320Z",
+      "expectation": "If active without a reported restriction or in-game injury, expect Meyers to run routes on a majority of Jacksonville dropbacks.",
+      "immutable_input": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/eda3271d86b0fcb02d640990fc858f386a2678c1/docs/weekly-dfs/codex/journal/20261127T115320Z.json",
+      "opportunity_assessment": "unassessable",
+      "conditions_assessment": "Meyers played and had eight targets. His share of team dropbacks with a route is unverified.",
+      "score_explanation": "Meyers played and had eight targets. His share of team dropbacks with a route is unverified.",
+      "cutoff_judgment": "Prospective claim retained with its original conditions; no touchdown or point total establishes a route count.",
+      "status": "unassessable",
+      "source_urls": [
+        "https://fantasydata.com/nfl/boxscore/19629-tennessee-titans-vs-jacksonville-jaguars-week-12-2026"
+      ]
+    },
+    {
+      "id": "review-2026-w12-jax-route-order-20261128T114455Z",
+      "expectation_id": "2026-w12-jax-route-order-20261128T114455Z",
+      "expectation": "With Washington out and both playing unrestricted, expect Meyers to run more routes than Cameron.",
+      "immutable_input": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/52f673186f5af5b5c2110f6f34751db0f2785721/docs/weekly-dfs/codex/journal/20261128T114455Z.json",
+      "opportunity_assessment": "unassessable",
+      "conditions_assessment": "Washington sat. Meyers and Cameron had eight and six targets; route order remains unverified.",
+      "score_explanation": "Washington sat. Meyers and Cameron had eight and six targets; route order remains unverified.",
+      "cutoff_judgment": "Prospective claim retained with its original conditions; no touchdown or point total establishes a route count.",
+      "status": "unassessable",
+      "source_urls": [
+        "https://fantasydata.com/nfl/boxscore/19629-tennessee-titans-vs-jacksonville-jaguars-week-12-2026"
+      ]
+    },
+    {
+      "id": "review-2026-w12-gesicki-routes-20261129T161319Z",
+      "expectation_id": "2026-w12-gesicki-routes-20261129T161319Z",
+      "expectation": "If Higgins sits and Gesicki plays without in-game limitation, expect Gesicki's share of Bengals pass routes to rise versus Week 11, without assuming a touchdown.",
+      "immutable_input": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/79451d717e96995cd5a7dc6c8e235630f4db915d/docs/weekly-dfs/codex/journal/20261129T161358Z.json",
+      "opportunity_assessment": "unassessable",
+      "conditions_assessment": "Higgins sat, but Cincinnati attempted only 19 passes. Gesicki caught one of two targets for 11 yards; routes per dropback and any limitation are unverified.",
+      "score_explanation": "Higgins sat, but Cincinnati attempted only 19 passes. Gesicki caught one of two targets for 11 yards; routes per dropback and any limitation are unverified.",
+      "cutoff_judgment": "Prospective claim retained with its original conditions; no touchdown or point total establishes a route count.",
+      "status": "unassessable",
+      "source_urls": [
+        "https://static.www.nfl.com/image/upload/v1795986707/gamecenter/abbf3917-4feb-11f1-abca-2c54536568a9.pdf"
+      ]
+    }
+  ],
+  "lessons": "Hall for Pollard failed on points, and the historical concern that trailing would remove Pollard’s carries failed here. Gesicki had fewer targets than in Week 11 despite Higgins sitting; do not infer routes from that. One week cannot establish author skill."
+}
