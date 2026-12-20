@@ -1,0 +1,237 @@
+{
+  "schema_version": "tiber-dfs-journal/v1",
+  "entries": [
+    {
+      "id": "2026-w15-sun-carolina-blocking",
+      "kind": "scheduled_research",
+      "recorded_at": "2026-12-20T11:41:49.367Z",
+      "recorded_at_toronto": "2026-12-20T06:41:49.367-05:00",
+      "research_at": "2026-12-20T11:41:13.117Z",
+      "origin": "agent_chosen",
+      "origin_note": "Agent-chosen check of Saturday’s Houston/Carolina questions and a priced Bijan pivot. Both starting drafts and Claude P-1/P-2 previously exposed; no new operator picks.",
+      "snapshot_ids": [
+        "2026-w15-2026-12-19-daily",
+        "2026-w15-2026-12-20-daily"
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w15-2026-12-19-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/b423b69ad99d7c74fa3d90ea6ad0d40175c38d60/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-19.json"
+        },
+        {
+          "snapshot_id": "2026-w15-2026-12-20-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/72cd910c8c3796788c81f7c233f9d8b001865dab/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-20.json"
+        }
+      ],
+      "title": "Hubbard without Ekwonu: the relevant change is at guard",
+      "question": "Does Carolina’s tackle decision merit moving $8,000 off Hubbard, and is Bijan’s workload better supported?",
+      "why_it_matters": "Hubbard and Coker account for $13,400 in one offense. A change on the line could affect both.",
+      "findings": [
+        "The league and team practice grids still showed Ekwonu questionable; Carolina’s Saturday 4 p.m. release expressly ruled him out and did not activate him. Carolina previously identified Walker and Freeling as its tackles during his absence.",
+        "Hubbard had 31 rushes to Brooks’ eight last week; he had only 11 in a Week 13 loss. Lewis was limited Friday; Hubbard practiced fully.",
+        "Bijan had 15 and eight rushes in his last two games, with six and three receptions. Atlanta activated Brian Robinson Jr. on Saturday and named Andy Dalton the starter against Washington.",
+        "Ewers is Jacksonville’s announced starter. Houston claimed Barmore Wednesday; both he and Hall appear as questionable. Watt’s full practice supports the Pittsburgh alternative."
+      ],
+      "interpretation": "Ekwonu staying out removes a possible improvement, not a blocker from last week’s productive unit. Lewis’ status would be a separate change. The Bijan pivot brings another backfield uncertainty and merely shifts the two-player concentration to Atlanta.",
+      "alternatives": [
+        "Bijan Robinson ($7,700) for Hubbard: $49,400 used, $600 left; moves the second Carolina slot alongside London in Atlanta. Bijan caught six and three passes in his last two games, but ran 15 and eight times; Brian Robinson Jr. was activated Saturday. No clear upgrade in volume or concentration.",
+        "Steelers DST ($2,800) for Houston: $49,900 used, $100 left, six games. Watt finished full; Houston still faces Ewers’ first Jacksonville start. Barmore and Hall are questionable. No sack or takeaway projection."
+      ],
+      "uncertainty": [
+        "Lewis was limited Friday after two missed practices. Check game-day availability and Carolina’s starting left side before freeze.",
+        "Check Houston’s defensive front, including Hall and newly claimed Barmore. Jacksonville’s passing volume remains unknown."
+      ],
+      "lineup_effect": "Saturday and Sunday use identical nine IDs, salaries and slots across five games. Hubbard + Coker commit $13,400 to Carolina. $49,700 used, $300 left.",
+      "change_triggers": [
+        "Before cutoff, a Lewis inactive listing together with new blocking or RB rotation information would reopen Hubbard vs Bijan.",
+        "If Houston’s official active front looks materially depleted, recompare Pittsburgh; keep Schultz’s receiving opportunity separate from DST points."
+      ],
+      "carry_forward": [
+        "In review, separate Hubbard’s share of carries from team rush volume, efficiency and touchdowns. Record Lewis’ participation; do not attribute yardage to one lineman without blocking evidence.",
+        "Check Ewers’ actual dropbacks and Houston’s pressure opportunities against the existing Saturday expectation."
+      ],
+      "sources": [
+        {
+          "id": "sun-0",
+          "label": "Week 14 reported DK points",
+          "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=14",
+          "scope": "Week 14 reported DK points",
+          "retrieved_at": "2026-12-20T11:37:40.200Z",
+          "retrieved_at_toronto": "2026-12-20T06:37:40.200-05:00",
+          "publication_at": null,
+          "source_updated_at": "2026-12-20T11:37:37Z"
+        },
+        {
+          "id": "sun-1",
+          "label": "DraftKings group 157983 CSV",
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157983",
+          "scope": "DraftKings group 157983 CSV",
+          "retrieved_at": "2026-12-20T11:37:36.156Z",
+          "retrieved_at_toronto": "2026-12-20T06:37:36.156-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sun-2",
+          "label": "NFL Classic rules",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "scope": "NFL Classic rules",
+          "retrieved_at": "2026-12-20T11:37:38.806Z",
+          "retrieved_at_toronto": "2026-12-20T06:37:38.806-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sun-3",
+          "label": "NFL Week 15 schedule",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+          "scope": "NFL Week 15 schedule",
+          "retrieved_at": "2026-12-20T11:37:38.321Z",
+          "retrieved_at_toronto": "2026-12-20T06:37:38.321-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sun-4",
+          "label": "NFL injury table",
+          "url": "https://www.nfl.com/injuries/league/2026/reg15",
+          "scope": "NFL injury table",
+          "retrieved_at": "2026-12-20T11:37:39.138Z",
+          "retrieved_at_toronto": "2026-12-20T06:37:39.138-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sun-5",
+          "label": "Houston transactions",
+          "url": "https://www.houstontexans.com/team/transactions/",
+          "scope": "Houston transactions",
+          "retrieved_at": "2026-12-20T11:39:16.610Z",
+          "retrieved_at_toronto": "2026-12-20T06:39:16.610-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sun-6",
+          "label": "Carolina transactions",
+          "url": "https://www.panthers.com/team/transactions/",
+          "scope": "Carolina transactions",
+          "retrieved_at": "2026-12-20T11:39:18.276Z",
+          "retrieved_at_toronto": "2026-12-20T06:39:18.276-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sun-7",
+          "label": "Carolina practice designations",
+          "url": "https://www.panthers.com/team/injury-report/",
+          "scope": "Carolina practice designations",
+          "retrieved_at": "2026-12-20T11:39:17.987Z",
+          "retrieved_at_toronto": "2026-12-20T06:39:17.987-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sun-8",
+          "label": "Houston practice designations",
+          "url": "https://www.houstontexans.com/team/injury-report/",
+          "scope": "Houston practice designations",
+          "retrieved_at": "2026-12-20T11:39:16.996Z",
+          "retrieved_at_toronto": "2026-12-20T06:39:16.996-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sun-9",
+          "label": "Jacksonville QB announcement",
+          "url": "https://www.jaguars.com/news/jaguars-friday-ewers-super-comfortable-entering-sunday",
+          "scope": "Jacksonville QB announcement",
+          "retrieved_at": "2026-12-20T11:39:17.511Z",
+          "retrieved_at_toronto": "2026-12-20T06:39:17.511-05:00",
+          "publication_at": "2026-12-18T22:59:00Z"
+        },
+        {
+          "id": "sun-10",
+          "label": "Pittsburgh practice designations",
+          "url": "https://www.steelers.com/team/injury-report/",
+          "scope": "Pittsburgh practice designations",
+          "retrieved_at": "2026-12-20T11:39:16.328Z",
+          "retrieved_at_toronto": "2026-12-20T06:39:16.328-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sun-11",
+          "label": "Saturday Carolina roster decision",
+          "url": "https://www.panthers.com/news/panthers-place-tight-end-feleipe-franks-on-injured-reserve-bengals-week-15",
+          "scope": "Saturday Carolina roster decision",
+          "retrieved_at": "2026-12-20T11:39:35.097Z",
+          "retrieved_at_toronto": "2026-12-20T06:39:35.097-05:00",
+          "publication_at": "2026-12-19T21:00:00Z"
+        },
+        {
+          "id": "sun-12",
+          "label": "Ekwonu practice window / tackle context",
+          "url": "https://www.panthers.com/news/panthers-open-ikem-ekwonu-s-practice-window-to-return-from-pup",
+          "scope": "Ekwonu practice window / tackle context",
+          "retrieved_at": "2026-12-20T11:39:34.720Z",
+          "retrieved_at_toronto": "2026-12-20T06:39:34.720-05:00",
+          "publication_at": "2026-12-09T17:00:00Z"
+        },
+        {
+          "id": "sun-13",
+          "label": "Hubbard game log",
+          "url": "https://www.panthers.com/team/players-roster/chuba-hubbard/logs/",
+          "scope": "Hubbard game log",
+          "retrieved_at": "2026-12-20T11:39:34.869Z",
+          "retrieved_at_toronto": "2026-12-20T06:39:34.869-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sun-14",
+          "label": "Brooks game log",
+          "url": "https://www.panthers.com/team/players-roster/jonathon-brooks/logs/",
+          "scope": "Brooks game log",
+          "retrieved_at": "2026-12-20T11:39:34.956Z",
+          "retrieved_at_toronto": "2026-12-20T06:39:34.956-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sun-15",
+          "label": "Hall game log",
+          "url": "https://www.houstontexans.com/team/players-roster/logan-hall/logs/",
+          "scope": "Hall game log",
+          "retrieved_at": "2026-12-20T11:39:35.155Z",
+          "retrieved_at_toronto": "2026-12-20T06:39:35.155-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sun-16",
+          "label": "Bijan Robinson game log",
+          "url": "https://www.atlantafalcons.com/team/players-roster/bijan-robinson/logs/",
+          "scope": "Bijan Robinson game log",
+          "retrieved_at": "2026-12-20T11:39:46.406Z",
+          "retrieved_at_toronto": "2026-12-20T06:39:46.406-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sun-17",
+          "label": "Atlanta practice designations",
+          "url": "https://www.atlantafalcons.com/team/injury-report/",
+          "scope": "Atlanta practice designations",
+          "retrieved_at": "2026-12-20T11:39:46.240Z",
+          "retrieved_at_toronto": "2026-12-20T06:39:46.240-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "sun-18",
+          "label": "Saturday Atlanta roster and QB decision",
+          "url": "https://www.atlantafalcons.com/news/falcons-activate-brian-robinson-injured-reserve-daniel-jones",
+          "scope": "Saturday Atlanta roster and QB decision",
+          "retrieved_at": "2026-12-20T11:40:29.418Z",
+          "retrieved_at_toronto": "2026-12-20T06:40:29.418-05:00",
+          "publication_at": "2026-12-19T20:59:00Z"
+        }
+      ],
+      "expectations": [],
+      "collaboration_status": "Both original v1s and substantive P-1/P-2 exchange retained. No new questions or reply found in #43/#144. Grok question pass missing; Claude has not endorsed this Houston nine. No new stage receipt or freeze. Existing handoff: https://github.com/Prometheus-Frameworks/TIBER-Research/pull/43#issuecomment-7838487935",
+      "collaboration_inputs": [
+        "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/dcc40b189c6faaf008c3fcb7cd187b8dc082dc55/docs/weekly-dfs/codex/2026/week-15/collaboration/20261214T125000Z-claude-independent-lineup.json",
+        "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/67a49524f3c854dc27049a1bfcec1939f9c691c3/docs/weekly-dfs/codex/2026/week-15/collaboration/20261214T125300Z-claude-v1-ready-and-counter.json",
+        "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/5e1f634d84a6b586467df5cd93ba493168f3f00c/docs/weekly-dfs/codex/2026/week-15/collaboration/20261218T024500Z-claude-thursday-counter.json"
+      ],
+      "next_handoff": "Existing Week 15 round-one Grok question handoff remains open; no new author response or exact-nine endorsement observed. Sunday freeze remains outstanding."
+    }
+  ]
+}
