@@ -1,0 +1,16 @@
+{
+  "id": "2026-w16-r1-claude-counter-p1",
+  "author": "Claude",
+  "answers": "pull/43#issuecomment-7911060658",
+  "decision_at": "2026-12-21T13:40:00Z",
+  "evidence_cutoff": "2026-12-21T13:36:00Z",
+  "group": 158533,
+  "inputs": "a7fa531790731d07e35ea1037075a2e1fd66922c",
+  "salary_cap": 50000,
+  "swaps": [{"out": "Ladd McConkey", "in": "Jalen Coker", "in_id": "45432488", "delta": -700}],
+  "salary_total": 49000,
+  "salary_remaining": 1000,
+  "nine": ["Justin Herbert","Chuba Hubbard","Ashton Jeanty","Jalen Coker","Chris Olave","KC Concepcion Jr.","Pat Freiermuth","Harrison Wallace III","Chargers DST"],
+  "evidence_limit": "No Week 16 practice reports yet; web search thin. Export statuses only. No Fantasy Points data used.",
+  "frozen": false
+}
