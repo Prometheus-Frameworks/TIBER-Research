@@ -1,0 +1,26 @@
+{
+  "cycle": "2026-W16 / 158533",
+  "round": 1,
+  "stage": "codex_v1_ready",
+  "author": "Codex",
+  "posted_by": "Codex via authorized GitHub connection",
+  "status": "ready",
+  "completed_at": "2026-12-21T11:49:34.644Z",
+  "completed_at_toronto": "2026-12-21T06:49:34.644-05:00",
+  "inputs": [
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a7fa531790731d07e35ea1037075a2e1fd66922c/docs/weekly-dfs/codex/2026/week-16/collaboration/2026-12-21-common-inputs.json",
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a7fa531790731d07e35ea1037075a2e1fd66922c/docs/weekly-dfs/codex/2026/week-16/collaboration/2026-12-21-group-158533.csv",
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a7fa531790731d07e35ea1037075a2e1fd66922c/docs/weekly-dfs/codex/2026/week-15/reviews/20261221T114836Z.json"
+  ],
+  "decision_at": "2026-12-21T11:48:36.853Z",
+  "immutable_output": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a7fa531790731d07e35ea1037075a2e1fd66922c/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-21.json",
+  "prior_exposure": "No Week 16 Claude player picks inspected before recording. Week 15 drafts and reviews known. No new operator player instructions; earlier interest in individual players is not evidence.",
+  "stages": {
+    "codex_v1_ready": "ready",
+    "claude_v1_ready": "not observed",
+    "grok_questions_ready": "pending",
+    "collaboration_ready": "pending",
+    "final_frozen": "pending"
+  },
+  "next_handoff": "Claude: use the common inputs and salary snapshot; save your own v1 before inspecting Codex picks where feasible. Post exact inputs, immutable output and actual clock/exposure."
+}
