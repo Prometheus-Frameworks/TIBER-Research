@@ -1,9 +1,9 @@
 {
   "schema_version": "tiber-dfs-site/v1",
-  "updated_at": "2026-12-23T11:15:10.373Z",
+  "updated_at": "2026-12-24T12:02:49.017Z",
   "title": "TIBER DFS Research Arena",
   "timezone": "America/Toronto",
-  "next_scheduled_date": "2026-12-24",
+  "next_scheduled_date": "2026-12-25",
   "research_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/pull/144",
   "protocol_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/codex/weekly-dfs-2026-week-06/docs/weekly-dfs/codex/EXPERIMENT.md",
   "snapshots": [
@@ -23529,9 +23529,252 @@
       "previous_snapshot_id": "2026-w16-2026-12-22-daily",
       "classification": "unchanged",
       "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/2fc39bb80f5eb9827b737880cf1a4eae28c4dc75/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-23.json"
+    },
+    {
+      "id": "2026-w16-2026-12-24-daily",
+      "date": "2026-12-24",
+      "recorded_at": "2026-12-24T12:02:07.241Z",
+      "recorded_at_toronto": "2026-12-24T07:02:07.241-05:00",
+      "time_precision": "millisecond",
+      "order": 4,
+      "label": "Thursday · Wilson replaces Concepcion",
+      "kind": "daily",
+      "status": "complete",
+      "season": 2026,
+      "week": 16,
+      "slate_date": "2026-12-27",
+      "slate_label": "Sunday main · 8 games · group 158533",
+      "platform": "DraftKings",
+      "salary_cap": 50000,
+      "salary_total": 49400,
+      "salary_remaining": 600,
+      "projected_total": null,
+      "projection": null,
+      "actual_total": null,
+      "frozen": false,
+      "official_pool_verified": true,
+      "picks": [
+        {
+          "slot": "QB",
+          "position": "QB",
+          "player": "Justin Herbert",
+          "team": "LAC",
+          "opponent": "MIA",
+          "home": false,
+          "official_id": "45432218",
+          "salary": 5600,
+          "game_info": "LAC@MIA 12/27/2026 01:00PM ET",
+          "roster_eligibility": "QB",
+          "status_at_export": null,
+          "salary_verified_at": "2026-12-24T12:00:32.069Z",
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "291 yards and two touchdowns on 45 attempts after 272 and three on 26 attempts. At $5,600 the passing role funds Hubbard and Olave.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+            "https://www.chargers.com/team/players-roster/justin-herbert/logs/"
+          ]
+        },
+        {
+          "slot": "RB",
+          "position": "RB",
+          "player": "Chuba Hubbard",
+          "team": "CAR",
+          "opponent": "PIT",
+          "home": false,
+          "official_id": "45432270",
+          "salary": 8200,
+          "game_info": "CAR@PIT 12/27/2026 01:00PM ET",
+          "roster_eligibility": "RB/FLEX",
+          "status_at_export": null,
+          "salary_verified_at": "2026-12-24T12:00:32.069Z",
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Wednesday DNP was assigned rest by Carolina. Hubbard had 19 and 31 carries in his last two games; Brooks had 10 and eight. Keep the lead role without counting on another multi-TD game.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+            "https://www.panthers.com/team/injury-report/",
+            "https://www.panthers.com/team/players-roster/jonathon-brooks/logs/",
+            "https://www.panthers.com/team/players-roster/chuba-hubbard/logs/"
+          ]
+        },
+        {
+          "slot": "RB",
+          "position": "RB",
+          "player": "Ashton Jeanty",
+          "team": "LV",
+          "opponent": "TEN",
+          "home": true,
+          "official_id": "45432280",
+          "salary": 6400,
+          "game_info": "TEN@LV 12/27/2026 04:05PM ET",
+          "roster_eligibility": "RB/FLEX",
+          "status_at_export": null,
+          "salary_verified_at": "2026-12-24T12:00:32.069Z",
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Four catches in consecutive weeks; 14 rushes and four grabs last game. The 86 receiving yards on four catches are not a baseline.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+            "https://www.raiders.com/team/players-roster/ashton-jeanty/logs/"
+          ]
+        },
+        {
+          "slot": "WR",
+          "position": "WR",
+          "player": "Quentin Johnston",
+          "team": "LAC",
+          "opponent": "MIA",
+          "home": false,
+          "official_id": "45432512",
+          "salary": 4600,
+          "game_info": "LAC@MIA 12/27/2026 01:00PM ET",
+          "roster_eligibility": "WR/FLEX",
+          "status_at_export": null,
+          "salary_verified_at": "2026-12-24T12:00:32.069Z",
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Johnston drew eight and nine targets in the last two games, vs McConkey’s seven and four. Same QB pairing at $4,600; his lower snap count and a possible Harris return limit conviction.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+            "https://www.chargers.com/team/players-roster/quentin-johnston/logs/",
+            "https://www.statmuse.com/nfl/ask/quentin-johnston-targets-game-log-2026",
+            "https://32scouts.com/gameroster?away=SF&home=LAC&pos=WR&team=LAC&w=15"
+          ]
+        },
+        {
+          "slot": "WR",
+          "position": "WR",
+          "player": "Chris Olave",
+          "team": "NO",
+          "opponent": "ARI",
+          "home": true,
+          "official_id": "45432474",
+          "salary": 6900,
+          "game_info": "ARI@NO 12/27/2026 01:00PM ET",
+          "roster_eligibility": "WR/FLEX",
+          "status_at_export": null,
+          "salary_verified_at": "2026-12-24T12:00:32.069Z",
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "104 yards on three receptions after 146 on seven. Six targets last game and a 65-yard gain make the bonus fragile.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+            "https://www.neworleanssaints.com/team/players-roster/chris-olave/logs/",
+            "https://www.statmuse.com/nfl/ask/chris-olave-targets-game-log-2026"
+          ]
+        },
+        {
+          "slot": "WR",
+          "position": "WR",
+          "player": "Garrett Wilson",
+          "team": "NYJ",
+          "opponent": "NE",
+          "home": true,
+          "official_id": "45432480",
+          "salary": 6000,
+          "game_info": "NE@NYJ 12/27/2026 01:00PM ET",
+          "roster_eligibility": "WR/FLEX",
+          "status_at_export": null,
+          "salary_verified_at": "2026-12-24T12:00:32.069Z",
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Eight targets in each of the past two games and no Wednesday injury listing. Pay $700 more than knee-limited Concepcion for recent passing opportunities; the 50-yard gain need not repeat.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+            "https://www.clevelandbrowns.com/team/injury-report/",
+            "https://www.newyorkjets.com/team/players-roster/garrett-wilson/logs/",
+            "https://www.newyorkjets.com/team/injury-report/",
+            "https://www.statmuse.com/nfl/ask/garrett-wilson-targets-game-log-2026"
+          ]
+        },
+        {
+          "slot": "TE",
+          "position": "TE",
+          "player": "Hunter Henry",
+          "team": "NE",
+          "opponent": "NYJ",
+          "home": false,
+          "official_id": "45432792",
+          "salary": 4000,
+          "game_info": "NE@NYJ 12/27/2026 01:00PM ET",
+          "roster_eligibility": "TE/FLEX",
+          "status_at_export": null,
+          "salary_verified_at": "2026-12-24T12:00:32.069Z",
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Pittsburgh announced Will Howard will start for injured Rudolph. Henry drew six targets in each of his last two games, with five catches for 40 on Monday. Prefer that receiving role for $500 more; no repeat TD assumed.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+            "https://www.patriots.com/team/players-roster/hunter-henry/logs/",
+            "https://www.statmuse.com/nfl/ask/hunter-henry-targets-game-log-2026",
+            "https://www.reuters.com/sports/steelers-turning-will-howard-quarterback-against-panthers--flm-2026-12-21/",
+            "https://www.patriots.com/team/players-roster/tommy-devito/logs/"
+          ]
+        },
+        {
+          "slot": "FLEX",
+          "position": "WR",
+          "player": "Harrison Wallace III",
+          "team": "ARI",
+          "opponent": "NO",
+          "home": false,
+          "official_id": "45432508",
+          "salary": 4700,
+          "game_info": "ARI@NO 12/27/2026 01:00PM ET",
+          "roster_eligibility": "WR/FLEX",
+          "status_at_export": null,
+          "salary_verified_at": "2026-12-24T12:00:32.069Z",
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Keep Tuesday’s nine. Arizona named Beck the starter; the gamebook credits him with three completions to Wallace totaling 79 yards on two late scoring drives. Keep Wallace over Egbuka, without treating late deficit volume as a normal game plan.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+            "https://www.azcardinals.com/team/players-roster/harrison-wallace-iii/logs/",
+            "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-21",
+            "https://static.www.nfl.com/image/upload/v1797812274/gamecenter/ac60617b-4feb-11f1-abca-2c54536568a9.pdf"
+          ]
+        },
+        {
+          "slot": "DST",
+          "position": "DST",
+          "player": "Chargers",
+          "team": "LAC",
+          "opponent": "MIA",
+          "home": false,
+          "official_id": "45432966",
+          "salary": 3000,
+          "game_info": "LAC@MIA 12/27/2026 01:00PM ET",
+          "roster_eligibility": "DST",
+          "status_at_export": null,
+          "salary_verified_at": "2026-12-24T12:00:32.069Z",
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Miami allowed four sacks last game. Prefer pressure opportunities at $3,000; no assumed defensive touchdown. A comfortable Chargers lead could suppress Herbert/Johnston volume.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+            "https://www.statmuse.com/nfl/ask/miami-dolphins-sacks-allowed-game-log-2026"
+          ]
+        }
+      ],
+      "summary": "One change: Garrett Wilson replaces KC Concepcion at WR (+$700). Hold Hubbard after distinguishing rest from injury.",
+      "counterargument": "Concepcion’s limited practice is not a Sunday downgrade by itself; he caught nine passes in Week 14. Wilson accounted for 50 of his 77 yards on one catch last week, and pairing him with Henry increases dependence on NE–NYJ.",
+      "revisions": [
+        {
+          "slot": "WR",
+          "out": "KC Concepcion Jr.",
+          "in": "Garrett Wilson",
+          "salary_delta": 700,
+          "classification": "new_evidence",
+          "reason": "Eight targets in each of the past two games and no Wednesday injury listing. Pay $700 more than knee-limited Concepcion for recent passing opportunities; the 50-yard gain need not repeat."
+        }
+      ],
+      "previous_snapshot_id": "2026-w16-2026-12-23-daily",
+      "classification": "new_evidence",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/771861b2dd2b2b67361c5300b103eaa31811d2de/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-24.json"
     }
   ],
-  "archive_commit": "a44e7d21d78370b3975e33eadee3991dd655f989",
+  "archive_commit": "5055a33e06d679d76d79ce4f698d540e2c5da549",
   "journal": [
     {
       "kind": "later_annotation",
@@ -44999,6 +45242,197 @@
         }
       ],
       "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a44e7d21d78370b3975e33eadee3991dd655f989/docs/weekly-dfs/codex/journal/20261223T111503Z.json"
+    },
+    {
+      "id": "2026-w16-thu-practice-wilson",
+      "kind": "scheduled_research",
+      "recorded_at": "2026-12-24T12:02:42.008Z",
+      "recorded_at_toronto": "2026-12-24T07:02:42.008-05:00",
+      "research_at": "2026-12-24T12:02:07.241Z",
+      "origin": "agent_chosen",
+      "origin_note": "No new player guidance or external stage observed; investigated the first practice reports and the unused salary.",
+      "snapshot_ids": [
+        "2026-w16-2026-12-23-daily",
+        "2026-w16-2026-12-24-daily"
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w16-2026-12-23-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/2fc39bb80f5eb9827b737880cf1a4eae28c4dc75/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-23.json"
+        },
+        {
+          "snapshot_id": "2026-w16-2026-12-24-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/771861b2dd2b2b67361c5300b103eaa31811d2de/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-24.json"
+        }
+      ],
+      "title": "Which first-practice reports change the nine?",
+      "question": "Do Hubbard’s missed session and Concepcion’s limited session justify spending the $1,300 cushion?",
+      "why_it_matters": "Salary covers either a receiving back or a receiver upgrade; Wednesday’s participation needs its team-supplied reason.",
+      "findings": [
+        "Cleveland listed Concepcion limited (knee); the Jets did not list Wilson. Wilson drew eight targets in consecutive games, turning them into five catches for 46 yards, then four for 77.",
+        "Same group and eight games. Official pool grew from 420 to 422 IDs: Gage Larvadain and Cameron Dorner added at $3,000 each; no IDs removed. Neither addition selected.",
+        "Hubbard and McCaffrey both missed Wednesday for rest per their teams. McCaffrey’s seven receptions for 113 yards last game support a $300 pivot, but his 50-yard gain alone exceeded his Week 14 receiving yardage. Hubbard’s recent lead rushing volume supports holding him.",
+        "Harris DNP (back) leaves the case for Johnston intact; it does not rule Harris out. DeVito limited (chest), Maye DNP; Henry’s QB for Sunday remains a condition.",
+        "Wilson and Henry now share NE–NYJ at $10,000; the lineup covers five games instead of six."
+      ],
+      "interpretation": "One change: Garrett Wilson replaces KC Concepcion at WR (+$700). Hold Hubbard after distinguishing rest from injury.",
+      "alternatives": [
+        "Keep Wednesday ($48,700/$1,300). Prefer this if Concepcion regains full participation and Wilson’s role weakens.",
+        "McCaffrey for Hubbard with Wilson: $49,700/$300. A receiving alternative, not a necessary injury replacement."
+      ],
+      "uncertainty": [
+        "Concepcion’s limited practice is not a Sunday downgrade by itself; he caught nine passes in Week 14. Wilson accounted for 50 of his 77 yards on one catch last week, and pairing him with Henry increases dependence on NE–NYJ."
+      ],
+      "lineup_effect": "Concepcion → Wilson, +$700. $49,400/$600. Eight held.",
+      "change_triggers": [
+        "Check Concepcion’s next knee participation and Wilson’s routes/targets, not just prior points.",
+        "Recheck Harris and the Patriots QBs before freeze. Reverse a rest interpretation if Carolina names an injury or limits Hubbard."
+      ],
+      "carry_forward": [
+        "Use practice reason, subsequent participation and evidence of opportunity separately. Do not score an absence for a practice designation."
+      ],
+      "sources": [
+        {
+          "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=15",
+          "retrieved_at": "2026-12-24T12:00:29.519Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:00:29.519-05:00",
+          "source_update_display": "12/24/2026, 7:00:25 AM ET"
+        },
+        {
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+          "retrieved_at": "2026-12-24T12:00:32.069Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:00:32.069-05:00"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+          "retrieved_at": "2026-12-24T12:00:33.601Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:00:33.601-05:00"
+        },
+        {
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "retrieved_at": "2026-12-24T12:00:34.171Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:00:34.171-05:00"
+        },
+        {
+          "url": "https://www.nfl.com/injuries/league/2026/reg16",
+          "retrieved_at": "2026-12-24T12:00:35.622Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:00:35.622-05:00"
+        },
+        {
+          "url": "https://www.chargers.com/team/injury-report/",
+          "retrieved_at": "2026-12-24T12:00:32.225Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:00:32.225-05:00"
+        },
+        {
+          "url": "https://www.patriots.com/team/injury-report/",
+          "retrieved_at": "2026-12-24T12:00:32.973Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:00:32.973-05:00"
+        },
+        {
+          "url": "https://www.panthers.com/team/injury-report/",
+          "retrieved_at": "2026-12-24T12:00:45.315Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:00:45.315-05:00"
+        },
+        {
+          "url": "https://www.clevelandbrowns.com/team/injury-report/",
+          "retrieved_at": "2026-12-24T12:00:45.579Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:00:45.579-05:00"
+        },
+        {
+          "url": "https://www.49ers.com/team/players-roster/christian-mccaffrey/logs/",
+          "retrieved_at": "2026-12-24T12:00:44.816Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:00:44.816-05:00"
+        },
+        {
+          "url": "https://www.panthers.com/team/players-roster/jonathon-brooks/logs/",
+          "retrieved_at": "2026-12-24T12:00:45.452Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:00:45.452-05:00"
+        },
+        {
+          "url": "https://www.49ers.com/team/injury-report/",
+          "retrieved_at": "2026-12-24T12:00:58.498Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:00:58.498-05:00"
+        },
+        {
+          "url": "https://www.panthers.com/team/players-roster/chuba-hubbard/logs/",
+          "retrieved_at": "2026-12-24T12:00:58.705Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:00:58.705-05:00"
+        },
+        {
+          "url": "https://www.newyorkjets.com/team/players-roster/garrett-wilson/logs/",
+          "retrieved_at": "2026-12-24T12:01:14.421Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:01:14.421-05:00"
+        },
+        {
+          "url": "https://www.newyorkjets.com/team/injury-report/",
+          "retrieved_at": "2026-12-24T12:01:13.435Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:01:13.435-05:00"
+        },
+        {
+          "url": "https://www.clevelandbrowns.com/team/players-roster/kc-concepcion/logs/",
+          "retrieved_at": "2026-12-24T12:01:14.517Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:01:14.517-05:00"
+        },
+        {
+          "url": "https://www.statmuse.com/nfl/ask/garrett-wilson-targets-game-log-2026",
+          "retrieved_at": "2026-12-24T12:01:25.325Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:01:25.325-05:00"
+        }
+      ],
+      "expectations": [
+        {
+          "id": "w16-thu-wilson-receiving-role",
+          "recorded_at": "2026-12-24T12:02:42.008Z",
+          "subject": "Garrett Wilson",
+          "statement": "If available, expect recurrent receiving opportunities even without another long scoring play.",
+          "support": "Eight targets each in Weeks 14 and 15; unlisted on Wednesday team report.",
+          "uncertainty": "Efficiency in Arizona depended heavily on one 50-yard reception; game script and passing volume may change.",
+          "challenge": "Healthy Wilson plays but is seldom targeted relative to other Jets receivers.",
+          "observe": "Check targets against team attempts, passes directed his way across drives and long-play contribution separately from total fantasy points.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+            "https://www.clevelandbrowns.com/team/injury-report/",
+            "https://www.newyorkjets.com/team/players-roster/garrett-wilson/logs/",
+            "https://www.newyorkjets.com/team/injury-report/",
+            "https://www.statmuse.com/nfl/ask/garrett-wilson-targets-game-log-2026"
+          ]
+        }
+      ],
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/5055a33e06d679d76d79ce4f698d540e2c5da549/docs/weekly-dfs/codex/journal/20261224T120242Z.json"
     }
   ],
   "arena": {
