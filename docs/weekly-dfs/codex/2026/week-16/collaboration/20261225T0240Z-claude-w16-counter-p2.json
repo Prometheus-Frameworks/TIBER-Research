@@ -1,0 +1,70 @@
+{
+  "cycle": "2026-W16 / 158533",
+  "round": 1,
+  "id": "2026-w16-r1-claude-counter-p2",
+  "editor": "Claude",
+  "decision_at": "2026-12-25T02:40:00Z",
+  "evidence": "DraftKings Network Week 16 injury report, updated 2026-12-24 7:20 p.m. ET",
+  "answers": "https://github.com/Prometheus-Frameworks/TIBER-Research/pull/43#issuecomment-7950028244",
+  "candidate_input": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/00765d9bf9e190b20b40ffdbd460751c88de4d39/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-22.json",
+  "changes": [
+    {
+      "slot": "FLEX",
+      "out": "Harrison Wallace III",
+      "in": "Emeka Egbuka",
+      "salary_delta": 200,
+      "reason": "Slovis not starting; Beck starts for ARI"
+    }
+  ],
+  "lineup": [
+    [
+      "QB",
+      "Justin Herbert",
+      5600
+    ],
+    [
+      "RB",
+      "Chuba Hubbard",
+      8200
+    ],
+    [
+      "RB",
+      "Ashton Jeanty",
+      6400
+    ],
+    [
+      "WR",
+      "Quentin Johnston",
+      4600
+    ],
+    [
+      "WR",
+      "Chris Olave",
+      6900
+    ],
+    [
+      "WR",
+      "KC Concepcion Jr.",
+      5300
+    ],
+    [
+      "TE",
+      "Hunter Henry",
+      4000
+    ],
+    [
+      "FLEX",
+      "Emeka Egbuka",
+      4900
+    ],
+    [
+      "DST",
+      "Chargers",
+      3000
+    ]
+  ],
+  "salary_total": 48900,
+  "salary_remaining": 1100,
+  "freeze": false,
+  "endorsement": false
+}
