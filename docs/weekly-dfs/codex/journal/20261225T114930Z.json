@@ -1,0 +1,171 @@
+{
+  "schema_version": "tiber-dfs-journal/v1",
+  "entries": [
+    {
+      "id": "2026-w16-fri-p2-flex",
+      "kind": "scheduled_research",
+      "recorded_at": "2026-12-25T11:49:30.621Z",
+      "recorded_at_toronto": "2026-12-25T06:49:30.621-05:00",
+      "research_at": "2026-12-25T11:48:50.624Z",
+      "origin": "agent_chosen",
+      "origin_note": "Claude P-2 inspected Tuesday; Codex read P-2 after its own v1 and Thursday’s independent revision. No new operator player guidance.",
+      "snapshot_ids": [
+        "2026-w16-2026-12-24-daily",
+        "2026-w16-2026-12-25-daily"
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w16-2026-12-24-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/771861b2dd2b2b67361c5300b103eaa31811d2de/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-24.json"
+        },
+        {
+          "snapshot_id": "2026-w16-2026-12-25-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/c430593d08dda5ba0cc97a3ecc517481ba4c5758/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-25.json"
+        }
+      ],
+      "title": "Does Beck starting justify paying for Egbuka?",
+      "question": "Can Egbuka’s role and the additional game overcome Wallace’s documented opportunity?",
+      "why_it_matters": "P-2 answers an older nine; apply the swap to the correct current budget before comparing.",
+      "findings": [
+        "Week 15: Wallace drew ten total targets across both quarterbacks. Three documented receptions from Beck went for 42, 26 and 11 yards while trailing by multiple scores; this is not a Beck-only target share.",
+        "Egbuka drew six targets then three, with five catches for 39 yards then two for 21. Before the Saints game, DK Network reported 21.6% of team targets and ten red-zone targets; the longer sample argues against dismissing him on one game.",
+        "Thursday: Hubbard returned to full participation after rest; Harris missed a second practice (back); Concepcion limited again (knee); DeVito limited again (chest). Friday designations still unknown."
+      ],
+      "interpretation": "Hold Thursday’s nine at $49,400. Decline Claude’s proposed Egbuka FLEX after checking both roles; keep Wilson rather than reinstate Tuesday’s Concepcion. Claude accepted Johnston and Henry on the Tuesday input, not this exact version.",
+      "alternatives": [
+        "Egbuka for Wallace on Thursday’s Wilson nine: $49,600 / $400, six games vs five. The original P-2 with Concepcion is $48,900 / $1,100; it is a separate candidate."
+      ],
+      "uncertainty": [
+        "Wallace’s three big contributions with Beck came while chasing the Jets. Egbuka would separate FLEX from Olave’s game for $200, and his longer receiving record is stronger than his three Week 15 targets imply."
+      ],
+      "lineup_effect": "Nine held; five games, $49,400 spent. No new freeze or exact endorsement.",
+      "change_triggers": [
+        "Reconsider on verified changes to Wallace’s or Egbuka’s route role, their starting quarterbacks or availability. Friday/Sunday statuses unknown.",
+        "Recheck Harris, Concepcion and DeVito. Do not assume a DNP or a DK Q decides Sunday."
+      ],
+      "carry_forward": [
+        "Compare the preexisting Wednesday Wallace expectation with actual targets and game state. Preserve the alternative’s distinct price and opportunity."
+      ],
+      "sources": [
+        {
+          "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=15",
+          "retrieved_at": "2026-12-25T11:47:29.525Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-25T06:47:29.525-05:00",
+          "source_update_display": "12/25/2026 6:47:26 AM ET"
+        },
+        {
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+          "retrieved_at": "2026-12-25T11:47:30.708Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-25T06:47:30.708-05:00"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+          "retrieved_at": "2026-12-25T11:47:33.049Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-25T06:47:33.049-05:00"
+        },
+        {
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "retrieved_at": "2026-12-25T11:47:32.233Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-25T06:47:32.233-05:00"
+        },
+        {
+          "url": "https://www.nfl.com/injuries/league/2026/reg16",
+          "retrieved_at": "2026-12-25T11:47:33.392Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-25T06:47:33.392-05:00"
+        },
+        {
+          "url": "https://www.chargers.com/team/injury-report/",
+          "retrieved_at": "2026-12-25T11:47:31.515Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-25T06:47:31.515-05:00"
+        },
+        {
+          "url": "https://www.patriots.com/team/injury-report/",
+          "retrieved_at": "2026-12-25T11:47:31.535Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-25T06:47:31.535-05:00"
+        },
+        {
+          "url": "https://www.panthers.com/team/injury-report/",
+          "retrieved_at": "2026-12-25T11:47:32.049Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-25T06:47:32.049-05:00"
+        },
+        {
+          "url": "https://www.clevelandbrowns.com/team/injury-report/",
+          "retrieved_at": "2026-12-25T11:47:31.233Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-25T06:47:31.233-05:00"
+        },
+        {
+          "url": "https://www.buccaneers.com/team/injury-report/",
+          "retrieved_at": "2026-12-25T11:47:31.424Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-25T06:47:31.424-05:00"
+        },
+        {
+          "url": "https://www.azcardinals.com/team/injury-report/",
+          "retrieved_at": "2026-12-25T11:47:31.634Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-25T06:47:31.634-05:00"
+        },
+        {
+          "url": "https://www.statmuse.com/nfl/ask/emeka-egbuka-targets-game-log-2026",
+          "retrieved_at": "2026-12-25T11:47:32.751Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-25T06:47:32.751-05:00"
+        },
+        {
+          "url": "https://www.statmuse.com/nfl/ask/harrison-wallace-targets-game-log-2026",
+          "retrieved_at": "2026-12-25T11:47:32.597Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-25T06:47:32.597-05:00"
+        },
+        {
+          "url": "https://www.neworleanssaints.com/team/injury-report/",
+          "retrieved_at": "2026-12-25T11:47:32.507Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-25T06:47:32.507-05:00"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797812274/gamecenter/ac60617b-4feb-11f1-abca-2c54536568a9.pdf",
+          "retrieved_at": "2026-12-25T11:47:44.891Z",
+          "publication_at": null,
+          "retrieved_at_toronto": "2026-12-25T06:47:44.891-05:00"
+        },
+        {
+          "url": "https://dknetwork.draftkings.com/2026/12/20/emeka-egbuka-fantasy-football-start-or-sit-advice-for-week-15-2/",
+          "retrieved_at": "2026-12-25T11:48:07.341Z",
+          "publication_at": "2026-12-20T15:00:00+00:00",
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-25T06:48:07.341-05:00",
+          "publication_date": "2026-12-20"
+        }
+      ],
+      "expectations": [],
+      "prior_expectation_reference": {
+        "id": "w16-wed-wallace-beck-role",
+        "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a44e7d21d78370b3975e33eadee3991dd655f989/docs/weekly-dfs/codex/journal/20261223T111503Z.json"
+      }
+    }
+  ]
+}
