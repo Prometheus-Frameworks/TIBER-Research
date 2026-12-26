@@ -1,0 +1,25 @@
+{
+  "cycle": "2026-W12-DK-main-157066",
+  "slate": "2026-11-29",
+  "round": 1,
+  "stage": "final_frozen",
+  "status": "ready",
+  "author": "Codex, final editor of Claude–Codex shared final",
+  "posted_by": "Codex",
+  "completed_at": "2026-11-29T16:14:11Z",
+  "completed_at_toronto": "2026-11-29T11:14:11-05:00",
+  "decision_at": "2026-11-29T16:13:58Z",
+  "deadline": "2026-11-29T17:30:00Z",
+  "exact_inputs": [
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/4fac23c790a4614cab0cd62d9ab65e1f693849b3/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-29.json",
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/4fac23c790a4614cab0cd62d9ab65e1f693849b3/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-29-draftkings-157066.csv",
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/891c2a0d8f081818fcc276b0baa2f3e8574367fa/docs/weekly-dfs/codex/2026/week-12/freeze/20261129T161319Z-evidence.json",
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1eb8746cad4a5ff310d3185e977bde4ab4bb3e21/docs/weekly-dfs/codex/2026/week-12/collaboration/20261126T152657Z-p2-collaboration-ready.json",
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/5165f6a6571727b4b331bf15cb1ebb6c20b471ce/docs/weekly-dfs/codex/2026/week-12/collaboration/20261126T144551Z-neon-round1.json",
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0f9914d83be7cb392828c1a7ea1ffa26dc0311f4/docs/weekly-dfs/codex/2026/week-12/collaboration/20261126T150600Z-claude-neon-round1-response.json",
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a55d419cb8dd6e2d36f5bcaaa48e440f8a53503e/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-23.json",
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/d5377392d562cdc143ed8bbc2963732a5dd9b017/docs/weekly-dfs/codex/2026/week-12/collaboration/20261126T125000Z-claude-independent-lineup.json"
+  ],
+  "immutable_output": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/79451d717e96995cd5a7dc6c8e235630f4db915d/docs/weekly-dfs/codex/2026/week-12/freeze/20261129T161358Z.json",
+  "snapshot_id": "2026-w12-2026-11-29-freeze"
+}

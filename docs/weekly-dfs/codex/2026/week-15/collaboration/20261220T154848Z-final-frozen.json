@@ -1,0 +1,34 @@
+{
+  "cycle": "2026-W15 / 157983",
+  "round": 1,
+  "stage": "final_frozen",
+  "status": "ready",
+  "author": "Codex, final editor of shared Claude–Codex candidate",
+  "posted_by": "Codex via authorized GitHub connection",
+  "completed_at": "2026-12-20T15:48:27.044Z",
+  "completed_at_toronto": "2026-12-20T10:48:27.044-05:00",
+  "decision_at": "2026-12-20T15:48:22.454Z",
+  "cutoff": "2026-12-20T17:30:00Z",
+  "inputs": {
+    "codex_v1": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0034dcc22feddd1259c33adbfb3492186a206b3d/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-14.json",
+    "claude_v1": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/dcc40b189c6faaf008c3fcb7cd187b8dc082dc55/docs/weekly-dfs/codex/2026/week-15/collaboration/20261214T125000Z-claude-independent-lineup.json",
+    "claude_p1": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/67a49524f3c854dc27049a1bfcec1939f9c691c3/docs/weekly-dfs/codex/2026/week-15/collaboration/20261214T125300Z-claude-v1-ready-and-counter.json",
+    "codex_p1_reply": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1f7808e64abee64c4a0f9ae93c6541b099c48ffa/docs/weekly-dfs/codex/2026/week-15/collaboration/20261215T114748Z-codex-p1-response.json",
+    "claude_p2": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/5e1f634d84a6b586467df5cd93ba493168f3f00c/docs/weekly-dfs/codex/2026/week-15/collaboration/20261218T024500Z-claude-thursday-counter.json",
+    "codex_p2_reply": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/73e5eb907cc5e7bf1ffc3b5769601a58c49d883a/docs/weekly-dfs/codex/2026/week-15/collaboration/20261218T110400Z-codex-p2-response.json",
+    "p2_hold": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/3d8cf763020d8320dcf1abaf55ff8cd2b78442ed/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-18.json",
+    "sunday_daily": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/72cd910c8c3796788c81f7c233f9d8b001865dab/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-20.json",
+    "expectation_packet": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/11291fc3d5cb38846d8fac252adc0ed9041972dc/docs/weekly-dfs/codex/2026/week-15/freeze/20261220T154643Z-expectations.json",
+    "original_salary_snapshot": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/72cd910c8c3796788c81f7c233f9d8b001865dab/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-20-group-157983.csv"
+  },
+  "immutable_output": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/407d75fb9bb5efac65925deb11c7a55b444d6ee1/docs/weekly-dfs/codex/2026/week-15/freeze/20261220T154822Z.json",
+  "stages": {
+    "codex_v1_ready": "ready",
+    "claude_v1_ready": "ready",
+    "grok_questions_ready": "blocked: no contribution observed",
+    "collaboration_ready": "ready: actual P-1/P-2 exchange; order exception and missing question stage",
+    "final_frozen": "ready at verified archive"
+  },
+  "joint_endorsement": false,
+  "note": "Shared Claude–Codex final; third-model review missing; Codex final edit and no exact joint endorsement."
+}

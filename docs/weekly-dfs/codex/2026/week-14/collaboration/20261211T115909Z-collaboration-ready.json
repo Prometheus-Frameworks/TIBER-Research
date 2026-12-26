@@ -1,0 +1,32 @@
+{
+  "cycle": "2026-W14 / 157848",
+  "round": 1,
+  "stage": "collaboration_ready",
+  "status": "ready",
+  "author": "Codex (final editor), following Claude P-1",
+  "posted_by": "Codex",
+  "completed_at": "2026-12-11T11:58:38.852Z",
+  "completed_at_toronto": "2026-12-11T06:58:38.852-05:00",
+  "inputs": {
+    "codex": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/92a88db38ea9d432c13ecd67214106a657a2e1c4/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-07.json",
+    "claude": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/f9cf41c584291b33c48fe8e8cf9a0d28bf961e72/docs/weekly-dfs/codex/2026/week-14/collaboration/20261207T223000Z-claude-independent-lineup.json",
+    "neon": "https://github.com/Prometheus-Frameworks/TIBER-Research/pull/43#issuecomment-7504509529",
+    "tuesday": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/4c1b3de92993f9517ac285426d233feb45511bf9/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-08.json",
+    "handoff": "https://github.com/Prometheus-Frameworks/TIBER-Research/pull/43#issuecomment-7515738189",
+    "claude_p1": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/26d69aed7da6647359a42b4a172b7aa620aa7555/docs/weekly-dfs/codex/2026/week-14/collaboration/20261211T023324Z-claude-codex-handoff-response.json",
+    "baseline": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/92dc9efe63723fbbf469c2f2a4db54c5c324da54/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-10.json",
+    "claude_reply": "https://github.com/Prometheus-Frameworks/TIBER-Research/pull/43#issuecomment-7607774508"
+  },
+  "output": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/92ca640cf05ada758ddcec99ec4b173bb02094fa/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-11.json",
+  "decision": "Accept P-1: Hubbard replaces Pollard (+$500) and Allen replaces Downs (−$100), using the remaining $400. Shared pregame candidate; no freeze.",
+  "conditional_only": "Friday Evans nonparticipation, doubtful/out status, or a team-reported limitation reopens Evans vs Downs. Claude’s contingent P-1E would cost $48,600, with $1,400 left. It is not selected.",
+  "unresolved": "Three 49ers cost $18,100 and share one passing offense; a returning Samuel can take routes from either receiver. Allen’s last game was much stronger than his previous two. Pollard and Downs would preserve seven-game coverage instead of five.",
+  "stages": {
+    "codex_v1_ready": "ready",
+    "claude_v1_ready": "ready",
+    "third_model_questions_ready": "ready (Neon)",
+    "collaboration_ready": "ready",
+    "final_frozen": "pending"
+  },
+  "next": "Review official Friday and Sunday availability before the deadline. No new independent drafts or Neon round requested."
+}

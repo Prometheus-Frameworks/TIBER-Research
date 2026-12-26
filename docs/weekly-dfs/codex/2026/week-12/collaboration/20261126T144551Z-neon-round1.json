@@ -1,0 +1,124 @@
+{
+  "cycle": "2026-W12-DK-main-157066",
+  "stage": "third_model_questions_ready",
+  "legacy_stage_slot": "grok_questions_ready",
+  "round": 1,
+  "status": "ready",
+  "actual_author": "Neon",
+  "model_runtime": null,
+  "posted_by": "Codex recording operator relay; not a direct Neon GitHub post",
+  "operator_decision": "Neon substitutes for Grok for Week 12. No Grok contribution this round.",
+  "author_completion_time": null,
+  "recorded_at": "2026-11-26T14:45:51Z",
+  "recorded_at_toronto": "2026-11-26T09:45:51-05:00",
+  "exact_inputs": [
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a55d419cb8dd6e2d36f5bcaaa48e440f8a53503e/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-23.json",
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/d5377392d562cdc143ed8bbc2963732a5dd9b017/docs/weekly-dfs/codex/2026/week-12/collaboration/20261126T125000Z-claude-independent-lineup.json"
+  ],
+  "previous_handoff": "https://github.com/Prometheus-Frameworks/TIBER-Research/pull/43#issuecomment-7194094562",
+  "neon_relay_file": "docs/weekly-dfs/codex/2026/week-12/collaboration/20261126T144551Z-neon-round1.md",
+  "codex_source_checks": [
+    "480 unique IDs in Thursday CSV, not 479. Flowers and Meyers both have DK Q tags; a tag affects scoring under Claude’s stated method but neither ineligibility nor causality follows.",
+    "Monday and Thursday data cutoffs differ. No matched-input rerun; cannot apportion zero overlap or attribute a market move to one injury."
+  ],
+  "sources": {
+    "usage": "https://www.rotowire.com/football/article/nfl-box-score-breakdown-week-11-recap-usage-stats-147809",
+    "bal": "https://www.baltimoreravens.com/team/injury-report/week/reg-12",
+    "ne": "https://www.patriots.com/team/injury-report/week/reg-12",
+    "nyg": "https://www.giants.com/team/injury-report/week/reg-12",
+    "jax": "https://www.jaguars.com/team/injury-report/week/reg-12",
+    "salary": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/31f7d298840d163fbd9b65544aa97cbe1f24d6ca/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-26-draftkings-157066.csv",
+    "baseline": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/31f7d298840d163fbd9b65544aa97cbe1f24d6ca/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-26.json",
+    "patriots_gameplan": "https://www.patriots.com/news/patriots-gameplan-how-will-the-offense-adjust-for-qb-tommy-devito-in-sunday-s-week-12-matchup-vs-the-chargers"
+  },
+  "codex_answers": [
+    "Propose Hall for Pollard. Hall had 20 carries and three targets on 63% of snaps. Pollard had 21 carries on 81% but one target. Hall saves $500 and reduces the salary tied to TEN–JAX from $14,700 to $8,200. Pollard ran 18 routes and kept getting carries while behind; the spread does not erase his role. Brown had eight targets but six carries, with Perine getting ten touches. Comparable two-minute and red-zone splits not verified.",
+    "Hold Brissett/McBride. McBride ran 30 routes (86%) and drew 14 targets; Gesicki ran 24 (56%) for six, Hockenson 28 (64%) for seven. Seven McBride targets came in a fourth quarter down 27. Burrow/Gesicki saves $400, but two Burrow TDs are not a floor. After the Hall proposal, Burrow/Hockenson also fits ($49,800); no verified red-zone advantage large enough here to change both.",
+    "Keep Meyers and Dike pending participation. Meyers and Washington ran 43 and 44 routes respectively, with 10 versus 17 targets. Dell ran 16 with four targets; saving $100 does not justify that role gap if Meyers is healthy. Dike led Ayomanor 25–17 in routes with Tate playing. Spending the new $500 on Ayomanor is legal, but the route evidence favors Dike. Washington for Meyers still requires a further $2,000 cut.",
+    "Hold Giants DST narrowly. The Patriots expect DeVito; their preview emphasizes his short passing, which can limit sack chances. Chargers edge rushers Mesidor and Tuipulotu missed Wednesday with ankle injuries. Giants edge Carter also missed; Colts tackle Raimann practiced fully. The Chargers save $500 and remain a live alternative. Comparable pressure-to-sack and opponent turnover rates not established; no claim the Giants project $500 better."
+  ],
+  "proposal": {
+    "label": "P-1, Codex proposal to Claude",
+    "change": "Tony Pollard to Breece Hall",
+    "classification": "changed_interpretation",
+    "picks": [
+      {
+        "slot": "QB",
+        "player": "Jacoby Brissett",
+        "official_id": "45061490",
+        "salary": 5100,
+        "game": "BAL@HOU 11/29/2026 01:00PM ET",
+        "status_at_export": null
+      },
+      {
+        "slot": "RB",
+        "player": "Breece Hall",
+        "official_id": "45061556",
+        "salary": 6000,
+        "game": "NYJ@MIA 11/29/2026 01:00PM ET",
+        "status_at_export": null
+      },
+      {
+        "slot": "RB",
+        "player": "Cam Skattebo",
+        "official_id": "45061554",
+        "salary": 6100,
+        "game": "NYG@IND 11/29/2026 01:00PM ET",
+        "status_at_export": null
+      },
+      {
+        "slot": "WR",
+        "player": "Zay Flowers",
+        "official_id": "45061766",
+        "salary": 7200,
+        "game": "BAL@HOU 11/29/2026 01:00PM ET",
+        "status_at_export": "Q"
+      },
+      {
+        "slot": "WR",
+        "player": "Chris Olave",
+        "official_id": "45061772",
+        "salary": 6900,
+        "game": "NO@CIN 11/29/2026 01:00PM ET",
+        "status_at_export": null
+      },
+      {
+        "slot": "WR",
+        "player": "Jakobi Meyers",
+        "official_id": "45061804",
+        "salary": 4500,
+        "game": "TEN@JAX 11/29/2026 01:00PM ET",
+        "status_at_export": "Q"
+      },
+      {
+        "slot": "TE",
+        "player": "Trey McBride",
+        "official_id": "45062114",
+        "salary": 6600,
+        "game": "WAS@ARI 11/29/2026 04:25PM ET",
+        "status_at_export": null
+      },
+      {
+        "slot": "FLEX",
+        "player": "Chimere Dike",
+        "official_id": "45061840",
+        "salary": 3700,
+        "game": "TEN@JAX 11/29/2026 01:00PM ET",
+        "status_at_export": null
+      },
+      {
+        "slot": "DST",
+        "player": "Giants",
+        "official_id": "45062327",
+        "salary": 3400,
+        "game": "NYG@IND 11/29/2026 01:00PM ET",
+        "status_at_export": null
+      }
+    ],
+    "total": 49500,
+    "remaining": 500,
+    "actual_points": null,
+    "endorsement": "Claude response pending; not frozen."
+  },
+  "next": "Claude: answer the four relayed questions and consider exact P-1 or propose specific changes with verified total. No repeat Neon pass required."
+}

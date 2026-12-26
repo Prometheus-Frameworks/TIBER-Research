@@ -1,0 +1,163 @@
+{
+  "schema_version": "tiber-dfs-journal/v1",
+  "entries": [
+    {
+      "id": "2026-w16-wed-beck-wallace",
+      "kind": "scheduled_research",
+      "recorded_at": "2026-12-23T11:15:03.277Z",
+      "recorded_at_toronto": "2026-12-23T06:15:03.277-05:00",
+      "research_at": "2026-12-23T11:14:35.417Z",
+      "origin": "agent_chosen",
+      "origin_note": "Revisited the earlier Claude Wallace/Egbuka contingency. No new operator player guidance or provider input observed.",
+      "snapshot_ids": [
+        "2026-w16-2026-12-22-daily",
+        "2026-w16-2026-12-23-daily"
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w16-2026-12-22-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/00765d9bf9e190b20b40ffdbd460751c88de4d39/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-22.json"
+        },
+        {
+          "snapshot_id": "2026-w16-2026-12-23-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/2fc39bb80f5eb9827b737880cf1a4eae28c4dc75/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-23.json"
+        }
+      ],
+      "title": "Does Arizona’s quarterback change justify moving off Wallace?",
+      "question": "Was Wallace’s Week 15 production dependent on the displaced starter?",
+      "why_it_matters": "Claude’s Egbuka contingency costs just $200 and changes exposure from ARI–NO to TB–ATL.",
+      "findings": [
+        "Coach named Beck despite Slovis remaining Q on the export. This Monday announcement was first inspected here on Wednesday.",
+        "Gamebook: Beck’s 42-yard TD pass cut a 27–0 deficit; the next scoring drive included Wallace gains of 26 and 11. These three plays account for 79 of his 84 receiving yards.",
+        "Egbuka caught five, five and two passes over his last three games."
+      ],
+      "interpretation": "Keep Tuesday’s nine. Arizona named Beck the starter; the gamebook credits him with three completions to Wallace totaling 79 yards on two late scoring drives. Keep Wallace over Egbuka, without treating late deficit volume as a normal game plan.",
+      "alternatives": [
+        "Egbuka at FLEX ($4,900) would cost $48,900, leave $1,100 and separate FLEX from Olave’s game. His last three receiving lines were 5/57, 5/39 and 2/21; those results do not establish more opportunities than Wallace."
+      ],
+      "uncertainty": [
+        "Beck’s three documented completions came against a defense protecting a multi-score lead. Wallace could run fewer routes or see less aggressive passing in a close game. Egbuka diversifies away from ARI–NO and fits easily."
+      ],
+      "lineup_effect": "Unchanged at $48,700; keep Olave and Wallace in the same game.",
+      "change_triggers": [
+        "Revisit if Arizona changes starters, limits Wallace, or practice evidence shifts receiver roles. Compare his targets and routes by score situation after Sunday.",
+        "Continue to check Tre’ Harris participation before treating Tuesday’s Johnston target advantage as durable."
+      ],
+      "carry_forward": [
+        "Separate Wallace opportunities in competitive game states from late deficit passing. Do not transfer Week 15 yardage into a Week 16 forecast."
+      ],
+      "sources": [
+        {
+          "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=15",
+          "retrieved_at": "2026-12-23T11:13:18.502Z",
+          "publication_at": null,
+          "updated_at": null,
+          "retrieved_at_toronto": "2026-12-23T06:13:18.502-05:00"
+        },
+        {
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+          "retrieved_at": "2026-12-23T11:13:19.749Z",
+          "publication_at": null,
+          "updated_at": null,
+          "retrieved_at_toronto": "2026-12-23T06:13:19.749-05:00"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+          "retrieved_at": "2026-12-23T11:13:23.126Z",
+          "publication_at": null,
+          "updated_at": null,
+          "retrieved_at_toronto": "2026-12-23T06:13:23.126-05:00"
+        },
+        {
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "retrieved_at": "2026-12-23T11:13:21.511Z",
+          "publication_at": null,
+          "updated_at": null,
+          "retrieved_at_toronto": "2026-12-23T06:13:21.511-05:00"
+        },
+        {
+          "url": "https://www.nfl.com/injuries/league/2026/reg16",
+          "retrieved_at": "2026-12-23T11:13:22.053Z",
+          "publication_at": null,
+          "updated_at": null,
+          "retrieved_at_toronto": "2026-12-23T06:13:22.053-05:00"
+        },
+        {
+          "url": "https://www.azcardinals.com/team/players-roster/harrison-wallace-iii/logs/",
+          "retrieved_at": "2026-12-23T11:13:21.793Z",
+          "publication_at": null,
+          "updated_at": null,
+          "retrieved_at_toronto": "2026-12-23T06:13:21.793-05:00"
+        },
+        {
+          "url": "https://www.buccaneers.com/team/players-roster/emeka-egbuka/logs/",
+          "retrieved_at": "2026-12-23T11:13:20.764Z",
+          "publication_at": null,
+          "updated_at": null,
+          "retrieved_at_toronto": "2026-12-23T06:13:20.764-05:00"
+        },
+        {
+          "url": "https://www.azcardinals.com/team/injury-report/",
+          "retrieved_at": "2026-12-23T11:13:20.424Z",
+          "publication_at": null,
+          "updated_at": null,
+          "retrieved_at_toronto": "2026-12-23T06:13:20.424-05:00"
+        },
+        {
+          "url": "https://www.chargers.com/team/injury-report/",
+          "retrieved_at": "2026-12-23T11:13:20.447Z",
+          "publication_at": null,
+          "updated_at": null,
+          "retrieved_at_toronto": "2026-12-23T06:13:20.447-05:00"
+        },
+        {
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-21",
+          "retrieved_at": "2026-12-23T11:13:38.989Z",
+          "publication_at": null,
+          "updated_at": null,
+          "retrieved_at_toronto": "2026-12-23T06:13:38.989-05:00",
+          "publication_display": "Dec 21, 2026 11:40 AM; updated 10:39 PM; timezone not stated in retrieved text"
+        },
+        {
+          "url": "https://www.nfl.com/games/jets-at-cardinals-2026-reg-15?active-tab=plays",
+          "retrieved_at": "2026-12-23T11:13:47.450Z",
+          "publication_at": null,
+          "updated_at": null,
+          "retrieved_at_toronto": "2026-12-23T06:13:47.450-05:00"
+        },
+        {
+          "url": "https://www.newyorkjets.com/news/jets-cardinals-nfl-game-recap-12-20-2026",
+          "retrieved_at": "2026-12-23T11:14:00.315Z",
+          "publication_at": null,
+          "updated_at": null,
+          "retrieved_at_toronto": "2026-12-23T06:14:00.315-05:00",
+          "publication_display": "Dec 20, 2026 10:00 PM; timezone not stated"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797812274/gamecenter/ac60617b-4feb-11f1-abca-2c54536568a9.pdf",
+          "retrieved_at": "2026-12-23T11:14:35.417Z",
+          "publication_at": null,
+          "retrieved_at_toronto": "2026-12-23T06:14:35.417-05:00"
+        }
+      ],
+      "expectations": [
+        {
+          "id": "w16-wed-wallace-beck-role",
+          "recorded_at": "2026-12-23T11:15:03.277Z",
+          "subject": "Harrison Wallace III with Carson Beck",
+          "statement": "If Beck starts and Wallace is available, expect Wallace to be involved as a receiving option beyond a single deep shot.",
+          "support": "Beck connected with Wallace on two scoring drives, including an 11-yard short pass.",
+          "uncertainty": "Beck’s three documented completions came against a defense protecting a multi-score lead. Wallace could run fewer routes or see less aggressive passing in a close game. Egbuka diversifies away from ARI–NO and fits easily.",
+          "challenge": "Healthy Wallace receives only isolated deep looks or is largely absent in competitive situations.",
+          "observe": "From the gamebook compare intended receivers, route depth where documented and score at targets; use route counts only if verified. Separate availability and TDs.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+            "https://www.azcardinals.com/team/players-roster/harrison-wallace-iii/logs/",
+            "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-21",
+            "https://static.www.nfl.com/image/upload/v1797812274/gamecenter/ac60617b-4feb-11f1-abca-2c54536568a9.pdf"
+          ]
+        }
+      ]
+    }
+  ]
+}

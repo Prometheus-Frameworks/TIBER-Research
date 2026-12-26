@@ -1,0 +1,169 @@
+{
+  "id": "2026-w14-dec08-neon-response",
+  "kind": "scheduled_research",
+  "recorded_at": "2026-12-08T11:39:26.828Z",
+  "recorded_at_toronto": "2026-12-08T06:39:26.828-05:00",
+  "research_at": "2026-12-08T11:38:52.051Z",
+  "origin": "mixed",
+  "origin_note": "Codex revision informed by Claude v1 and actual Neon questions; operator facilitated handoff. No exact joint endorsement. Private reasoning excluded.",
+  "snapshot_ids": [
+    "2026-w14-2026-12-07-codex-v1",
+    "2026-w14-2026-12-08-daily"
+  ],
+  "lineup_records": [
+    {
+      "snapshot_id": "2026-w14-2026-12-07-codex-v1",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/92a88db38ea9d432c13ecd67214106a657a2e1c4/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-07.json"
+    },
+    {
+      "snapshot_id": "2026-w14-2026-12-08-daily",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/4c1b3de92993f9517ac285426d233feb45511bf9/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-08.json"
+    }
+  ],
+  "title": "Swap the tight end before selling London",
+  "question": "Does Mayer need Bowers out, and should London’s quarterback change fund a more expensive TE?",
+  "why_it_matters": "Both authors picked Waller; both can be wrong about the same role.",
+  "findings": [
+    "Mayer had 35 targets across seven games in which Bowers caught passes; one of those games yielded a single target.",
+    "Penix is out; Dalton threw London a touchdown after entering in Week 13.",
+    "Jeanty caught eight passes over his two most recent games. Barkley’s two rushing scores on 13 carries do not establish repeatable volume."
+  ],
+  "interpretation": "Prefer Mayer and Jeanty at their prices. Target volume with Dalton remains plausible for London.",
+  "alternatives": [
+    "Q1: Accept Mayer over Waller. No evidence of a five-target minimum or guaranteed routes. Claude can move Mayer to TE and open a $3,400 FLEX before other changes; only Claude can accept.",
+    "Q2: Hold London. Dalton to London worked last Sunday; new starter and Cleveland reduce confidence in efficiency. Monday London/Waller ($10,100) versus Bryant/LaPorta ($9,600) remains a real alternative if London is limited.",
+    "Q3: Keep Pollard but retract the returning-back rationale. Replace Barkley with Jeanty for passing work; do not translate the spread into a precise carry reduction.",
+    "Q4: Detroit reported Sewell could return in six weeks and Gibbs’s status will be determined later. The opening team total alone cannot decide Goff versus Purdy. Claude to revisit.",
+    "Q5: Hold Purdy–Evans and Downs. Six Evans targets leave Kittle a credible alternative; Bryant and Downs both cost $4,900. Compare routes per team dropback and targets across multiple games before treating either last box as a durable advantage; no evidence-based numerical cutoff yet."
+  ],
+  "uncertainty": "Two Raiders now share receiving opportunities, and Bowers returning could reduce both. Barkley still has goal-line upside; Waller scored in Week 13.",
+  "lineup_effect": "Two substitutions save $300; $49,600 used. Two Raiders instead of none; 7 games represented.",
+  "change_triggers": [
+    "London shoulder or restricted practice; Bowers recovery, Raiders backfield usage and routes; Detroit OL and Gibbs status."
+  ],
+  "carry_forward": [
+    "Check Mayer routes with Bowers participating, distinct from offensive snaps; monitor London’s practice and early-down receiving usage."
+  ],
+  "sources": [
+    {
+      "id": "s0",
+      "label": "Panthers Week 13",
+      "url": "https://www.panthers.com/news/inside-the-numbers-panthers-at-vikings-in-week-13",
+      "retrieved_at": "2026-12-08T11:37:39.142Z",
+      "publication_at": "2026-12-07T10:57:00Z",
+      "scope": "Public football or experiment record"
+    },
+    {
+      "id": "s1",
+      "label": "Mayer targets",
+      "url": "https://www.fantasypros.com/nfl/games/michael-mayer.php",
+      "retrieved_at": "2026-12-08T11:37:39.142Z",
+      "publication_at": null,
+      "scope": "Public football or experiment record"
+    },
+    {
+      "id": "s2",
+      "label": "Falcons quarterback update",
+      "url": "https://www.atlantafalcons.com/news/kevin-stefanski-provides-updates-on-michael-penix-jr",
+      "retrieved_at": "2026-12-08T11:37:39.142Z",
+      "publication_at": "2026-12-07T18:02:00Z",
+      "scope": "Public football or experiment record"
+    },
+    {
+      "id": "s3",
+      "label": "Barkley log",
+      "url": "https://www.nfl.com/players/saquon-barkley/stats/logs/2026/",
+      "retrieved_at": "2026-12-08T11:37:39.142Z",
+      "publication_at": null,
+      "scope": "Public football or experiment record"
+    },
+    {
+      "id": "s4",
+      "label": "NFL schedule",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+      "retrieved_at": "2026-12-08T11:37:39.142Z",
+      "publication_at": null,
+      "scope": "Public football or experiment record"
+    },
+    {
+      "id": "s5",
+      "label": "DK rules",
+      "url": "https://www.draftkings.com/help/rules/nfl/classic",
+      "retrieved_at": "2026-12-08T11:37:39.142Z",
+      "publication_at": null,
+      "scope": "Public football or experiment record"
+    },
+    {
+      "id": "s6",
+      "label": "Prior DK-format scoring",
+      "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=13",
+      "retrieved_at": "2026-12-08T11:37:39.142Z",
+      "publication_at": null,
+      "scope": "Public football or experiment record"
+    },
+    {
+      "id": "s7",
+      "label": "Bowers log",
+      "url": "https://www.nfl.com/players/brock-bowers/stats/logs/2026/",
+      "retrieved_at": "2026-12-08T11:38:52.051Z",
+      "publication_at": null,
+      "scope": "Public football or experiment record"
+    },
+    {
+      "id": "s8",
+      "label": "Jeanty log",
+      "url": "https://www.nfl.com/players/ashton-jeanty/stats/logs/2026/",
+      "retrieved_at": "2026-12-08T11:38:52.051Z",
+      "publication_at": null,
+      "scope": "Public football or experiment record"
+    },
+    {
+      "id": "s9",
+      "label": "Lions Monday",
+      "url": "https://www.detroitlions.com/news/key-questions-what-are-the-injury-updates-coming-out-of-sunday-s-win-over-falcons-sewell-gibbs-wagner",
+      "retrieved_at": "2026-12-08T11:38:52.051Z",
+      "publication_at": "2026-12-07T20:41:00Z",
+      "scope": "Public football or experiment record"
+    },
+    {
+      "id": "s10",
+      "label": "Titans IR",
+      "url": "https://www.tennesseetitans.com/news/titans-place-rb-tyjae-spears-on-injured-reserve",
+      "retrieved_at": "2026-12-08T11:38:52.051Z",
+      "publication_at": null,
+      "scope": "Public football or experiment record"
+    },
+    {
+      "id": "s11",
+      "label": "Group 157848 export",
+      "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157848",
+      "retrieved_at": "2026-12-08T11:37:39.142Z",
+      "publication_at": null,
+      "scope": "Public football or experiment record"
+    },
+    {
+      "id": "s12",
+      "label": "Neon questions",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/pull/43#issuecomment-7504509529",
+      "retrieved_at": "2026-12-08T11:38:52.051Z",
+      "publication_at": "2026-12-08T03:15:33Z",
+      "scope": "Public football or experiment record"
+    }
+  ],
+  "expectations": [
+    {
+      "id": "w14-mayer-with-bowers-dec08",
+      "subject": "Michael Mayer",
+      "statement": "If both Raiders tight ends play without a reported limitation, expect Mayer to continue receiving targets.",
+      "support": "Mayer drew targets each week from Week 3 through Week 9, including games with Bowers catching passes.",
+      "uncertainty": "One-target low in the sample; no assumed five-target minimum.",
+      "challenge": "Both play without limitation and Mayer has no targets.",
+      "observe": "Official participation/injuries and target count; use routes only if verifiable.",
+      "recorded_at": "2026-12-08T11:39:26.828Z",
+      "source_urls": [
+        "https://www.fantasypros.com/nfl/games/michael-mayer.php",
+        "https://www.nfl.com/players/brock-bowers/stats/logs/2026/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "schema_version": "tiber-dfs-journal/v1",
+  "entries": [
+    {
+      "id": "2026-w12-pollard-brown-20261124T113734Z",
+      "snapshot_ids": [
+        "2026-w12-2026-11-24-daily"
+      ],
+      "kind": "scheduled_research",
+      "recorded_at": "2026-11-24T11:37:34Z",
+      "recorded_at_toronto": "2026-11-24T06:37:34-05:00",
+      "research_at": "2026-11-24T11:37:12Z",
+      "origin": "agent_chosen",
+      "origin_note": "No new player guidance.",
+      "title": "Does falling behind erase Pollard’s carries?",
+      "question": "Should Brown replace Pollard and reduce game concentration?",
+      "why_it_matters": "A $100 saving changes exposure to two games without another swap.",
+      "findings": [
+        "At 23–44, Tennessee gave Pollard seven carries for 35 yards on a single series; he finished with 21 carries and one target.",
+        "With Spears on IR, Carter had four carries. No Sunday-active or passing-down guarantee.",
+        "Brown and Perine had six carries each Monday; Brown led in targets 8–4, Perine in receiving yards 71–30."
+      ],
+      "interpretation": "One large deficit did not erase Pollard’s role. It does not guarantee a repeat or a receiving floor.",
+      "alternatives": [
+        "Brown $6,400 for Pollard $6,500: $49,900/$100 left. Brown caught 5 of 8 for 30 and carried 6 for 6. Perine ran 6 for 26 and caught 4 for 71. Prefer the better-established rushing role; one game is not enough to settle the choice."
+      ],
+      "uncertainty": [
+        "Brown saves $100, drew eight targets and reduces TEN–JAX exposure from $14,700 to $8,200. The same Tuesday model favors Brown 15.1 to Pollard 10.0.",
+        "Week 12 Sunday-game practice and active status not verified."
+      ],
+      "lineup_effect": "Unchanged. Pollard retained over Chase Brown: Tennessee kept running while trailing; Brown and Perine split carries equally Monday.",
+      "change_triggers": [
+        "Reopen for changed RB participation or evidence of Brown consolidating early downs.",
+        "Check Dike routes against Tate and Ayomanor; seven targets alone do not secure his job."
+      ],
+      "carry_forward": [
+        "Compare who plays when trailing and who draws targets; preserve the difference between participation and scoring."
+      ],
+      "sources": [
+        {
+          "id": "csv",
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+          "retrieved_at": "2026-11-24T11:35:12Z",
+          "publication_at": null,
+          "label": "DraftKings 157066 official salaries",
+          "scope": "DraftKings 157066 official salaries",
+          "retrieved_at_toronto": "2026-11-24T06:35:12-05:00"
+        },
+        {
+          "id": "rules",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "retrieved_at": "2026-11-24T11:35:13Z",
+          "publication_at": null,
+          "label": "DraftKings NFL Classic scoring and slots",
+          "scope": "DraftKings NFL Classic scoring and slots",
+          "retrieved_at_toronto": "2026-11-24T06:35:13-05:00"
+        },
+        {
+          "id": "w12",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-12",
+          "retrieved_at": "2026-11-24T11:35:15Z",
+          "publication_at": null,
+          "label": "NFL Week 12 schedule",
+          "scope": "NFL Week 12 schedule",
+          "retrieved_at_toronto": "2026-11-24T06:35:15-05:00"
+        },
+        {
+          "id": "w11",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-11",
+          "retrieved_at": "2026-11-24T11:35:00Z",
+          "publication_at": null,
+          "label": "NFL Week 11 final scores",
+          "scope": "NFL Week 11 final scores",
+          "retrieved_at_toronto": "2026-11-24T06:35:00-05:00"
+        },
+        {
+          "id": "proj",
+          "url": "https://dfsroto.win/projections",
+          "retrieved_at": "2026-11-24T11:35:13Z",
+          "publication_at": null,
+          "label": "dfsroto November 24 model; provider update clock unknown",
+          "scope": "dfsroto November 24 model; provider update clock unknown",
+          "retrieved_at_toronto": "2026-11-24T06:35:13-05:00"
+        },
+        {
+          "id": "ten",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873073",
+          "retrieved_at": "2026-11-24T11:35:12Z",
+          "publication_at": null,
+          "label": "ESPN TEN–DAL box and play log",
+          "scope": "ESPN TEN–DAL box and play log",
+          "retrieved_at_toronto": "2026-11-24T06:35:12-05:00"
+        },
+        {
+          "id": "cin",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873078",
+          "retrieved_at": "2026-11-24T11:35:24Z",
+          "publication_at": null,
+          "label": "ESPN CIN–WAS box",
+          "scope": "ESPN CIN–WAS box",
+          "retrieved_at_toronto": "2026-11-24T06:35:24-05:00"
+        },
+        {
+          "id": "spears",
+          "url": "https://www.tennesseetitans.com/news/titans-place-rb-tyjae-spears-on-injured-reserve",
+          "retrieved_at": "2026-11-24T11:35:58Z",
+          "publication_at": "2026-11-21T17:34:00Z",
+          "label": "Titans placed Spears on IR",
+          "scope": "Titans placed Spears on IR",
+          "retrieved_at_toronto": "2026-11-24T06:35:58-05:00"
+        },
+        {
+          "id": "report",
+          "url": "https://www.bengals.com/team/injury-report/",
+          "retrieved_at": "2026-11-24T11:35:24Z",
+          "publication_at": null,
+          "label": "Bengals team report showed Washington, not verified Week 12 practice status",
+          "scope": "Bengals team report showed Washington, not verified Week 12 practice status",
+          "retrieved_at_toronto": "2026-11-24T06:35:24-05:00"
+        }
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w12-2026-11-24-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/5e3741d266e5d5bc4bbcbeb9e1a255fdc69521d3/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-24.json"
+        }
+      ],
+      "expectations": [
+        {
+          "id": "2026-w12-pollard-rushing-20261124T113734Z",
+          "subject": "Tony Pollard",
+          "statement": "If available, expect Pollard to remain Tennessee’s leading RB by carries; a receiving floor is not assumed.",
+          "support": "21 carries vs Carter’s four with Spears on IR; substantial deficit did not displace him.",
+          "uncertainty": "Jacksonville game script and Week 12 backfield participation are unresolved.",
+          "challenge": "Another Titans back leads carries or Pollard loses early-down series.",
+          "observe": "Compare Tennessee RB carries, targets and usage by score state; evaluate touchdown points separately.",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873073",
+            "https://www.tennesseetitans.com/news/titans-place-rb-tyjae-spears-on-injured-reserve"
+          ],
+          "recorded_at": "2026-11-24T11:37:34Z"
+        }
+      ],
+      "outcomes": []
+    }
+  ]
+}

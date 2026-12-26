@@ -1,0 +1,282 @@
+{
+  "schema_version": "tiber-dfs-journal/v1",
+  "entries": [
+    {
+      "schema_version": "tiber-dfs-journal/v1",
+      "id": "2026-w11-20261122T114542Z-morning-hold",
+      "snapshot_ids": [
+        "2026-w11-2026-11-22-daily"
+      ],
+      "kind": "scheduled_research",
+      "recorded_at": "2026-11-22T11:45:42Z",
+      "recorded_at_toronto": "2026-11-22T06:45:42-05:00",
+      "research_at": "2026-11-22T11:45:42Z",
+      "origin": "agent_chosen",
+      "origin_note": "Codex chose overnight roster and funded-alternative checks under standing assignment; actual prior Claude/Grok work retained. No new player guidance this pass.",
+      "title": "Sunday morning: Herbig OUT and Spears IR challenge unchanged P-3",
+      "question": "Do confirmed Saturday roster changes warrant replacing Johnson or Pittsburgh before the final window?",
+      "why_it_matters": "Herbig removal weakens the retained pressure mechanism; SpearsIR strengthens a previously declined Pollard alternative. Neither fact alone quantifies comparative opportunity.",
+      "findings": [
+        "All prior Sunday Week10 main games FINAL; no missing complete-lineup first comparison.",
+        "Same ten Nov22 Sunday afternoon games, earliest18:00UTC/13:00Toronto; Thu/SNF MexicoCity/Monday excluded.",
+        "Classic50000/nineslots/≥2games and exactPPR/TD/yardage/bonuses/lostfumble−1/DSTevents/PA exclusions freshly inspected unchanged.",
+        "519uniqueofficialIDs andten mainfixtures; selectednine slots/salaries/team/game verified. HistoricalAvgPointsPerGame excluded.",
+        "Main156561 Sat18:00ET Week11; currentnine147.6, Pollard23.2/Johnson27.2, KC6.2/PIT5.8, Dike12.3/Ayomanor9.0. One provider only;200renderedrows notcompleteprojectionpool.",
+        "FridayWalker/Moore/TreySmithOUT, OttFP/no designation. ARIGainesOUT/BeckQ; KCNorman-Lott/WoodsQ. Publication/update chronology inconsistent.",
+        "FridayTateFP/Q; currentopponentDALtableBooker/FergusonOUT/SchoonmakerQ. OldSpearsQ superseded by SaturdayIR transaction.",
+        "SaturdayNov21 update downgradesHerbigOUT, overriding retainedFridayQ prose. Queen/ElliottQ; Watt/HeywardFP, WicksOUT, Smith/BarkleyFP/no designation. FridayPITwalkthroughestimated.",
+        "Saturdaytransaction:SpearsIR, MichaelCartergamedayelevation, TonyAdamsclearedprotocol/no designation. Does not promisePollardreceivingallocation.",
+        "TysonchestLP/LP/FP/no designation; Fuaga/McCoy/RichardsOUT unchanged.",
+        "DatedFridayprimary:Meyers no designation; HainseyOUT, Monheimexpectedcenter. No route/target guarantee.",
+        "Currentfinaltable noCookrow; no Sundayactive/fullworkload certification.",
+        "LaPortaabsent; opposingMayfieldLP/Q. No automaticindividualproductioneffect.",
+        "Dak38.02stillinarticle; no basis to revise retained38.42calculation or198.92finalprovisional."
+      ],
+      "interpretation": [
+        "Hold exact P-3 nine; evaluate Herbig absence as a real loss, counterbalanced by remaining Watt/Heyward availability, Milton's known start and WicksOUT, not a guaranteed sack total.",
+        "Pollard's case improves after SpearsIR; retain Johnson's documented lead-role basis at500less with no repeatedTDfloor. Carterelevation prevents treating removedSpearsaszero replacement competition.",
+        "TateQ and WRredistribution unresolved; prefer observed Ayomanorinvolvement without asserting a future ten-targetfloor.",
+        "No ClaudeP3reply observed; actual earlier exchange remains real, but earlier endorsement cannot be transferred. Missingreply neverextendscutoff."
+      ],
+      "alternatives": [
+        {
+          "player": "Tony Pollard",
+          "salary": 6500,
+          "replaces": "Emmett Johnson",
+          "salary_delta": 500,
+          "total_if_substituted": 49000,
+          "remainder": 1000,
+          "projected_points": 23.2,
+          "current_selected_projected_points": 27.2,
+          "disposition": "decline this morning; viable before freeze",
+          "reason": "Saturday Spears IR is stronger than Friday Q and improves opportunity case; Carter elevation supplies replacement depth, not a quantified role. Prior Pollard receiving outlier remains. Johnson retains observed22carries/seven targets, costs500 less and avoids adding another TEN–DAL player."
+        },
+        {
+          "player": "Kansas City Chiefs",
+          "salary": 4000,
+          "official_player_id": "44944528",
+          "replaces": "Pittsburgh Steelers",
+          "salary_delta": 700,
+          "total_if_substituted": 49200,
+          "remainder": 800,
+          "projected_points": 6.2,
+          "current_selected_projected_points": 5.8,
+          "disposition": "decline this morning",
+          "reason": "Affordable after Herbig OUT; ARI Gaines OUT/Beck Q are relevant, but starter and pressure effects unquantified. KC Norman-Lott/Woods Q and own OL losses remain. Only+0.4 current external-model difference, adds a second KC selection and reduces distinct games7→6; not sufficient to prefer it."
+        },
+        {
+          "player": "Chimere Dike",
+          "salary": 3500,
+          "replaces": "Elic Ayomanor",
+          "salary_delta": -200,
+          "total_if_substituted": 48300,
+          "remainder": 1700,
+          "projected_points": 12.3,
+          "current_selected_projected_points": 9,
+          "disposition": "hold Ayomanor",
+          "reason": "Model favors Dike; retained attributed routes comparable but targets3vs10 favor Ayomanor. TateFP/Q alone does not identify which WR loses work."
+        }
+      ],
+      "uncertainty": [
+        "Sunday actives not yet inspected at this early clock",
+        "Tate availability and Titan WR allocation",
+        "PIT Queen/Elliott availability and pressure without Herbig",
+        "KC Johnson/Ott workload and blocking without Moore/Smith",
+        "Pollard/Carter workload after Spears IR",
+        "Tyson repeat participation and Meyers historical target conflict",
+        "Claude exact P-3 response still missing; model assumptions and projection-only optimum unavailable"
+      ],
+      "lineup_effect": "Unchanged48500/1500; seven games; DAL13500/TEN–DAL17200/KC6000. No freeze, new endorsement or result asserted.",
+      "change_triggers": [
+        "Verified Johnson limitation or a credible Ott-majority role before freeze would reopen Williams/other funded RB options.",
+        "Tate availability plus credible receiver-allocation evidence may change Ayomanor; full practice alone is not an automatic Dike selection.",
+        "PIT final personnel and PHI offensive support may reopen the DST comparison; no automatic sack forecast from Milton's prior game.",
+        "New sourced restrictions on Tyson/Meyers or core players require a dated funded candidate; post-freeze news remains observation only.",
+        "Archive exact final before Nov22 17:30UTC; no waiting past cutoff for provider replies."
+      ],
+      "carry_forward": [
+        "At final window inspect actual available status/news and bind exactlineup/salary/model and applicableexpectationIDs before17:30UTC.",
+        "Use dated rostertransaction over staleFridayQ table; use SaturdayOUTsection over retainedFridayprose.",
+        "Score alternatives and replacedplayers later under originalsalary/same slate; improvedmodelscore or finaloutcome alone does not validate judgment."
+      ],
+      "sources": [
+        {
+          "id": "prior",
+          "label": "prior",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-10",
+          "scope": "All prior Sunday Week10 main games FINAL; no missing complete-lineup first comparison.",
+          "retrieved_at": "2026-11-22T11:45:42Z",
+          "publication_at": null,
+          "publication_display": "unknown",
+          "retrieval_note": "Observed completion receipt after this pass's successful reads, not source publication; individual request clocks not retained."
+        },
+        {
+          "id": "schedule",
+          "label": "schedule",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-11",
+          "scope": "Same ten Nov22 Sunday afternoon games, earliest18:00UTC/13:00Toronto; Thu/SNF MexicoCity/Monday excluded.",
+          "retrieved_at": "2026-11-22T11:45:42Z",
+          "publication_at": null,
+          "publication_display": "unknown",
+          "retrieval_note": "Observed completion receipt after this pass's successful reads, not source publication; individual request clocks not retained."
+        },
+        {
+          "id": "rules",
+          "label": "rules",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "scope": "Classic50000/nineslots/≥2games and exactPPR/TD/yardage/bonuses/lostfumble−1/DSTevents/PA exclusions freshly inspected unchanged.",
+          "retrieved_at": "2026-11-22T11:45:42Z",
+          "publication_at": null,
+          "publication_display": "unknown",
+          "retrieval_note": "Observed completion receipt after this pass's successful reads, not source publication; individual request clocks not retained."
+        },
+        {
+          "id": "official",
+          "label": "official",
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?draftGroupId=156561",
+          "scope": "519uniqueofficialIDs andten mainfixtures; selectednine slots/salaries/team/game verified. HistoricalAvgPointsPerGame excluded.",
+          "retrieved_at": "2026-11-22T11:45:42Z",
+          "publication_at": null,
+          "publication_display": "unknown",
+          "retrieval_note": "Observed completion receipt after this pass's successful reads, not source publication; individual request clocks not retained."
+        },
+        {
+          "id": "model",
+          "label": "model",
+          "url": "https://fftoolbox.fulltimefantasy.com/football/draftkings-fulltimefantasy-scores.php?dgi=156561",
+          "scope": "Main156561 Sat18:00ET Week11; currentnine147.6, Pollard23.2/Johnson27.2, KC6.2/PIT5.8, Dike12.3/Ayomanor9.0. One provider only;200renderedrows notcompleteprojectionpool.",
+          "retrieved_at": "2026-11-22T11:45:42Z",
+          "publication_at": "2026-11-21T23:00:00Z",
+          "publication_display": "Sat6:00PM ET Week11, interpretedNov21 23:00UTC",
+          "retrieval_note": "Observed completion receipt after this pass's successful reads, not source publication; individual request clocks not retained."
+        },
+        {
+          "id": "chiefs",
+          "label": "chiefs",
+          "url": "https://www.chiefs.com/news/week-11-injury-report-cardinals-vs-chiefs-2026",
+          "scope": "FridayWalker/Moore/TreySmithOUT, OttFP/no designation. ARIGainesOUT/BeckQ; KCNorman-Lott/WoodsQ. Publication/update chronology inconsistent.",
+          "retrieved_at": "2026-11-22T11:45:42Z",
+          "publication_at": null,
+          "publication_display": "PublishedNov20 02:02PM; updatedNov13 02:30AM, zone unstated",
+          "retrieval_note": "Observed completion receipt after this pass's successful reads, not source publication; individual request clocks not retained."
+        },
+        {
+          "id": "titans",
+          "label": "titans",
+          "url": "https://www.tennesseetitans.com/news/week-11-injury-report-titans-at-cowboys",
+          "scope": "FridayTateFP/Q; currentopponentDALtableBooker/FergusonOUT/SchoonmakerQ. OldSpearsQ superseded by SaturdayIR transaction.",
+          "retrieved_at": "2026-11-22T11:45:42Z",
+          "publication_at": null,
+          "publication_display": "UpdatedNov20 02:36PM, zone unstated",
+          "retrieval_note": "Observed completion receipt after this pass's successful reads, not source publication; individual request clocks not retained."
+        },
+        {
+          "id": "steelers",
+          "label": "steelers",
+          "url": "https://www.steelers.com/news/week-11-injury-report-eagles",
+          "scope": "SaturdayNov21 update downgradesHerbigOUT, overriding retainedFridayQ prose. Queen/ElliottQ; Watt/HeywardFP, WicksOUT, Smith/BarkleyFP/no designation. FridayPITwalkthroughestimated.",
+          "retrieved_at": "2026-11-22T11:45:42Z",
+          "publication_at": null,
+          "publication_display": "Nov21 12:15PM, zone unstated",
+          "retrieval_note": "Observed completion receipt after this pass's successful reads, not source publication; individual request clocks not retained."
+        },
+        {
+          "id": "spears",
+          "label": "spears",
+          "url": "https://www.tennesseetitans.com/news/titans-place-rb-tyjae-spears-on-injured-reserve",
+          "scope": "Saturdaytransaction:SpearsIR, MichaelCartergamedayelevation, TonyAdamsclearedprotocol/no designation. Does not promisePollardreceivingallocation.",
+          "retrieved_at": "2026-11-22T11:45:42Z",
+          "publication_at": null,
+          "publication_display": "Nov21 12:34PM, zone unstated",
+          "retrieval_note": "Observed completion receipt after this pass's successful reads, not source publication; individual request clocks not retained."
+        },
+        {
+          "id": "saints",
+          "label": "saints",
+          "url": "https://www.neworleanssaints.com/news/injury-report-chicago-bears-vs-new-orleans-saints-2026-nfl-week-11-friday",
+          "scope": "TysonchestLP/LP/FP/no designation; Fuaga/McCoy/RichardsOUT unchanged.",
+          "retrieved_at": "2026-11-22T11:45:42Z",
+          "publication_at": null,
+          "publication_display": "Nov20 01:21PM, zone unstated",
+          "retrieval_note": "Observed completion receipt after this pass's successful reads, not source publication; individual request clocks not retained."
+        },
+        {
+          "id": "jags",
+          "label": "jags",
+          "url": "https://www.jaguars.com/news/jaguars-friday-a-great-challenge",
+          "scope": "DatedFridayprimary:Meyers no designation; HainseyOUT, Monheimexpectedcenter. No route/target guarantee.",
+          "retrieved_at": "2026-11-22T11:45:42Z",
+          "publication_at": null,
+          "publication_display": "Nov20 04:49PM, zone unstated",
+          "retrieval_note": "Observed completion receipt after this pass's successful reads, not source publication; individual request clocks not retained."
+        },
+        {
+          "id": "bills",
+          "label": "bills",
+          "url": "https://www.buffalobills.com/team/injury-report/",
+          "scope": "Currentfinaltable noCookrow; no Sundayactive/fullworkload certification.",
+          "retrieved_at": "2026-11-22T11:45:42Z",
+          "publication_at": null,
+          "publication_display": "unknown",
+          "retrieval_note": "Observed completion receipt after this pass's successful reads, not source publication; individual request clocks not retained."
+        },
+        {
+          "id": "lions",
+          "label": "lions",
+          "url": "https://www.detroitlions.com/team/injury-report/",
+          "scope": "LaPortaabsent; opposingMayfieldLP/Q. No automaticindividualproductioneffect.",
+          "retrieved_at": "2026-11-22T11:45:42Z",
+          "publication_at": null,
+          "publication_display": "unknown",
+          "retrieval_note": "Observed completion receipt after this pass's successful reads, not source publication; individual request clocks not retained."
+        },
+        {
+          "id": "score",
+          "label": "score",
+          "url": "https://dknetwork.draftkings.com/2026/11/16/draftkings-nfl-millionaire-winning-lineup-breakdown-for-week-10/",
+          "scope": "Dak38.02stillinarticle; no basis to revise retained38.42calculation or198.92finalprovisional.",
+          "retrieved_at": "2026-11-22T11:45:42Z",
+          "publication_at": null,
+          "publication_display": "Nov16,2026",
+          "retrieval_note": "Observed completion receipt after this pass's successful reads, not source publication; individual request clocks not retained."
+        }
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w11-2026-11-21-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/f499e8a4e1cab3371e29489382b9b4ad964eb90e/docs/weekly-dfs/codex/2026/week-11/daily/2026-11-21.json"
+        }
+      ],
+      "current_lineup_record_path": "docs/weekly-dfs/codex/2026/week-11/daily/2026-11-22.json",
+      "expectations": [],
+      "outcomes": [],
+      "retained_expectation_refs": [
+        {
+          "id": "2026-w11-williams-run-role-20261117T163712Z",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/7d17110ebb6d7906965dd45037dd7c32a87865ca/docs/weekly-dfs/codex/journal/20261117T163712Z.json"
+        },
+        {
+          "id": "2026-w11-ayomanor-condition-20261117T163712Z",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/7d17110ebb6d7906965dd45037dd7c32a87865ca/docs/weekly-dfs/codex/journal/20261117T163712Z.json"
+        },
+        {
+          "id": "2026-w11-pit-pressure-condition-20261117T163712Z",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/7d17110ebb6d7906965dd45037dd7c32a87865ca/docs/weekly-dfs/codex/journal/20261117T163712Z.json"
+        },
+        {
+          "id": "2026-w11-cook-rushing-role-20261117T163712Z",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/7d17110ebb6d7906965dd45037dd7c32a87865ca/docs/weekly-dfs/codex/journal/20261117T163712Z.json"
+        },
+        {
+          "id": "2026-w11-tyson-health-role-20261119T111008Z",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/c940a79221091fa83515dca3549a85a187275d85/docs/weekly-dfs/codex/journal/20261119T111008Z.json"
+        },
+        {
+          "id": "2026-w11-johnson-lead-role-20261121T110954Z",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/f499e8a4e1cab3371e29489382b9b4ad964eb90e/docs/weekly-dfs/codex/journal/20261121T110954Z.json"
+        }
+      ],
+      "expectation_applicability_note": "Old Williams claim stays historical. Prior PITpressureexpectation must be qualified by nowconfirmedHerbigabsence; priorTysonhealthclaim records its real earlier cutoff. No claims backdated."
+    }
+  ]
+}
