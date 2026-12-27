@@ -1,0 +1,223 @@
+{
+  "schema_version": "tiber-dfs-freeze-expectations/v1",
+  "cycle": "2026-W16 / 158533",
+  "recorded_at": "2026-12-27T16:15:58.188Z",
+  "recorded_at_toronto": "2026-12-27T11:15:58.188-05:00",
+  "deadline": "2026-12-27T17:30:00Z",
+  "earliest_kickoff": "2026-12-27T18:00:00Z",
+  "selected_lineup_locator": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/691fb9f062c9f9aed56df8a3f4a2dfe1853c4a5d/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-27.json",
+  "original_salary_snapshot": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/691fb9f062c9f9aed56df8a3f4a2dfe1853c4a5d/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-27-group-158533.csv",
+  "fresh_salary_verification": {
+    "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+    "retrieved_at": "2026-12-27T16:14:51.016Z",
+    "bytes_equal_to_original": true
+  },
+  "salary_rows": [
+    {
+      "slot": "QB",
+      "name": "Justin Herbert",
+      "id": "45432218",
+      "salary": 5600,
+      "game": "LAC@MIA 12/27/2026 01:00PM ET",
+      "status_export": null
+    },
+    {
+      "slot": "RB",
+      "name": "Chuba Hubbard",
+      "id": "45432270",
+      "salary": 8200,
+      "game": "CAR@PIT 12/27/2026 01:00PM ET",
+      "status_export": null
+    },
+    {
+      "slot": "RB",
+      "name": "Ashton Jeanty",
+      "id": "45432280",
+      "salary": 6400,
+      "game": "TEN@LV 12/27/2026 04:05PM ET",
+      "status_export": null
+    },
+    {
+      "slot": "WR",
+      "name": "Quentin Johnston",
+      "id": "45432512",
+      "salary": 4600,
+      "game": "LAC@MIA 12/27/2026 01:00PM ET",
+      "status_export": null
+    },
+    {
+      "slot": "WR",
+      "name": "Chris Olave",
+      "id": "45432474",
+      "salary": 6900,
+      "game": "ARI@NO 12/27/2026 01:00PM ET",
+      "status_export": null
+    },
+    {
+      "slot": "WR",
+      "name": "Garrett Wilson",
+      "id": "45432480",
+      "salary": 6000,
+      "game": "NE@NYJ 12/27/2026 01:00PM ET",
+      "status_export": null
+    },
+    {
+      "slot": "TE",
+      "name": "Tommy Tremble",
+      "id": "45432788",
+      "salary": 4400,
+      "game": "CAR@PIT 12/27/2026 01:00PM ET",
+      "status_export": null
+    },
+    {
+      "slot": "FLEX",
+      "name": "Harrison Wallace III",
+      "id": "45432508",
+      "salary": 4700,
+      "game": "ARI@NO 12/27/2026 01:00PM ET",
+      "status_export": null
+    },
+    {
+      "slot": "DST",
+      "name": "Chargers",
+      "id": "45432966",
+      "salary": 3000,
+      "game": "LAC@MIA 12/27/2026 01:00PM ET",
+      "status_export": null
+    }
+  ],
+  "changed_rows_vs_daily": [],
+  "games": [
+    "ARI@NO 12/27/2026 01:00PM ET",
+    "CAR@PIT 12/27/2026 01:00PM ET",
+    "CLE@BAL 12/27/2026 01:00PM ET",
+    "LAC@MIA 12/27/2026 01:00PM ET",
+    "NE@NYJ 12/27/2026 01:00PM ET",
+    "SF@KC 12/27/2026 04:25PM ET",
+    "TB@ATL 12/27/2026 01:00PM ET",
+    "TEN@LV 12/27/2026 04:05PM ET"
+  ],
+  "expectations": [
+    {
+      "id": "w16-freeze-hubbard-lead",
+      "recorded_at": "2026-12-27T16:15:58.188Z",
+      "subject": "Chuba Hubbard / Carolina backfield",
+      "statement": "If active without restriction, expect Hubbard to lead Carolina running backs in rushing attempts.",
+      "support": "Full practice Thu/Fri after Wednesday rest; 19 and 31 carries versus Brooks’ 10 and eight in the last two games.",
+      "uncertainty": "Game script, injury and a possible rotation change affect opportunities; no touchdown or bonus assumed.",
+      "challenge": "Hubbard is active without apparent restriction but does not lead Carolina RBs in carries.",
+      "observe": "Use official inactives and team rushing attempts by player; distinguish injury or drive/score changes from a planned rotation.",
+      "source_urls": [
+        "https://www.panthers.com/team/injury-report/",
+        "https://www.panthers.com/team/players-roster/chuba-hubbard/logs/",
+        "https://www.panthers.com/team/players-roster/jonathon-brooks/logs/"
+      ]
+    }
+  ],
+  "prior_expectations": [
+    {
+      "id": "w16-tue-johnston-passing-role",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/c82194dab026234f5f98a51e931afb65318443c7/docs/weekly-dfs/codex/journal/20261222T120100Z.json"
+    },
+    {
+      "id": "w16-wed-wallace-beck-role",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a44e7d21d78370b3975e33eadee3991dd655f989/docs/weekly-dfs/codex/journal/20261223T111503Z.json"
+    },
+    {
+      "id": "w16-thu-wilson-receiving-role",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/5055a33e06d679d76d79ce4f698d540e2c5da549/docs/weekly-dfs/codex/journal/20261224T120242Z.json"
+    },
+    {
+      "id": "w16-sat-tremble-receiving-role",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/bab16c3662acad035b06958a39fdef28bb1a5fc2/docs/weekly-dfs/codex/journal/20261226T113941Z.json"
+    }
+  ],
+  "source_receipts": [
+    {
+      "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+      "retrieved_at": "2026-12-27T16:14:51.016Z",
+      "publication_at": null,
+      "source_updated_at": null,
+      "retrieved_at_toronto": "2026-12-27T11:14:51.016-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+      "retrieved_at": "2026-12-27T16:14:55.053Z",
+      "publication_at": null,
+      "source_updated_at": null,
+      "retrieved_at_toronto": "2026-12-27T11:14:55.053-05:00"
+    },
+    {
+      "url": "https://www.draftkings.com/help/rules/nfl/classic",
+      "retrieved_at": "2026-12-27T16:14:53.546Z",
+      "publication_at": null,
+      "source_updated_at": null,
+      "retrieved_at_toronto": "2026-12-27T11:14:53.546-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/injuries/league/2026/reg16",
+      "retrieved_at": "2026-12-27T16:14:54.924Z",
+      "publication_at": null,
+      "source_updated_at": null,
+      "retrieved_at_toronto": "2026-12-27T11:14:54.924-05:00"
+    },
+    {
+      "url": "https://www.chargers.com/team/injury-report/",
+      "retrieved_at": "2026-12-27T16:14:52.695Z",
+      "publication_at": null,
+      "source_updated_at": null,
+      "retrieved_at_toronto": "2026-12-27T11:14:52.695-05:00"
+    },
+    {
+      "url": "https://www.patriots.com/team/injury-report/",
+      "retrieved_at": "2026-12-27T16:14:53.030Z",
+      "publication_at": null,
+      "source_updated_at": null,
+      "retrieved_at_toronto": "2026-12-27T11:14:53.030-05:00"
+    },
+    {
+      "url": "https://www.panthers.com/team/injury-report/",
+      "retrieved_at": "2026-12-27T16:14:53.700Z",
+      "publication_at": null,
+      "source_updated_at": null,
+      "retrieved_at_toronto": "2026-12-27T11:14:53.700-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/news/nfl-week-16-inactives-players-ruled-out-sunday-2026-season",
+      "retrieved_at": "2026-12-27T16:14:54.034Z",
+      "publication_at": null,
+      "source_updated_at": null,
+      "retrieved_at_toronto": "2026-12-27T11:14:54.034-05:00",
+      "result": "404; no inactive list obtained"
+    },
+    {
+      "url": "https://www.neworleanssaints.com/team/injury-report/",
+      "retrieved_at": "2026-12-27T16:14:53.828Z",
+      "publication_at": null,
+      "source_updated_at": null,
+      "retrieved_at_toronto": "2026-12-27T11:14:53.828-05:00"
+    },
+    {
+      "url": "https://www.azcardinals.com/news/injury-report-week-16-vs-saints",
+      "retrieved_at": "2026-12-27T16:14:53.328Z",
+      "publication_at": null,
+      "source_updated_at": null,
+      "retrieved_at_toronto": "2026-12-27T11:14:53.328-05:00",
+      "publication_display": "Dec 25, 2026 at 02:57 PM (as shown)"
+    },
+    {
+      "url": "https://static.www.nfl.com/image/upload/v1797812274/gamecenter/ac60617b-4feb-11f1-abca-2c54536568a9.pdf",
+      "retrieved_at": "2026-12-27T16:15:58.188Z",
+      "retrieved_at_toronto": "2026-12-27T11:15:58.188-05:00",
+      "retrieval_precision": "recorded receipt after inspection",
+      "publication_at": null
+    },
+    {
+      "url": "https://www.nflgsis.com/2026/reg/15/60394/Gamebook.pdf#page=17",
+      "retrieved_at": "2026-12-27T16:15:58.188Z",
+      "retrieved_at_toronto": "2026-12-27T11:15:58.188-05:00",
+      "retrieval_precision": "recorded receipt after inspection",
+      "publication_at": null
+    }
+  ]
+}
