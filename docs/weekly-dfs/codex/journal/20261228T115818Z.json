@@ -1,0 +1,171 @@
+{
+  "id": "2026-w17-monday-initial-research",
+  "kind": "scheduled_research",
+  "recorded_at": "2026-12-28T11:58:18Z",
+  "recorded_at_toronto": "2026-12-28T06:58:18-05:00",
+  "research_at": "2026-12-28T11:57:31Z",
+  "origin": "agent_chosen",
+  "origin_note": "Codex chose the football question. Operator limited the study to Week 17, with Jan 4 reserved for review; no player direction.",
+  "snapshot_ids": [
+    "2026-w17-2026-12-28-codex-v1"
+  ],
+  "lineup_records": [
+    {
+      "snapshot_id": "2026-w17-2026-12-28-codex-v1",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/388726d79b9886a06e9aab7fa3f94e4276ef7f25/docs/weekly-dfs/codex/2026/week-17/daily/2026-12-28.json"
+    }
+  ],
+  "title": "Week 17 · buy Mumpfield’s role once",
+  "question": "Does the available Rams receiving role justify two pass catchers alongside Stafford?",
+  "why_it_matters": "Both cheap receivers can lose opportunity on the same injury update.",
+  "findings": [
+    "Mumpfield saw 12 targets on 41 Stafford attempts. Stafford threw two picks without a passing touchdown.",
+    "Adams's practice window opened before Christmas. He was not ready for that game; Week 17 availability remains open.",
+    "Warren caught eight and seven passes in his last two games. Parkinson caught 20 of 25 targets over four games but shares exposure to Adams's return.",
+    "Jeanty's 19 rushes and six receptions followed a 14–12 RB carry split with Washington the previous week. His receiving work is better supported than a monopoly on rushes."
+  ],
+  "interpretation": "Pair Stafford with one Rams receiver, use Warren at TE. Retain Jeanty for access to both carries and catches.",
+  "alternatives": [
+    "Parkinson $4,000 instead of Warren $4,400: $49,500 / $500 left, three Rams rather than two; another receiving role would depend on the same Adams status. Retain Warren."
+  ],
+  "uncertainty": [
+    "Mumpfield’s 12 targets came without Adams; Stafford managed only 191 yards on 41 throws. A return by Adams could shrink Mumpfield’s role without improving his QB enough to justify both slots.",
+    "No qualified Week 17 projection snapshot or fresh complete Week 17 practice report."
+  ],
+  "lineup_effect": "Initial team $49,900 / $100 remaining; seven represented games. No previous Week 17 picks to revise.",
+  "change_triggers": [
+    "Adams activated and practicing team reps, a named QB change, or a new price/pool assignment: re-evaluate the pair and full budget.",
+    "Check actual Warren and Mumpfield targets/routes and quarterback availability once Week 17 reports exist."
+  ],
+  "carry_forward": [
+    "Check Adams’s participation and whether Mumpfield retains first-unit work. Check Tennessee’s protection and target distribution once current-week reports appear."
+  ],
+  "expectations": [
+    {
+      "id": "w17-mon-mumpfield-receiving-role",
+      "recorded_at": "2026-12-28T11:58:18Z",
+      "subject": "Konata Mumpfield / Rams receiving role",
+      "statement": "If Adams remains unavailable and Stafford and Mumpfield play unrestricted, expect Mumpfield to receive targets across multiple possessions.",
+      "support": "Six catches on 12 targets against Seattle; at least five catches in each of three games. Adams had begun practicing but could not complete team work before Week 16.",
+      "uncertainty": "The return window is open; Stafford threw 41 times in a loss. Neither the attempts nor the prior target count is assumed.",
+      "challenge": "Both start without limitation and Adams sits, yet Mumpfield sees only isolated or no targets.",
+      "observe": "Game-day active list, QB and receiver participation, targets by drive and Rams pass attempts. Do not substitute receiving yards for targets.",
+      "source_urls": [
+        "https://www.cbssports.com/nfl/teams/LAR/los-angeles-rams/",
+        "https://www.therams.com/news/sean-mcvay-on-davante-adams-not-playing-in-week-16-2026-against-seahawks-just-wasn-t-ready-yet"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=155989",
+      "retrieved_at": "2026-12-28T11:53:52Z",
+      "retrieved_at_toronto": "2026-12-28T06:53:52-05:00",
+      "publication_at": null,
+      "publication_display": null
+    },
+    {
+      "url": "https://www.draftkings.com/lobby/getcontests?sport=NFL",
+      "retrieved_at": "2026-12-28T11:53:08Z",
+      "retrieved_at_toronto": "2026-12-28T06:53:08-05:00",
+      "publication_at": null,
+      "publication_display": null
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-17",
+      "retrieved_at": "2026-12-28T11:53:54Z",
+      "retrieved_at_toronto": "2026-12-28T06:53:54-05:00",
+      "publication_at": null,
+      "publication_display": null
+    },
+    {
+      "url": "https://www.draftkings.com/help/rules/nfl",
+      "retrieved_at": "2026-12-28T11:53:25Z",
+      "retrieved_at_toronto": "2026-12-28T06:53:25-05:00",
+      "publication_at": null,
+      "publication_display": null
+    },
+    {
+      "url": "https://www.nfl.com/injuries/league/2026/reg17",
+      "retrieved_at": "2026-12-28T11:53:54Z",
+      "retrieved_at_toronto": "2026-12-28T06:53:54-05:00",
+      "publication_at": null,
+      "publication_display": null
+    },
+    {
+      "url": "https://www.cbssports.com/nfl/teams/LAR/los-angeles-rams/",
+      "retrieved_at": "2026-12-28T11:54:48Z",
+      "retrieved_at_toronto": "2026-12-28T06:54:48-05:00",
+      "publication_at": null,
+      "publication_display": "Multiple dated player updates following Dec 25 game"
+    },
+    {
+      "url": "https://www.therams.com/news/sean-mcvay-on-davante-adams-not-playing-in-week-16-2026-against-seahawks-just-wasn-t-ready-yet",
+      "retrieved_at": "2026-12-28T11:54:48Z",
+      "retrieved_at_toronto": "2026-12-28T06:54:48-05:00",
+      "publication_at": null,
+      "publication_display": "Dec 25, 2026 at 10:30 PM, team display"
+    },
+    {
+      "url": "https://static.www.nfl.com/image/upload/v1798406351/gamecenter/ac9e330f-4feb-11f1-abca-2c54536568a9.pdf",
+      "retrieved_at": "2026-12-28T11:54:47Z",
+      "retrieved_at_toronto": "2026-12-28T06:54:47-05:00",
+      "publication_at": null,
+      "publication_display": null
+    },
+    {
+      "url": "https://www.raiders.com/team/players-roster/ashton-jeanty/logs/",
+      "retrieved_at": "2026-12-28T11:54:48Z",
+      "retrieved_at_toronto": "2026-12-28T06:54:48-05:00",
+      "publication_at": null,
+      "publication_display": null
+    },
+    {
+      "url": "https://www.tennesseetitans.com/game-day/2026/reg-week16/titans-at-raiders/box-score",
+      "retrieved_at": "2026-12-28T11:54:48Z",
+      "retrieved_at_toronto": "2026-12-28T06:54:48-05:00",
+      "publication_at": null,
+      "publication_display": null
+    },
+    {
+      "url": "https://static.www.nfl.com/image/upload/v1798405451/gamecenter/ac9e4134-4feb-11f1-abca-2c54536568a9.pdf",
+      "retrieved_at": "2026-12-28T11:55:32Z",
+      "retrieved_at_toronto": "2026-12-28T06:55:32-05:00",
+      "publication_at": null,
+      "publication_display": null
+    },
+    {
+      "url": "https://www.buffalobills.com/team/players-roster/khalil-shakir/logs/",
+      "retrieved_at": "2026-12-28T11:54:48Z",
+      "retrieved_at_toronto": "2026-12-28T06:54:48-05:00",
+      "publication_at": null,
+      "publication_display": null
+    },
+    {
+      "url": "https://www.colts.com/team/players-roster/tyler-warren/logs/",
+      "retrieved_at": "2026-12-28T11:54:48Z",
+      "retrieved_at_toronto": "2026-12-28T06:54:48-05:00",
+      "publication_at": null,
+      "publication_display": null
+    },
+    {
+      "url": "https://static.www.nfl.com/image/upload/v1798406351/gamecenter/ac9e3e14-4feb-11f1-abca-2c54536568a9.pdf",
+      "retrieved_at": "2026-12-28T11:54:54Z",
+      "retrieved_at_toronto": "2026-12-28T06:54:54-05:00",
+      "publication_at": null,
+      "publication_display": null
+    },
+    {
+      "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=16",
+      "retrieved_at": "2026-12-28T11:53:10Z",
+      "retrieved_at_toronto": "2026-12-28T06:53:10-05:00",
+      "publication_at": null,
+      "publication_display": "Updated Dec 28, 2026, 06:53:08 ET"
+    },
+    {
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/issues/54#issuecomment-7947806029",
+      "publication_at": "2026-12-22T10:48:57Z",
+      "retrieval_precision": "read during this pass before decision; individual second not separately recorded"
+    }
+  ]
+}
