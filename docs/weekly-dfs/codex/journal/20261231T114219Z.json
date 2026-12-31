@@ -1,0 +1,323 @@
+{
+  "schema_version": "tiber-dfs-journal/v1",
+  "entries": [
+    {
+      "id": "2026-w17-20261231-backfields",
+      "kind": "scheduled_research",
+      "recorded_at": "2026-12-31T11:42:19Z",
+      "recorded_at_toronto": "2026-12-31T06:42:19-05:00",
+      "research_at": "2026-12-31T11:41:10Z",
+      "origin": "agent_chosen",
+      "origin_note": "Codex followed up Claude P-1’s workload concern with first-half splits and a McCaffrey comparison. No new operator player input.",
+      "snapshot_ids": [
+        "2026-w17-2026-12-30-daily",
+        "2026-w17-2026-12-31-daily"
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w17-2026-12-30-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/223b64792548894f75eb31d042082be174ec4a05/docs/weekly-dfs/codex/2026/week-17/daily/2026-12-30.json"
+        },
+        {
+          "snapshot_id": "2026-w17-2026-12-31-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/8622938ffb703ba9778edc3a7107ffd084f99572/docs/weekly-dfs/codex/2026/week-17/daily/2026-12-31.json"
+        }
+      ],
+      "title": "What survives a change at guard or center?",
+      "question": "Do Hubbard and Jeanty still justify $15,200 without last week’s long run or a teammate’s exit?",
+      "why_it_matters": "Rest and injury look alike in the league table. The two backfields also face changes up front.",
+      "findings": [
+        "Carolina and San Francisco identify Hubbard and McCaffrey as rest DNPs. Lewis (knee) missed practice and Simpkins (ankle) was limited. Lewis left before halftime in Pittsburgh. Hubbard had 11/31 by halftime and 16/93 afterward; removing the 59-yard run leaves 15/34 in the second half. This does not isolate blocking.",
+        "Weeks 14–16 team logs: Hubbard 31/19/27 carries and 2/3/2 receptions; McCaffrey 16/15/10 and 3/7/5. The difference is 36 carries in Hubbard’s favor versus eight extra catches for McCaffrey.",
+        "TIBER #54 and NFL gamebook: Jeanty led Washington only 9–7 in first-half carries, but 4–1 in catches. Washington was ruled out, then missed Wednesday with a concussion. The 19–7 final carry split overstates the gap with both involved. Linderbaum went to IR; Raiders list Zuhn at center and Cabeldue at right guard.",
+        "Stafford full, Adams DNP, Smith limited with Klubnik also taking reps. Watt rested; Pittsburgh named Allar. Blank DK tags on all nine do not resolve Sunday availability."
+      ],
+      "interpretation": "Hold both backs. Prefer Hubbard’s repeated carry lead to McCaffrey’s receiving advantage today. Jeanty’s passing role has support before the injury exit, unlike a claim of exclusive carries.",
+      "alternatives": [
+        "McCaffrey (SF RB/FLEX 45515045, PHI at SF, $8,000) for Hubbard: $49,600 / $400 left, still seven games. Three late slots rather than two; the LV–ARI pairing stays intact."
+      ],
+      "uncertainty": "Both backs face changes inside the offensive line. Hubbard’s 59-yard run hides 65 yards on his other 26 carries, and McCaffrey has more recent catches at $300 less.",
+      "lineup_effect": "Hold $49,900 across seven games, $100 left. No new endorsement or freeze.",
+      "change_triggers": [
+        "Reopen Hubbard versus McCaffrey if Hubbard’s own work is restricted or Carolina loses both guards at that spot.",
+        "Check Washington’s clearance, Vegas line starters and any Jeanty restriction. Revisit Mumpfield if Adams returns to team work; check Smith’s clearance separately from Wilson’s targets."
+      ],
+      "carry_forward": [
+        "Check participation and compare RB carries and targets before and after any exit. A long gain can mask limited production without disproving workload."
+      ],
+      "sources": [
+        {
+          "id": "pts",
+          "label": "Week 16 published DK scores",
+          "scope": "All eight games and player score comparison",
+          "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=16",
+          "retrieved_at": "2026-12-31T11:38:29Z",
+          "retrieved_at_toronto": "2026-12-31T06:38:29-05:00",
+          "publication_at": null,
+          "publication_display": "Updated Dec 31, 2026 06:38:26 ET"
+        },
+        {
+          "id": "rules",
+          "label": "DraftKings Classic",
+          "scope": "Roster, cap, offense, bonuses, DST and points allowed",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "retrieved_at": "2026-12-31T11:38:41Z",
+          "retrieved_at_toronto": "2026-12-31T06:38:41-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "csv",
+          "label": "DraftKings group 155989",
+          "scope": "Current IDs, salaries, eligibility, games and tags",
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=155989",
+          "retrieved_at": "2026-12-31T11:38:39Z",
+          "retrieved_at_toronto": "2026-12-31T06:38:39-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "sched",
+          "label": "NFL Week 17",
+          "scope": "Sunday kickoff and excluded windows",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-17",
+          "retrieved_at": "2026-12-31T11:38:43Z",
+          "retrieved_at_toronto": "2026-12-31T06:38:43-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "inj",
+          "label": "NFL Week 17 participation",
+          "scope": "Cross-check Wednesday participation; blank reason fields do not establish health",
+          "url": "https://www.nfl.com/injuries/league/2026/reg17",
+          "retrieved_at": "2026-12-31T11:38:43Z",
+          "retrieved_at_toronto": "2026-12-31T06:38:43-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "car",
+          "label": "Carolina practice table",
+          "scope": "Rest versus injury; Lewis and Simpkins",
+          "url": "https://www.panthers.com/team/injury-report/",
+          "retrieved_at": "2026-12-31T11:39:29Z",
+          "retrieved_at_toronto": "2026-12-31T06:39:29-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "pannews",
+          "label": "Carolina Wednesday report",
+          "scope": "Hubbard rest, both guards",
+          "url": "https://www.panthers.com/news/week-17-wednesday-injury-report-darren-waller-returns-to-the-field",
+          "retrieved_at": "2026-12-31T11:39:40Z",
+          "retrieved_at_toronto": "2026-12-31T06:39:40-05:00",
+          "publication_at": null,
+          "publication_display": "Dec 30, 2026 06:31 PM"
+        },
+        {
+          "id": "guard",
+          "label": "Carolina Monday update",
+          "scope": "Lewis left in first half and did not return",
+          "url": "https://www.panthers.com/news/dave-canales-damien-lewis-week-to-week-with-knee-injury",
+          "retrieved_at": "2026-12-31T11:40:14Z",
+          "retrieved_at_toronto": "2026-12-31T06:40:14-05:00",
+          "publication_at": null,
+          "publication_display": "Dec 28, 2026 01:27 PM"
+        },
+        {
+          "id": "carbook",
+          "label": "NFL Carolina at Pittsburgh",
+          "scope": "Full and first-half rushing; 59-yard run, fumbles and snaps",
+          "url": "https://static.www.nfl.com/image/upload/v1798406351/gamecenter/ac9e330f-4feb-11f1-abca-2c54536568a9.pdf",
+          "retrieved_at": "2026-12-31T11:39:54Z",
+          "retrieved_at_toronto": "2026-12-31T06:39:54-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "hb",
+          "label": "Carolina Hubbard log",
+          "scope": "Weeks 14–16 carries and receptions",
+          "url": "https://www.panthers.com/team/players-roster/chuba-hubbard/logs/",
+          "retrieved_at": "2026-12-31T11:39:39Z",
+          "retrieved_at_toronto": "2026-12-31T06:39:39-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "cmc",
+          "label": "San Francisco McCaffrey log",
+          "scope": "Weeks 14–16 carries and receptions",
+          "url": "https://www.49ers.com/team/players-roster/christian-mccaffrey/logs/",
+          "retrieved_at": "2026-12-31T11:39:28Z",
+          "retrieved_at_toronto": "2026-12-31T06:39:28-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "sf",
+          "label": "49ers practice table",
+          "scope": "Rest DNP against Philadelphia",
+          "url": "https://www.49ers.com/team/injury-report/",
+          "retrieved_at": "2026-12-31T11:39:39Z",
+          "retrieved_at_toronto": "2026-12-31T06:39:39-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "lvbook",
+          "label": "NFL Tennessee at Las Vegas",
+          "scope": "First-half split and receiving before Washington ruled out; full totals",
+          "url": "https://static.www.nfl.com/image/upload/v1798446328/gamecenter/ac9e442c-4feb-11f1-abca-2c54536568a9.pdf",
+          "retrieved_at": "2026-12-31T11:39:54Z",
+          "retrieved_at_toronto": "2026-12-31T06:39:54-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "lv",
+          "label": "Raiders practice table",
+          "scope": "Washington concussion, Wednesday DNP; Arizona participation",
+          "url": "https://www.raiders.com/team/injury-report/",
+          "retrieved_at": "2026-12-31T11:39:54Z",
+          "retrieved_at_toronto": "2026-12-31T06:39:54-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "lvtxn",
+          "label": "Raiders transactions",
+          "scope": "Linderbaum IR; Putnam signed",
+          "url": "https://www.raiders.com/team/transactions/",
+          "retrieved_at": "2026-12-31T11:40:12Z",
+          "retrieved_at_toronto": "2026-12-31T06:40:12-05:00",
+          "publication_at": null,
+          "publication_display": "Dec 29 transaction; posting time unknown"
+        },
+        {
+          "id": "lvdepth",
+          "label": "Raiders depth chart",
+          "scope": "Zuhn at center and Cabeldue at right guard; not confirmed starters",
+          "url": "https://www.raiders.com/team/depth-chart",
+          "retrieved_at": "2026-12-31T11:40:12Z",
+          "retrieved_at_toronto": "2026-12-31T06:40:12-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "lvnews",
+          "label": "Silver and Black Pride",
+          "scope": "Kubiak on line replacements",
+          "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/150371/raiders-news-tyler-linderbaum-season-ending-surgery",
+          "retrieved_at": "2026-12-31T11:40:14Z",
+          "retrieved_at_toronto": "2026-12-31T06:40:14-05:00",
+          "publication_at": null,
+          "publication_display": "Dec 28, 2026 3:29 PM EST"
+        },
+        {
+          "id": "lar",
+          "label": "Rams practice table",
+          "scope": "Tampa Bay week: Stafford and Adams",
+          "url": "https://www.therams.com/team/injury-report/",
+          "retrieved_at": "2026-12-31T11:39:39Z",
+          "retrieved_at_toronto": "2026-12-31T06:39:39-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "jetnews",
+          "label": "Jets quarterback report",
+          "scope": "Smith limited, both QBs getting work",
+          "url": "https://www.newyorkjets.com/news/jets-geno-smith-declares-if-doctors-clear-me-i-will-play-in-week-17-vs-vikings-12-30-2026",
+          "retrieved_at": "2026-12-31T11:39:40Z",
+          "retrieved_at_toronto": "2026-12-31T06:39:40-05:00",
+          "publication_at": null,
+          "publication_display": "Dec 30, 2026 03:30 PM"
+        },
+        {
+          "id": "pitnews",
+          "label": "Pittsburgh practice report",
+          "scope": "Watt rest and Allar named starter",
+          "url": "https://www.steelers.com/news/week-17-injury-report-titans",
+          "retrieved_at": "2026-12-31T11:39:39Z",
+          "retrieved_at_toronto": "2026-12-31T06:39:39-05:00",
+          "publication_at": null,
+          "publication_display": "Dec 30, 2026 04:33 PM"
+        },
+        {
+          "id": "tib",
+          "label": "TIBER #54 Week 16 review",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/issues/54#issuecomment-8182193684",
+          "scope": "Descriptive workload split only, checked against gamebook; no PPR score or projection imported.",
+          "publication_at": "2026-12-29T10:18:21Z",
+          "retrieved_at": "2026-12-31T11:39:27Z",
+          "retrieved_at_toronto": "2026-12-31T06:39:27-05:00"
+        },
+        {
+          "id": "prior",
+          "label": "Wednesday archived baseline",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/223b64792548894f75eb31d042082be174ec4a05/docs/weekly-dfs/codex/2026/week-17/daily/2026-12-30.json",
+          "scope": "Prior role evidence and embedded sources retained at their original cutoffs",
+          "publication_at": null,
+          "retrieved_at": "2026-12-31T11:40:34Z",
+          "retrieved_at_toronto": "2026-12-31T06:40:34-05:00"
+        },
+        {
+          "id": "pr43",
+          "label": "PR #43",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/pull/43",
+          "scope": "Stage and operator updates checked",
+          "publication_at": null,
+          "retrieved_at": "2026-12-31T11:40:34Z",
+          "retrieved_at_toronto": "2026-12-31T06:40:34-05:00"
+        },
+        {
+          "id": "pr144",
+          "label": "PR #144",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/pull/144",
+          "scope": "Stage and operator updates checked",
+          "publication_at": null,
+          "retrieved_at": "2026-12-31T11:40:34Z",
+          "retrieved_at_toronto": "2026-12-31T06:40:34-05:00"
+        }
+      ],
+      "expectations": [
+        {
+          "id": "w17-thu-hubbard-carry-lead",
+          "subject": "Chuba Hubbard",
+          "recorded_at": "2026-12-31T11:42:19Z",
+          "statement": "If unrestricted, Hubbard leads Carolina backs in carries despite the guard changes.",
+          "support": "27 carries to Brooks’ six, rest rather than injury on Wednesday.",
+          "challenge": "Another Carolina back matches or exceeds his carries while both remain available.",
+          "uncertainty": "Line health and fumbles could affect usage and efficiency differently.",
+          "observe": "Compare RB attempts and participation by half, interruptions and longest gain separately.",
+          "source_urls": [
+            "https://www.panthers.com/news/week-17-wednesday-injury-report-darren-waller-returns-to-the-field",
+            "https://www.panthers.com/news/dave-canales-damien-lewis-week-to-week-with-knee-injury",
+            "https://static.www.nfl.com/image/upload/v1798406351/gamecenter/ac9e330f-4feb-11f1-abca-2c54536568a9.pdf",
+            "https://www.panthers.com/team/players-roster/chuba-hubbard/logs/"
+          ]
+        },
+        {
+          "id": "w17-thu-jeanty-targets",
+          "subject": "Ashton Jeanty",
+          "recorded_at": "2026-12-31T11:42:19Z",
+          "statement": "If unrestricted, Jeanty leads Raiders backs in targets even if Washington plays.",
+          "support": "Four first-half catches versus one and seven full-game targets versus one for Washington.",
+          "challenge": "Another back matches or exceeds his targets with Jeanty available throughout.",
+          "uncertainty": "Washington’s status and the replacement center may change protection duties. If Washington sits the shared-backfield condition is untested.",
+          "observe": "Check active players, interruptions and RB targets by half; separate catches from targets and do not infer routes.",
+          "source_urls": [
+            "https://static.www.nfl.com/image/upload/v1798446328/gamecenter/ac9e442c-4feb-11f1-abca-2c54536568a9.pdf",
+            "https://www.raiders.com/team/injury-report/",
+            "https://www.raiders.com/team/transactions/",
+            "https://www.raiders.com/team/depth-chart",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/issues/54#issuecomment-8182193684"
+          ]
+        }
+      ]
+    }
+  ]
+}
