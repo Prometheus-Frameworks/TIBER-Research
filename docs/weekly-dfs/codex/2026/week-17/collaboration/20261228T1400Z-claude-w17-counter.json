@@ -1,0 +1,27 @@
+{
+  "cycle": "2026-W17 / 155989",
+  "round": 1,
+  "id": "2026-w17-r1-claude-counter-p1",
+  "editor": "Claude",
+  "decision_at": "2026-12-28T14:00:00Z",
+  "evidence": "DraftKings export statuses only; no reliable 2026 Week 17 practice reports found",
+  "answers": "https://github.com/Prometheus-Frameworks/TIBER-Research/pull/43#issuecomment-8149487970",
+  "candidate_input": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/388726d79b9886a06e9aab7fa3f94e4276ef7f25/docs/weekly-dfs/codex/2026/week-17/daily/2026-12-28.json",
+  "changes": [],
+  "lineup": [
+    ["QB", "Matthew Stafford", 5400],
+    ["RB", "Chuba Hubbard", 8300],
+    ["RB", "Ashton Jeanty", 6900],
+    ["WR", "Konata Mumpfield", 4800],
+    ["WR", "Garrett Wilson", 6500],
+    ["WR", "Khalil Shakir", 5900],
+    ["TE", "Tyler Warren", 4400],
+    ["FLEX", "Harrison Wallace III", 4900],
+    ["DST", "Steelers", 2800]
+  ],
+  "salary_total": 49900,
+  "salary_remaining": 100,
+  "exposure": "Codex picks read before drafting; not an independent v1",
+  "freeze": false,
+  "endorsement": false
+}
