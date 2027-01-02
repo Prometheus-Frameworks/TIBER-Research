@@ -1,9 +1,9 @@
 {
   "schema_version": "tiber-dfs-site/v1",
-  "updated_at": "2027-01-01T11:47:27Z",
+  "updated_at": "2027-01-02T11:14:00Z",
   "title": "TIBER DFS Research Arena",
   "timezone": "America/Toronto",
-  "next_scheduled_date": "2027-01-02",
+  "next_scheduled_date": "2027-01-03",
   "research_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/pull/144",
   "protocol_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/codex/weekly-dfs-2026-week-06/docs/weekly-dfs/codex/EXPERIMENT.md",
   "snapshots": [
@@ -26037,9 +26037,290 @@
       "previous_snapshot_id": "2026-w17-2026-12-31-daily",
       "classification": "unchanged",
       "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a0f95dce5ae8a6fa1b5bf486aad7f7e635715721/docs/weekly-dfs/codex/2026/week-17/daily/2027-01-01.json"
+    },
+    {
+      "id": "2026-w17-2027-01-02-daily",
+      "date": "2027-01-02",
+      "recorded_at": "2027-01-02T11:12:16Z",
+      "recorded_at_toronto": "2027-01-02T06:12:16-05:00",
+      "time_precision": "second",
+      "order": 6,
+      "label": "Saturday · Codex moves Kaelon Black to FLEX",
+      "kind": "daily",
+      "status": "complete",
+      "season": 2026,
+      "week": 17,
+      "slate_date": "2027-01-03",
+      "slate_label": "Sunday main · 11 games · group 155989",
+      "platform": "DraftKings",
+      "salary_cap": 50000,
+      "salary_total": 50000,
+      "salary_remaining": 0,
+      "projected_total": null,
+      "projection": null,
+      "actual_total": null,
+      "frozen": false,
+      "official_pool_verified": true,
+      "picks": [
+        {
+          "slot": "QB",
+          "position": "QB",
+          "player": "Matthew Stafford",
+          "team": "LAR",
+          "opponent": "TB",
+          "home": false,
+          "official_id": "45514976",
+          "salary": 5400,
+          "game_info": "LAR@TB 01/03/2027 01:00PM ET",
+          "roster_eligibility": "QB",
+          "status_at_export": null,
+          "salary_verified_at": "2027-01-02T11:09:19Z",
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Stafford practiced fully all week; Adams is out. Keep the $10,200 pairing despite last week’s low passing efficiency.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=155989",
+            "https://www.cbssports.com/nfl/teams/LAR/los-angeles-rams/",
+            "https://www.therams.com/team/injury-report/"
+          ]
+        },
+        {
+          "slot": "RB",
+          "position": "RB",
+          "player": "Chuba Hubbard",
+          "team": "CAR",
+          "opponent": "SEA",
+          "home": true,
+          "official_id": "45515043",
+          "salary": 8300,
+          "game_info": "SEA@CAR 01/03/2027 01:00PM ET",
+          "roster_eligibility": "RB/FLEX",
+          "status_at_export": null,
+          "salary_verified_at": "2027-01-02T11:09:19Z",
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Both guards out, Ekwonu moves inside. Keep Hubbard’s 77 carries over three games despite Seattle’s 3.6 yards allowed per rush. No bonus assumed.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=155989",
+            "https://static.www.nfl.com/image/upload/v1798406351/gamecenter/ac9e330f-4feb-11f1-abca-2c54536568a9.pdf",
+            "https://www.panthers.com/team/injury-report/",
+            "https://www.panthers.com/news/week-17-wednesday-injury-report-darren-waller-returns-to-the-field",
+            "https://www.panthers.com/news/dave-canales-damien-lewis-week-to-week-with-knee-injury",
+            "https://www.panthers.com/team/players-roster/chuba-hubbard/logs/",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/issues/212#issuecomment-8198696545",
+            "https://www.panthers.com/news/week-17-friday-injury-report-three-ruled-out-for-seahawks",
+            "https://www.nfl.com/stats/team-stats/defense/rushing/2026/reg/all"
+          ]
+        },
+        {
+          "slot": "RB",
+          "position": "RB",
+          "player": "Ashton Jeanty",
+          "team": "LV",
+          "opponent": "ARI",
+          "home": false,
+          "official_id": "45515057",
+          "salary": 6900,
+          "game_info": "LV@ARI 01/03/2027 04:05PM ET",
+          "roster_eligibility": "RB/FLEX",
+          "status_at_export": null,
+          "salary_verified_at": "2027-01-02T11:09:19Z",
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Washington is out. Jeanty had four catches even before Washington’s Week 16 exit. A changed line still limits the rushing case.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=155989",
+            "https://www.raiders.com/team/players-roster/ashton-jeanty/logs/",
+            "https://www.tennesseetitans.com/game-day/2026/reg-week16/titans-at-raiders/box-score",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/issues/54#issuecomment-7947806029",
+            "https://static.www.nfl.com/image/upload/v1798446328/gamecenter/ac9e442c-4feb-11f1-abca-2c54536568a9.pdf",
+            "https://www.raiders.com/team/injury-report/",
+            "https://www.raiders.com/team/transactions/",
+            "https://www.raiders.com/team/depth-chart",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/issues/54#issuecomment-8182193684",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a0f95dce5ae8a6fa1b5bf486aad7f7e635715721/docs/weekly-dfs/codex/2026/week-17/daily/2027-01-01.json"
+          ]
+        },
+        {
+          "slot": "WR",
+          "position": "WR",
+          "player": "Konata Mumpfield",
+          "team": "LAR",
+          "opponent": "TB",
+          "home": false,
+          "official_id": "45515365",
+          "salary": 4800,
+          "game_info": "LAR@TB 01/03/2027 01:00PM ET",
+          "roster_eligibility": "WR/FLEX",
+          "status_at_export": null,
+          "salary_verified_at": "2027-01-02T11:09:19Z",
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Adams ruled out; retain the $4,800 receiver after 12 targets without assuming a repeat.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=155989",
+            "https://www.cbssports.com/nfl/teams/LAR/los-angeles-rams/",
+            "https://www.therams.com/news/sean-mcvay-on-davante-adams-not-playing-in-week-16-2026-against-seahawks-just-wasn-t-ready-yet",
+            "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-mcvay-its-less-likely-than-likely-davante-adams-will-return-vs-bucs-on-sunday",
+            "https://www.therams.com/news/injury-updates-sean-mcvay-says-less-likely-than-likely-davante-adams-will-be-available-for-week-17-at-bucs",
+            "https://www.therams.com/team/injury-report/"
+          ]
+        },
+        {
+          "slot": "WR",
+          "position": "WR",
+          "player": "Garrett Wilson",
+          "team": "NYJ",
+          "opponent": "MIN",
+          "home": true,
+          "official_id": "45515327",
+          "salary": 6500,
+          "game_info": "MIN@NYJ 01/03/2027 01:00PM ET",
+          "roster_eligibility": "WR/FLEX",
+          "status_at_export": null,
+          "salary_verified_at": "2027-01-02T11:09:19Z",
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Smith questionable, Klubnik next. Wilson caught short and deep balls from Klubnik in relief; a switch alone does not remove the role.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=155989",
+            "https://static.www.nfl.com/image/upload/v1798405451/gamecenter/ac9e4134-4feb-11f1-abca-2c54536568a9.pdf",
+            "https://abc7ny.com/post/glenn-says-smith-is-jets-qb1-healthy-despite-klubniks-strong-showing/20202127/",
+            "https://www.newyorkjets.com/news/jets-notebook-geno-smith-injury-update-cade-klubnik-12-28-2026",
+            "https://www.newyorkjets.com/news/jets-geno-smith-declares-if-doctors-clear-me-i-will-play-in-week-17-vs-vikings-12-30-2026",
+            "https://www.newyorkjets.com/team/injury-report/",
+            "https://www.newyorkjets.com/news/geno-smith-questionable-jets-vs-vikings-01-01-2027",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a0f95dce5ae8a6fa1b5bf486aad7f7e635715721/docs/weekly-dfs/codex/2026/week-17/daily/2027-01-01.json"
+          ]
+        },
+        {
+          "slot": "WR",
+          "position": "WR",
+          "player": "Khalil Shakir",
+          "team": "BUF",
+          "opponent": "MIA",
+          "home": false,
+          "official_id": "45515339",
+          "salary": 5900,
+          "game_info": "BUF@MIA 01/03/2027 01:00PM ET",
+          "roster_eligibility": "WR/FLEX",
+          "status_at_export": null,
+          "salary_verified_at": "2027-01-02T11:09:19Z",
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Retain the previous three-game reception evidence (9, 5, 7), without requiring a yardage bonus.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=155989",
+            "https://www.buffalobills.com/team/players-roster/khalil-shakir/logs/",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/223b64792548894f75eb31d042082be174ec4a05/docs/weekly-dfs/codex/2026/week-17/daily/2026-12-30.json",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/8622938ffb703ba9778edc3a7107ffd084f99572/docs/weekly-dfs/codex/2026/week-17/daily/2026-12-31.json",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a0f95dce5ae8a6fa1b5bf486aad7f7e635715721/docs/weekly-dfs/codex/2026/week-17/daily/2027-01-01.json"
+          ]
+        },
+        {
+          "slot": "TE",
+          "position": "TE",
+          "player": "Tyler Warren",
+          "team": "IND",
+          "opponent": "CLE",
+          "home": false,
+          "official_id": "45515745",
+          "salary": 4400,
+          "game_info": "IND@CLE 01/03/2027 01:00PM ET",
+          "roster_eligibility": "TE/FLEX",
+          "status_at_export": null,
+          "salary_verified_at": "2027-01-02T11:09:19Z",
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Eight and seven catches in the last two games support Warren without concentrating a third salary on the Rams.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=155989",
+            "https://www.colts.com/team/players-roster/tyler-warren/logs/",
+            "https://www.therams.com/news/sean-mcvay-on-davante-adams-not-playing-in-week-16-2026-against-seahawks-just-wasn-t-ready-yet",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/223b64792548894f75eb31d042082be174ec4a05/docs/weekly-dfs/codex/2026/week-17/daily/2026-12-30.json",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/8622938ffb703ba9778edc3a7107ffd084f99572/docs/weekly-dfs/codex/2026/week-17/daily/2026-12-31.json",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a0f95dce5ae8a6fa1b5bf486aad7f7e635715721/docs/weekly-dfs/codex/2026/week-17/daily/2027-01-01.json"
+          ]
+        },
+        {
+          "slot": "FLEX",
+          "position": "RB",
+          "player": "Kaelon Black",
+          "team": "SF",
+          "opponent": "PHI",
+          "home": true,
+          "official_id": "45515101",
+          "salary": 5000,
+          "game_info": "PHI@SF 01/03/2027 04:25PM ET",
+          "roster_eligibility": "RB/FLEX",
+          "status_at_export": null,
+          "projected_points": null,
+          "actual_points": null,
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=155989",
+            "https://www.nfl.com/injuries/league/2026/reg17",
+            "https://www.49ers.com/news/mccaffrey-among-five-ruled-out-lenoir-set-to-return-vs-eagles-practice-report-phivssf",
+            "https://www.49ers.com/team/depth-chart",
+            "https://www.49ers.com/team/players-roster/kaelon-black/logs/",
+            "https://www.49ers.com/team/players-roster/jordan-james/logs/",
+            "https://www.nflgsis.com/2026/REG/07/60273/Gamebook.pdf",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/issues/41#issuecomment-8295495078"
+          ],
+          "salary_verified_at": "2027-01-02T11:09:19Z",
+          "rationale": "McCaffrey out. Black leads James 112–15 in carries through Week 16 and took four of five halfback runs in the Atlanta second quarter. Passing work remains open."
+        },
+        {
+          "slot": "DST",
+          "position": "DST",
+          "player": "Steelers",
+          "team": "PIT",
+          "opponent": "TEN",
+          "home": false,
+          "official_id": "45516002",
+          "salary": 2800,
+          "game_info": "PIT@TEN 01/03/2027 01:00PM ET",
+          "roster_eligibility": "DST",
+          "status_at_export": null,
+          "salary_verified_at": "2027-01-02T11:09:19Z",
+          "projected_points": null,
+          "actual_points": null,
+          "rationale": "Watt and Herbig both practiced fully Friday. Ward took four sacks in three straight games; no turnover return assumed.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=155989",
+            "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=16",
+            "https://www.tennesseetitans.com/game-day/2026/reg-week16/titans-at-raiders/box-score",
+            "https://www.tennesseetitans.com/team/players-roster/cam-ward/logs/",
+            "https://www.steelers.com/news/week-17-injury-report-titans",
+            "https://www.tennesseetitans.com/team/injury-report/",
+            "https://www.steelers.com/team/players-roster/drew-allar/logs/",
+            "https://www.steelers.com/news/week-17-blog-bringing-energy-to-the-d",
+            "https://www.nfl.com/stats/team-stats/defense/passing/2026/reg/all",
+            "https://static.www.nfl.com/image/upload/v1798406351/gamecenter/ac9e330f-4feb-11f1-abca-2c54536568a9.pdf",
+            "https://static.www.nfl.com/image/upload/v1798446328/gamecenter/ac9e442c-4feb-11f1-abca-2c54536568a9.pdf",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a0f95dce5ae8a6fa1b5bf486aad7f7e635715721/docs/weekly-dfs/codex/2026/week-17/daily/2027-01-01.json"
+          ]
+        }
+      ],
+      "summary": "Codex revises Friday’s nine after McCaffrey was ruled out. Black replaces Wallace; Hubbard retained after checking both guard absences. Claude P-2 backed the previous nine, not this change. No independent Claude v1 or Grok questions; not frozen.",
+      "counterargument": "Wallace had seven targets and earns a point per catch. James could take passing downs or close carries, Guerendo may be activated and San Francisco is missing Puni. A rushing lead alone might not beat Wallace.",
+      "revisions": [
+        {
+          "slot": "FLEX",
+          "from": "Harrison Wallace III",
+          "to": "Kaelon Black",
+          "out": "Harrison Wallace III",
+          "in": "Kaelon Black",
+          "salary_delta": 100,
+          "classification": "new_evidence",
+          "reason": "McCaffrey is out. Black has the stronger carry history over James; switch from a second LV–ARI slot to a separate game."
+        }
+      ],
+      "previous_snapshot_id": "2026-w17-2027-01-01-daily",
+      "classification": "new_evidence",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/eb19be50ac4b2ce5b71f52d24af42a1db84cb32b/docs/weekly-dfs/codex/2026/week-17/daily/2027-01-02.json"
     }
   ],
-  "archive_commit": "b81f21aa07116251cbb7e21b7893520946804ee0",
+  "archive_commit": "28fde0c414c5d2094f3f18d2db8993f4491d8731",
   "journal": [
     {
       "kind": "later_annotation",
@@ -49786,6 +50067,331 @@
         }
       ],
       "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/b81f21aa07116251cbb7e21b7893520946804ee0/docs/weekly-dfs/codex/journal/20270101T114620Z.json"
+    },
+    {
+      "id": "2026-w17-20270102-black",
+      "kind": "scheduled_research",
+      "recorded_at": "2027-01-02T11:13:17Z",
+      "recorded_at_toronto": "2027-01-02T06:13:17-05:00",
+      "research_at": "2027-01-02T11:12:16Z",
+      "origin": "mixed",
+      "origin_note": "Prior operator interest and the public #41 checkpoint made Black salient. Codex chose this comparison and swap. Claude’s P-2 favored Wallace before the new designation. No operator override.",
+      "snapshot_ids": [
+        "2026-w17-2027-01-01-daily",
+        "2026-w17-2027-01-02-daily"
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w17-2027-01-01-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a0f95dce5ae8a6fa1b5bf486aad7f7e635715721/docs/weekly-dfs/codex/2026/week-17/daily/2027-01-01.json"
+        },
+        {
+          "snapshot_id": "2026-w17-2027-01-02-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/eb19be50ac4b2ce5b71f52d24af42a1db84cb32b/docs/weekly-dfs/codex/2026/week-17/daily/2027-01-02.json"
+        }
+      ],
+      "title": "Black or Wallace after McCaffrey was ruled out?",
+      "question": "Does likely first access to carries justify leaving Wallace’s established receiving role?",
+      "why_it_matters": "The move uses the remaining $100 and removes the second LV–ARI slot.",
+      "findings": [
+        "49ers rule McCaffrey out. Both Black and James are expected to play more. Depth chart lists Black next. NFL and team say Guerendo questionable pending activation despite the DK OUT tag. Puni out; Eagles DT Carter doubtful. Neither game-day status nor a specific split is inferred from salary tags.",
+        "TIBER #41 identifies a short precedent. Team logs show 112 carries and eight catches for Black versus 15 carries for James through Week 16. In Atlanta Q2, Black carried four times for 37 yards including one 30-yard score and a lost fumble. James carried once and caught the only halfback target. In Q1 Black had two unsuccessful runs from the one. This is not a full-game trial without McCaffrey.",
+        "Wallace caught four of seven targets for 42 yards with Beck plus eight rushing yards last game. His earlier five catches for 84 yards against the Jets support a credible receiving alternative. The extra $100 buys a different role, not a certain upgrade.",
+        "Carolina ruled out Lewis and Simpkins; Ekwonu moves to left guard. Hubbard practiced fully. Weeks 14–16: 77 Hubbard carries vs Cook’s 50; seven catches each. Seattle allowed 3.6 yards per rush, Miami 3.7, team aggregates. TIBER #212: Brooks also ran from inside the five last game; no exclusive goal-line role credited.",
+        "Adams OUT (export IR), Stafford full, Smith questionable with Klubnik identified as next up, Washington OUT, Watt and Herbig full. Sunday inactives not yet established."
+      ],
+      "interpretation": "Prefer Black’s opportunity to lead the rushing work over Wallace’s better-established target path. Do not transfer McCaffrey’s receiving role. Retain Hubbard despite line risk: sustained carry volume, no clear receiving advantage for Cook in that window and no need to concentrate another slot on Buffalo.",
+      "alternatives": [
+        "Friday’s Wallace nine: $49,900/$100, seven games, two in LV–ARI. Black at FLEX adds PHI–SF and keeps two afternoon starts after 4 p.m. Cook ($7,900 BUF RB/FLEX 45515047) for Hubbard with Black: $49,600/$400, seven games and $13,800 on Buffalo with Shakir."
+      ],
+      "uncertainty": "Wallace had seven targets and earns a point per catch. James could take passing downs or close carries, Guerendo may be activated and San Francisco is missing Puni. A rushing lead alone might not beat Wallace.",
+      "lineup_effect": "FLEX Wallace to Black, +$100. Eight games, $50,000 spent. Unfrozen Codex proposal.",
+      "change_triggers": [
+        "Check activation, availability and any team report favoring James or a broad rotation before cutoff. Prefer Wallace again if Black is limited or lacks the expected early-down lead. Late-window inactives after freeze are observations only.",
+        "Recheck Carolina line assignment and workload restrictions, Jets starter and Steelers edge availability."
+      ],
+      "carry_forward": [
+        "Check the original Wallace expectation even if he leaves the final nine. Grade rushing lead separately from catch volume, touchdowns and the actual score delta."
+      ],
+      "sources": [
+        {
+          "id": "pts",
+          "label": "Week 16 published DK FP",
+          "scope": "8 games final. All versions compared; Freiermuth inactive zero retained.",
+          "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=16",
+          "retrieved_at": "2027-01-02T11:08:06Z",
+          "retrieved_at_toronto": "2027-01-02T06:08:06-05:00",
+          "publication_at": null,
+          "publication_display": "Updated Jan 2 2027 06:08:04 ET"
+        },
+        {
+          "id": "csv",
+          "label": "DraftKings group 155989",
+          "scope": "Official salaries, eligibility, status and games",
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=155989",
+          "retrieved_at": "2027-01-02T11:09:19Z",
+          "retrieved_at_toronto": "2027-01-02T06:09:19-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "rules",
+          "label": "DraftKings Classic",
+          "scope": "Roster, scoring including bonuses, returns and DST points allowed",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "retrieved_at": "2027-01-02T11:09:21Z",
+          "retrieved_at_toronto": "2027-01-02T06:09:21-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "sched",
+          "label": "NFL schedule",
+          "scope": "Week 17 date, time and exclusions",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-17",
+          "retrieved_at": "2027-01-02T11:09:23Z",
+          "retrieved_at_toronto": "2027-01-02T06:09:23-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "inj",
+          "label": "NFL injury report",
+          "scope": "Friday designations, including Puni OUT, Carter doubtful, Guerendo questionable",
+          "url": "https://www.nfl.com/injuries/league/2026/reg17",
+          "retrieved_at": "2027-01-02T11:09:26Z",
+          "retrieved_at_toronto": "2027-01-02T06:09:26-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "sf",
+          "label": "49ers Friday report",
+          "scope": "McCaffrey out; both backups and possible PUP activation",
+          "url": "https://www.49ers.com/news/mccaffrey-among-five-ruled-out-lenoir-set-to-return-vs-eagles-practice-report-phivssf",
+          "retrieved_at": "2027-01-02T11:09:21Z",
+          "retrieved_at_toronto": "2027-01-02T06:09:21-05:00",
+          "publication_at": null,
+          "publication_display": "Jan 01 2027 03:40 PM"
+        },
+        {
+          "id": "sfchart",
+          "label": "49ers depth chart",
+          "scope": "Order, not promised work",
+          "url": "https://www.49ers.com/team/depth-chart",
+          "retrieved_at": "2027-01-02T11:11:11Z",
+          "retrieved_at_toronto": "2027-01-02T06:11:11-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "black",
+          "label": "49ers Black log",
+          "scope": "Season through Week 16",
+          "url": "https://www.49ers.com/team/players-roster/kaelon-black/logs/",
+          "retrieved_at": "2027-01-02T11:09:58Z",
+          "retrieved_at_toronto": "2027-01-02T06:09:58-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "james",
+          "label": "49ers James log",
+          "scope": "Season through Week 16",
+          "url": "https://www.49ers.com/team/players-roster/jordan-james/logs/",
+          "retrieved_at": "2027-01-02T11:09:59Z",
+          "retrieved_at_toronto": "2027-01-02T06:09:59-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "book",
+          "label": "NFL SF at Atlanta",
+          "scope": "Week 7 Q1 goal-line series and Q2 before McCaffrey returned",
+          "url": "https://www.nflgsis.com/2026/REG/07/60273/Gamebook.pdf",
+          "retrieved_at": "2027-01-02T11:10:29Z",
+          "retrieved_at_toronto": "2027-01-02T06:10:29-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "wall",
+          "label": "Cardinals Wallace log",
+          "scope": "Recent receiving production",
+          "url": "https://www.azcardinals.com/team/players-roster/harrison-wallace-iii/logs/",
+          "retrieved_at": "2027-01-02T11:10:00Z",
+          "retrieved_at_toronto": "2027-01-02T06:10:00-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "azbook",
+          "label": "NFL Arizona at New Orleans",
+          "scope": "Week 16 targets and rushing",
+          "url": "https://static.www.nfl.com/image/upload/v1798406351/gamecenter/ac9e3e14-4feb-11f1-abca-2c54536568a9.pdf",
+          "retrieved_at": "2027-01-02T11:10:31Z",
+          "retrieved_at_toronto": "2027-01-02T06:10:31-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "jet",
+          "label": "Jets notebook",
+          "scope": "Smith questionable; Klubnik if unavailable",
+          "url": "https://www.newyorkjets.com/news/geno-smith-questionable-jets-vs-vikings-01-01-2027",
+          "retrieved_at": "2027-01-02T11:09:21Z",
+          "retrieved_at_toronto": "2027-01-02T06:09:21-05:00",
+          "publication_at": null,
+          "publication_display": "Jan 01 2027 04:30 PM"
+        },
+        {
+          "id": "can",
+          "label": "Panthers Friday report",
+          "scope": "Both guards out; Ekwonu slides inside",
+          "url": "https://www.panthers.com/news/week-17-friday-injury-report-three-ruled-out-for-seahawks",
+          "retrieved_at": "2027-01-02T11:11:22Z",
+          "retrieved_at_toronto": "2027-01-02T06:11:22-05:00",
+          "publication_at": null,
+          "publication_display": "Jan 01 2027 04:00 PM"
+        },
+        {
+          "id": "car",
+          "label": "Carolina participation",
+          "scope": "Hubbard full",
+          "url": "https://www.panthers.com/team/injury-report/",
+          "retrieved_at": "2027-01-02T11:09:59Z",
+          "retrieved_at_toronto": "2027-01-02T06:09:59-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "hb",
+          "label": "Hubbard log",
+          "scope": "Weeks 14–16",
+          "url": "https://www.panthers.com/team/players-roster/chuba-hubbard/logs/",
+          "retrieved_at": "2027-01-02T11:11:10Z",
+          "retrieved_at_toronto": "2027-01-02T06:11:10-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "cook",
+          "label": "Cook log",
+          "scope": "Weeks 14–16",
+          "url": "https://www.buffalobills.com/team/players-roster/james-cook/logs/",
+          "retrieved_at": "2027-01-02T11:11:11Z",
+          "retrieved_at_toronto": "2027-01-02T06:11:11-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "front",
+          "label": "NFL team rushing defense",
+          "scope": "Season YPC allowed, not individual prognosis",
+          "url": "https://www.nfl.com/stats/team-stats/defense/rushing/2026/reg/all",
+          "retrieved_at": "2027-01-02T11:11:12Z",
+          "retrieved_at_toronto": "2027-01-02T06:11:12-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "pit",
+          "label": "Steelers Friday",
+          "scope": "Watt and Herbig full",
+          "url": "https://www.steelers.com/news/week-17-injury-report-titans",
+          "retrieved_at": "2027-01-02T11:11:22Z",
+          "retrieved_at_toronto": "2027-01-02T06:11:22-05:00",
+          "publication_at": null,
+          "publication_display": "Jan 01 2027 02:08 PM"
+        },
+        {
+          "id": "lv",
+          "label": "Raiders",
+          "scope": "Washington out",
+          "url": "https://www.raiders.com/team/injury-report/",
+          "retrieved_at": "2027-01-02T11:11:22Z",
+          "retrieved_at_toronto": "2027-01-02T06:11:22-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "lar",
+          "label": "Rams",
+          "scope": "Adams out, Stafford full",
+          "url": "https://www.therams.com/team/injury-report/",
+          "retrieved_at": "2027-01-02T11:11:22Z",
+          "retrieved_at_toronto": "2027-01-02T06:11:22-05:00",
+          "publication_at": null,
+          "publication_display": null
+        },
+        {
+          "id": "t41",
+          "label": "TIBER #41",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/issues/41#issuecomment-8295495078",
+          "scope": "Black carry-lead hypothesis and Q2 precedent only. Separate PPR rules and estimates not imported.",
+          "publication_at": "2027-01-02T01:13:48Z",
+          "retrieved_at": "2027-01-02T11:09:57Z",
+          "retrieved_at_toronto": "2027-01-02T06:09:57-05:00"
+        },
+        {
+          "id": "goals",
+          "label": "TIBER #212",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/issues/212#issuecomment-8198696545",
+          "scope": "Close carries for Cook and Hubbard",
+          "publication_at": "2026-12-29T20:20:53Z",
+          "retrieved_at": "2027-01-02T11:11:09Z",
+          "retrieved_at_toronto": "2027-01-02T06:11:09-05:00"
+        },
+        {
+          "id": "prev",
+          "label": "Friday",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a0f95dce5ae8a6fa1b5bf486aad7f7e635715721/docs/weekly-dfs/codex/2026/week-17/daily/2027-01-01.json",
+          "scope": "Prior evidence retained at its own cutoffs",
+          "publication_at": null,
+          "retrieved_at": "2027-01-02T11:10:28Z",
+          "retrieved_at_toronto": "2027-01-02T06:10:28-05:00"
+        },
+        {
+          "id": "page5",
+          "label": "PR 43",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/pull/43#issuecomment-8280289265",
+          "scope": "Existing Grok request",
+          "publication_at": "2027-01-01T11:47:17Z",
+          "retrieved_at": "2027-01-02T11:10:28Z",
+          "retrieved_at_toronto": "2027-01-02T06:10:28-05:00"
+        },
+        {
+          "id": "c144",
+          "label": "PR 144",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/pull/144",
+          "scope": "Successor status and contributions",
+          "publication_at": null,
+          "retrieved_at": "2027-01-02T11:08:01Z",
+          "retrieved_at_toronto": "2027-01-02T06:08:01-05:00"
+        }
+      ],
+      "expectations": [
+        {
+          "id": "w17-sat-black-carry-lead",
+          "subject": "Kaelon Black",
+          "recorded_at": "2027-01-02T11:13:17Z",
+          "statement": "With McCaffrey out, if Black is active and unrestricted, expect him to lead SF halfbacks outright in carries.",
+          "support": "Black listed ahead of James, 112 to 15 carries and four of five halfback runs in Atlanta Q2.",
+          "challenge": "James or another halfback ties or exceeds Black’s carries with Black available throughout.",
+          "uncertainty": "Both backs are expected to play more. Guerendo activation, Puni absence and passing-down duties matter. No receiving or goal-line monopoly assumed.",
+          "observe": "Check actives and interruptions. Count carries by halfback and half, separate QB/FB/WR attempts, then targets, close carries, longest gain and DK points versus Wallace. Mark interrupted role unassessable.",
+          "source_urls": [
+            "https://www.nfl.com/injuries/league/2026/reg17",
+            "https://www.49ers.com/news/mccaffrey-among-five-ruled-out-lenoir-set-to-return-vs-eagles-practice-report-phivssf",
+            "https://www.49ers.com/team/depth-chart",
+            "https://www.49ers.com/team/players-roster/kaelon-black/logs/",
+            "https://www.49ers.com/team/players-roster/jordan-james/logs/",
+            "https://www.nflgsis.com/2026/REG/07/60273/Gamebook.pdf",
+            "https://github.com/Prometheus-Frameworks/TIBER-Research/issues/41#issuecomment-8295495078"
+          ]
+        }
+      ],
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/28fde0c414c5d2094f3f18d2db8993f4491d8731/docs/weekly-dfs/codex/journal/20270102T111317Z.json"
     }
   ],
   "arena": {
