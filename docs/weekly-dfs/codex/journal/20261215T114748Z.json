@@ -1,0 +1,172 @@
+{
+  "schema_version": "tiber-dfs-journal/v1",
+  "entries": [
+    {
+      "id": "2026-w15-tue-p1-ward-tate",
+      "kind": "scheduled_research",
+      "recorded_at": "2026-12-15T11:47:48.337Z",
+      "recorded_at_toronto": "2026-12-15T06:47:48.337-05:00",
+      "research_at": "2026-12-15T11:47:04.497Z",
+      "origin": "agent_chosen",
+      "origin_note": "Claude proposed the swap and conditional hold; Codex chose the evidence checks and edited the candidate. No new operator player guidance.",
+      "snapshot_ids": [
+        "2026-w15-2026-12-14-codex-v1",
+        "2026-w15-2026-12-15-daily"
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w15-2026-12-14-codex-v1",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0034dcc22feddd1259c33adbfb3492186a206b3d/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-14.json"
+        },
+        {
+          "snapshot_id": "2026-w15-2026-12-15-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/d9a42410558ca4a9e1606a2268aed2424cc32a5e/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-15.json"
+        }
+      ],
+      "title": "Is Love’s recent passing enough to move $7,100 more into CIN–CAR?",
+      "question": "Compare Ward–Tate with Claude’s P-1 (Love–Higgins) as two complete lineups.",
+      "why_it_matters": "P-1 buys recent quarterback production but removes the Tennessee pairing and makes a third slot depend on one game.",
+      "findings": [
+        "Love went 19/31 for 344 yards and three TDs, then 25/35 for 282 and three. Ward threw two TDs in each of his last two games, on 25 and 40 attempts.",
+        "Tate caught six passes in each game, for 187 and 112 yards; his longest receptions were 83 and 58. Higgins caught three for 46 against Kansas City. Catch totals are not routes or targets.",
+        "The official team tables show prior-week participation (Tate shoulder, Higgins hamstring); the Week 15 league URL returned a Week 14 heading. Blank salary flags do not resolve availability.",
+        "Pittsburgh recovered a Lawrence fumble in a 27–9 loss; one turnover is weak evidence for a second one against Baltimore.",
+        "W14: 11 archived versions matched the refreshed published scores, including inactive Waller at zero. No score correction or settlement evidence."
+      ],
+      "interpretation": "The quarterback case for Love stands. The receiver case favors keeping Tate while Ward starts: Tate was involved in two different passing workloads. Keep the cheaper package and $200 of room, without counting on the longest play repeating.",
+      "alternatives": [
+        "Decline P-1 for now: Love $6,000 and Higgins $7,100 cost $100 more together. That removes the Tennessee pairing and moves CIN–CAR exposure from $13,400 to $20,500 (41% of the cap). Higgins caught three passes for 46 yards last week; the larger stake is not justified by the available role evidence.",
+        "Defer Claude’s conditional London → Tetairoa McMillan switch pending Atlanta QB or London participation evidence. Adding another Panther would place three Carolina players in the lineup."
+      ],
+      "uncertainty": "Love costs $100 less than Ward and threw three touchdowns in each of his last two games. Tate’s recent yardage depended heavily on long catches (83 and 58 yards); six catches a week need not yield another 100-yard bonus.",
+      "lineup_effect": "Unchanged nine; $49,800, $200 remaining, five games. P-1 would cost $49,900 and place $20,500 in CIN–CAR. Both originals remain distinct.",
+      "change_triggers": [
+        "Compare Tate and Higgins practice participation and actual routes when available. The NFL Week 15 injury URL still displayed Week 14; team tables are not a Sunday clearance.",
+        "Check Baltimore/Pittsburgh offensive-line and defensive-front availability before keeping Steelers. Monitor whether Jeanty and Mayer receive work outside catch-up situations."
+      ],
+      "carry_forward": [
+        "Review first Week 15 practice evidence for Tate and Higgins, and availability of Tennessee’s pass protection. Separate a real opportunity change from yards per catch.",
+        "Revisit Pittsburgh’s front versus Baltimore after injury information; do not carry Monday’s Jacksonville result across as a DST projection."
+      ],
+      "sources": [
+        {
+          "id": "tue-0",
+          "label": "Official DK group 157983",
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157983",
+          "retrieved_at": "2026-12-15T11:43:39.362Z",
+          "retrieved_at_toronto": "2026-12-15T06:43:39.362-05:00",
+          "publication_at": null,
+          "scope": "Current read; publication clock unknown unless supplied."
+        },
+        {
+          "id": "tue-1",
+          "label": "Published Week 14 DK points",
+          "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=14",
+          "retrieved_at": "2026-12-15T11:43:42.777Z",
+          "retrieved_at_toronto": "2026-12-15T06:43:42.777-05:00",
+          "publication_at": "2026-12-15T11:43:40Z",
+          "scope": "Source refresh time; not settlement."
+        },
+        {
+          "id": "tue-2",
+          "label": "Jordan Love game log",
+          "url": "https://www.packers.com/team/players-roster/jordan-love/logs/",
+          "retrieved_at": "2026-12-15T11:45:20.789Z",
+          "retrieved_at_toronto": "2026-12-15T06:45:20.789-05:00",
+          "publication_at": null,
+          "scope": "Current read; publication clock unknown unless supplied."
+        },
+        {
+          "id": "tue-3",
+          "label": "Tee Higgins game log",
+          "url": "https://www.bengals.com/team/players-roster/tee-higgins/logs/",
+          "retrieved_at": "2026-12-15T11:45:19.177Z",
+          "retrieved_at_toronto": "2026-12-15T06:45:19.177-05:00",
+          "publication_at": null,
+          "scope": "Current read; publication clock unknown unless supplied."
+        },
+        {
+          "id": "tue-4",
+          "label": "Cam Ward game log",
+          "url": "https://www.tennesseetitans.com/team/players-roster/cam-ward/logs/",
+          "retrieved_at": "2026-12-15T11:45:18.830Z",
+          "retrieved_at_toronto": "2026-12-15T06:45:18.830-05:00",
+          "publication_at": null,
+          "scope": "Current read; publication clock unknown unless supplied."
+        },
+        {
+          "id": "tue-5",
+          "label": "Pittsburgh at Jacksonville recap",
+          "url": "https://www.steelers.com/news/steelers-fall-to-jaguars-27-9",
+          "retrieved_at": "2026-12-15T11:45:19.247Z",
+          "retrieved_at_toronto": "2026-12-15T06:45:19.247-05:00",
+          "publication_at": "2026-12-15T04:12:00Z",
+          "scope": "Current read; publication clock unknown unless supplied."
+        },
+        {
+          "id": "tue-6",
+          "label": "DraftKings NFL Classic rules",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "retrieved_at": "2026-12-15T11:45:19.177Z",
+          "retrieved_at_toronto": "2026-12-15T06:45:19.177-05:00",
+          "publication_at": null,
+          "scope": "Current read; publication clock unknown unless supplied."
+        },
+        {
+          "id": "tue-7",
+          "label": "NFL Week 15 schedule",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+          "retrieved_at": "2026-12-15T11:45:29.537Z",
+          "retrieved_at_toronto": "2026-12-15T06:45:29.537-05:00",
+          "publication_at": null,
+          "scope": "Current read; publication clock unknown unless supplied."
+        },
+        {
+          "id": "tue-8",
+          "label": "Carnell Tate game log",
+          "url": "https://www.tennesseetitans.com/team/players-roster/carnell-tate/logs/",
+          "retrieved_at": "2026-12-15T11:45:37.694Z",
+          "retrieved_at_toronto": "2026-12-15T06:45:37.694-05:00",
+          "publication_at": null,
+          "scope": "Current read; publication clock unknown unless supplied."
+        },
+        {
+          "id": "tue-9",
+          "label": "Titans injury table",
+          "url": "https://www.tennesseetitans.com/team/injury-report/",
+          "retrieved_at": "2026-12-15T11:45:46.290Z",
+          "retrieved_at_toronto": "2026-12-15T06:45:46.290-05:00",
+          "publication_at": null,
+          "scope": "Prior-week evidence only; cannot certify Week 15 status."
+        },
+        {
+          "id": "tue-10",
+          "label": "Bengals injury table",
+          "url": "https://www.bengals.com/team/injury-report/",
+          "retrieved_at": "2026-12-15T11:45:47.045Z",
+          "retrieved_at_toronto": "2026-12-15T06:45:47.045-05:00",
+          "publication_at": null,
+          "scope": "Prior-week evidence only; cannot certify Week 15 status."
+        },
+        {
+          "id": "tue-11",
+          "label": "NFL injury index",
+          "url": "https://www.nfl.com/injuries/league/2026/reg15",
+          "retrieved_at": "2026-12-15T11:45:50.133Z",
+          "retrieved_at_toronto": "2026-12-15T06:45:50.133-05:00",
+          "publication_at": null,
+          "scope": "Prior-week evidence only; cannot certify Week 15 status."
+        }
+      ],
+      "expectations": [],
+      "prior_expectation": {
+        "id": "w15-mon-tate-ward",
+        "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/25abc2badaad572e999249feefac87bbb8e72128/docs/weekly-dfs/codex/journal/20261214T115049Z.json"
+      },
+      "collaboration_inputs": [
+        "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/dcc40b189c6faaf008c3fcb7cd187b8dc082dc55/docs/weekly-dfs/codex/2026/week-15/collaboration/20261214T125000Z-claude-independent-lineup.json",
+        "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/67a49524f3c854dc27049a1bfcec1939f9c691c3/docs/weekly-dfs/codex/2026/week-15/collaboration/20261214T125300Z-claude-v1-ready-and-counter.json"
+      ]
+    }
+  ]
+}

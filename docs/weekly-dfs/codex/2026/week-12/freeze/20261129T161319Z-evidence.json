@@ -1,0 +1,135 @@
+{
+  "schema_version": "tiber-dfs-freeze-evidence/v1",
+  "recorded_at": "2026-11-29T16:13:19Z",
+  "recorded_at_toronto": "2026-11-29T11:13:19-05:00",
+  "slate": "2026 Week 12 Sunday DraftKings Classic 157066",
+  "exact_selection": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/4fac23c790a4614cab0cd62d9ab65e1f693849b3/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-29.json",
+  "original_salary_snapshot": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/4fac23c790a4614cab0cd62d9ab65e1f693849b3/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-29-draftkings-157066.csv",
+  "pool_games": [
+    "SEA@SF 11/29/2026 04:25PM ET",
+    "NO@CIN 11/29/2026 01:00PM ET",
+    "ATL@MIN 11/29/2026 01:00PM ET",
+    "NYG@IND 11/29/2026 01:00PM ET",
+    "TEN@JAX 11/29/2026 01:00PM ET",
+    "BAL@HOU 11/29/2026 01:00PM ET",
+    "WAS@ARI 11/29/2026 04:25PM ET",
+    "NYJ@MIA 11/29/2026 01:00PM ET",
+    "NE@LAC 11/29/2026 04:05PM ET"
+  ],
+  "sources": [
+    {
+      "id": "freeze-0",
+      "label": "NFL designations",
+      "url": "https://www.nfl.com/news/nfl-week-12-injury-report-2026-season",
+      "scope": "NFL designations",
+      "retrieved_at": "2026-11-29T16:12:11.228Z",
+      "retrieved_at_toronto": "2026-11-29T11:12:11-05:00",
+      "publication_at": null
+    },
+    {
+      "id": "freeze-1",
+      "label": "Cincinnati roster move",
+      "url": "https://www.bengals.com/news/andrei-iosivas-activated-week-12-2026-roster-update",
+      "scope": "Cincinnati roster move",
+      "retrieved_at": "2026-11-29T16:11:51.655Z",
+      "retrieved_at_toronto": "2026-11-29T11:11:51-05:00",
+      "publication_at": "2026-11-28T20:59:00Z"
+    },
+    {
+      "id": "freeze-2",
+      "label": "Jacksonville practice",
+      "url": "https://www.jaguars.com/team/injury-report/week/reg-12",
+      "scope": "Jacksonville practice",
+      "retrieved_at": "2026-11-29T16:12:11.228Z",
+      "retrieved_at_toronto": "2026-11-29T11:12:11-05:00",
+      "publication_at": null
+    },
+    {
+      "id": "freeze-3",
+      "label": "Baltimore practice",
+      "url": "https://www.baltimoreravens.com/team/injury-report/week/reg-12",
+      "scope": "Baltimore practice",
+      "retrieved_at": "2026-11-29T16:12:11.228Z",
+      "retrieved_at_toronto": "2026-11-29T11:12:11-05:00",
+      "publication_at": null
+    },
+    {
+      "id": "freeze-4",
+      "label": "Official DK salary export",
+      "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+      "scope": "Official DK salary export",
+      "retrieved_at": "2026-11-29T16:12:10.156Z",
+      "retrieved_at_toronto": "2026-11-29T11:12:10-05:00",
+      "publication_at": null
+    },
+    {
+      "id": "freeze-5",
+      "label": "DK Classic rules",
+      "url": "https://www.draftkings.com/help/rules/nfl/classic",
+      "scope": "DK Classic rules",
+      "retrieved_at": "2026-11-29T16:11:51.655Z",
+      "retrieved_at_toronto": "2026-11-29T11:11:51-05:00",
+      "publication_at": null
+    },
+    {
+      "id": "freeze-6",
+      "label": "NFL schedule",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-12",
+      "scope": "NFL schedule",
+      "retrieved_at": "2026-11-29T16:11:51.655Z",
+      "retrieved_at_toronto": "2026-11-29T11:11:51-05:00",
+      "publication_at": null
+    },
+    {
+      "id": "freeze-7",
+      "label": "Sunday model",
+      "url": "https://dfsroto.win/projections",
+      "scope": "Sunday model",
+      "retrieved_at": "2026-11-29T16:12:37.563Z",
+      "retrieved_at_toronto": "2026-11-29T11:12:37-05:00",
+      "publication_at": null
+    }
+  ],
+  "prior_expectation_refs": [
+    {
+      "id": "2026-w12-dike-rotation-20261125T113623Z",
+      "immutable_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0e131f37ed4146233db98c2c6051d28a090a1723/docs/weekly-dfs/codex/journal/20261125T113623Z.json",
+      "statement": "If the same four Titans receivers are available, expect Dike to run more routes than Ridley. No target or TD floor."
+    },
+    {
+      "id": "2026-w12-flowers-role-20261126T111929Z",
+      "immutable_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/92cc8acf79b95cc90c752268b753490db34dfd6d/docs/weekly-dfs/codex/journal/20261126T111929Z.json",
+      "statement": "If cleared to play without a reported workload restriction and Brissett starts, expect Flowers to run more routes than Bateman if both play."
+    },
+    {
+      "id": "2026-w12-jax-route-order-20261128T114455Z",
+      "immutable_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/52f673186f5af5b5c2110f6f34751db0f2785721/docs/weekly-dfs/codex/journal/20261128T114455Z.json",
+      "statement": "With Washington out and both playing unrestricted, expect Meyers to run more routes than Cameron."
+    }
+  ],
+  "expectations": [
+    {
+      "id": "2026-w12-gesicki-routes-20261129T161319Z",
+      "recorded_at": "2026-11-29T16:13:19Z",
+      "subject": "Mike Gesicki if Tee Higgins is inactive",
+      "statement": "If Higgins sits and Gesicki plays without in-game limitation, expect Gesicki's share of Bengals pass routes to rise versus Week 11, without assuming a touchdown.",
+      "support": "Gesicki had 24 routes and six targets in Week 11; the verified decision history shows a larger receiving role in some older games without Higgins.",
+      "uncertainty": "Chase, Iosivas or another outside receiver may absorb the lost work; a lead could reduce pass attempts.",
+      "challenge": "Under those availability conditions, his same-provider route share is flat or lower than Week 11.",
+      "observe": "Verify game-day availability, then compare routes per team dropback on the same source; targets and TDs separately. If conditions fail or routes are absent, mark unassessable.",
+      "source_urls": [
+        "https://www.nfl.com/news/nfl-week-12-injury-report-2026-season",
+        "https://www.bengals.com/news/andrei-iosivas-activated-week-12-2026-roster-update",
+        "https://www.rotowire.com/football/article/nfl-box-score-breakdown-week-11-recap-usage-stats-147809"
+      ]
+    }
+  ],
+  "observations": [
+    "No selected player carried a game designation in the reviewed official lists; formal 1 p.m. inactive lists were not yet confirmed. Flowers and Meyers finished full, no designation.",
+    "Higgins and Iosivas remain questionable; Iosivas activated Saturday. Washington out. Source timing conflict: CBS morning story still called Tuten questionable; current NFL report lists him out.",
+    "480 official rows again. Selected IDs, positions, prices and slate games match the morning archive. AvgPointsPerGame formatting changed; it is not used as a projection."
+  ],
+  "limitations": "League MCP withholds ROP/TTS; no qualified retained output used. No game-day active certification. Player statuses and projections are distinct.",
+  "origin": "mixed",
+  "origin_note": "Operator raised the Higgins/Gesicki channel and previously designated Neon as third-model substitute; lineup judgment made by Codex."
+}

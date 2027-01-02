@@ -1,0 +1,1187 @@
+{
+  "id": "2026-w15-first-postgame-review",
+  "recorded_at": "2026-12-21T11:48:36.853Z",
+  "recorded_at_toronto": "2026-12-21T06:48:36.853-05:00",
+  "status": "provisional",
+  "slate": "2026-W15 / 157983 · all eleven Sunday main games final",
+  "method": "Use the published Week 15 DraftKings main-slate FP column, not projections. Match frozen player/team/slot; WSH/HOU/PIT DST aliases. No Irving row: reported inactive and team ruled out, zero. Games final; published DK points not platform settlement. Later material correction appends a successor.",
+  "lineups": [
+    {
+      "id": "2026-w15-2026-12-14-codex-v1",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0034dcc22feddd1259c33adbfb3492186a206b3d/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-14.json",
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Cam Ward",
+          "salary": 6100,
+          "actual_points": 18.76
+        },
+        {
+          "slot": "RB",
+          "player": "Chuba Hubbard",
+          "salary": 8000,
+          "actual_points": 29
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 5700,
+          "actual_points": 22.5
+        },
+        {
+          "slot": "WR",
+          "player": "Carnell Tate",
+          "salary": 6900,
+          "actual_points": 5.1
+        },
+        {
+          "slot": "WR",
+          "player": "Drake London",
+          "salary": 6500,
+          "actual_points": 0
+        },
+        {
+          "slot": "WR",
+          "player": "Jalen Coker",
+          "salary": 5400,
+          "actual_points": 4.8
+        },
+        {
+          "slot": "TE",
+          "player": "Michael Mayer",
+          "salary": 3100,
+          "actual_points": 3.8
+        },
+        {
+          "slot": "FLEX",
+          "player": "Pat Bryant",
+          "salary": 5300,
+          "actual_points": 21.4
+        },
+        {
+          "slot": "DST",
+          "player": "Steelers",
+          "salary": 2800,
+          "actual_points": 9
+        }
+      ],
+      "total": 114.36
+    },
+    {
+      "id": "2026-w15-2026-12-15-daily",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/d9a42410558ca4a9e1606a2268aed2424cc32a5e/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-15.json",
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Cam Ward",
+          "salary": 6100,
+          "actual_points": 18.76
+        },
+        {
+          "slot": "RB",
+          "player": "Chuba Hubbard",
+          "salary": 8000,
+          "actual_points": 29
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 5700,
+          "actual_points": 22.5
+        },
+        {
+          "slot": "WR",
+          "player": "Carnell Tate",
+          "salary": 6900,
+          "actual_points": 5.1
+        },
+        {
+          "slot": "WR",
+          "player": "Drake London",
+          "salary": 6500,
+          "actual_points": 0
+        },
+        {
+          "slot": "WR",
+          "player": "Jalen Coker",
+          "salary": 5400,
+          "actual_points": 4.8
+        },
+        {
+          "slot": "TE",
+          "player": "Michael Mayer",
+          "salary": 3100,
+          "actual_points": 3.8
+        },
+        {
+          "slot": "FLEX",
+          "player": "Pat Bryant",
+          "salary": 5300,
+          "actual_points": 21.4
+        },
+        {
+          "slot": "DST",
+          "player": "Steelers",
+          "salary": 2800,
+          "actual_points": 9
+        }
+      ],
+      "total": 114.36
+    },
+    {
+      "id": "2026-w15-2026-12-16-daily",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/ec380ff05d32731bcc86b6e65d33d9d4d40c9ff2/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-16.json",
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Cam Ward",
+          "salary": 6100,
+          "actual_points": 18.76
+        },
+        {
+          "slot": "RB",
+          "player": "Chuba Hubbard",
+          "salary": 8000,
+          "actual_points": 29
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 5700,
+          "actual_points": 22.5
+        },
+        {
+          "slot": "WR",
+          "player": "Carnell Tate",
+          "salary": 6900,
+          "actual_points": 5.1
+        },
+        {
+          "slot": "WR",
+          "player": "Drake London",
+          "salary": 6500,
+          "actual_points": 0
+        },
+        {
+          "slot": "WR",
+          "player": "Jalen Coker",
+          "salary": 5400,
+          "actual_points": 4.8
+        },
+        {
+          "slot": "TE",
+          "player": "Dalton Schultz",
+          "salary": 3200,
+          "actual_points": 8.6
+        },
+        {
+          "slot": "FLEX",
+          "player": "Pat Bryant",
+          "salary": 5300,
+          "actual_points": 21.4
+        },
+        {
+          "slot": "DST",
+          "player": "Steelers",
+          "salary": 2800,
+          "actual_points": 9
+        }
+      ],
+      "total": 119.16
+    },
+    {
+      "id": "2026-w15-2026-12-17-daily",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/315c8febae0554b29d098ab4c7de705c6ea54891/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-17.json",
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Cam Ward",
+          "salary": 6100,
+          "actual_points": 18.76
+        },
+        {
+          "slot": "RB",
+          "player": "Chuba Hubbard",
+          "salary": 8000,
+          "actual_points": 29
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 5700,
+          "actual_points": 22.5
+        },
+        {
+          "slot": "WR",
+          "player": "Carnell Tate",
+          "salary": 6900,
+          "actual_points": 5.1
+        },
+        {
+          "slot": "WR",
+          "player": "Drake London",
+          "salary": 6500,
+          "actual_points": 0
+        },
+        {
+          "slot": "WR",
+          "player": "Jalen Coker",
+          "salary": 5400,
+          "actual_points": 4.8
+        },
+        {
+          "slot": "TE",
+          "player": "Dalton Schultz",
+          "salary": 3200,
+          "actual_points": 8.6
+        },
+        {
+          "slot": "FLEX",
+          "player": "Pat Bryant",
+          "salary": 5300,
+          "actual_points": 21.4
+        },
+        {
+          "slot": "DST",
+          "player": "Steelers",
+          "salary": 2800,
+          "actual_points": 9
+        }
+      ],
+      "total": 119.16
+    },
+    {
+      "id": "2026-w15-2026-12-18-daily",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/3d8cf763020d8320dcf1abaf55ff8cd2b78442ed/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-18.json",
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Cam Ward",
+          "salary": 6100,
+          "actual_points": 18.76
+        },
+        {
+          "slot": "RB",
+          "player": "Chuba Hubbard",
+          "salary": 8000,
+          "actual_points": 29
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 5700,
+          "actual_points": 22.5
+        },
+        {
+          "slot": "WR",
+          "player": "Carnell Tate",
+          "salary": 6900,
+          "actual_points": 5.1
+        },
+        {
+          "slot": "WR",
+          "player": "Drake London",
+          "salary": 6500,
+          "actual_points": 0
+        },
+        {
+          "slot": "WR",
+          "player": "Jalen Coker",
+          "salary": 5400,
+          "actual_points": 4.8
+        },
+        {
+          "slot": "TE",
+          "player": "Dalton Schultz",
+          "salary": 3200,
+          "actual_points": 8.6
+        },
+        {
+          "slot": "FLEX",
+          "player": "Pat Bryant",
+          "salary": 5300,
+          "actual_points": 21.4
+        },
+        {
+          "slot": "DST",
+          "player": "Steelers",
+          "salary": 2800,
+          "actual_points": 9
+        }
+      ],
+      "total": 119.16
+    },
+    {
+      "id": "2026-w15-2026-12-19-daily",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/b423b69ad99d7c74fa3d90ea6ad0d40175c38d60/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-19.json",
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Cam Ward",
+          "salary": 6100,
+          "actual_points": 18.76
+        },
+        {
+          "slot": "RB",
+          "player": "Chuba Hubbard",
+          "salary": 8000,
+          "actual_points": 29
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 5700,
+          "actual_points": 22.5
+        },
+        {
+          "slot": "WR",
+          "player": "Carnell Tate",
+          "salary": 6900,
+          "actual_points": 5.1
+        },
+        {
+          "slot": "WR",
+          "player": "Drake London",
+          "salary": 6500,
+          "actual_points": 0
+        },
+        {
+          "slot": "WR",
+          "player": "Jalen Coker",
+          "salary": 5400,
+          "actual_points": 4.8
+        },
+        {
+          "slot": "TE",
+          "player": "Dalton Schultz",
+          "salary": 3200,
+          "actual_points": 8.6
+        },
+        {
+          "slot": "FLEX",
+          "player": "Pat Bryant",
+          "salary": 5300,
+          "actual_points": 21.4
+        },
+        {
+          "slot": "DST",
+          "player": "Texans",
+          "salary": 2600,
+          "actual_points": 4
+        }
+      ],
+      "total": 114.16
+    },
+    {
+      "id": "2026-w15-2026-12-20-daily",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/72cd910c8c3796788c81f7c233f9d8b001865dab/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-20.json",
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Cam Ward",
+          "salary": 6100,
+          "actual_points": 18.76
+        },
+        {
+          "slot": "RB",
+          "player": "Chuba Hubbard",
+          "salary": 8000,
+          "actual_points": 29
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 5700,
+          "actual_points": 22.5
+        },
+        {
+          "slot": "WR",
+          "player": "Carnell Tate",
+          "salary": 6900,
+          "actual_points": 5.1
+        },
+        {
+          "slot": "WR",
+          "player": "Drake London",
+          "salary": 6500,
+          "actual_points": 0
+        },
+        {
+          "slot": "WR",
+          "player": "Jalen Coker",
+          "salary": 5400,
+          "actual_points": 4.8
+        },
+        {
+          "slot": "TE",
+          "player": "Dalton Schultz",
+          "salary": 3200,
+          "actual_points": 8.6
+        },
+        {
+          "slot": "FLEX",
+          "player": "Pat Bryant",
+          "salary": 5300,
+          "actual_points": 21.4
+        },
+        {
+          "slot": "DST",
+          "player": "Texans",
+          "salary": 2600,
+          "actual_points": 4
+        }
+      ],
+      "total": 114.16
+    },
+    {
+      "id": "2026-w15-2026-12-20-freeze",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/407d75fb9bb5efac65925deb11c7a55b444d6ee1/docs/weekly-dfs/codex/2026/week-15/freeze/20261220T154822Z.json",
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Cam Ward",
+          "salary": 6100,
+          "actual_points": 18.76
+        },
+        {
+          "slot": "RB",
+          "player": "Chuba Hubbard",
+          "salary": 8000,
+          "actual_points": 29
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 5700,
+          "actual_points": 22.5
+        },
+        {
+          "slot": "WR",
+          "player": "Carnell Tate",
+          "salary": 6900,
+          "actual_points": 5.1
+        },
+        {
+          "slot": "WR",
+          "player": "Drake London",
+          "salary": 6500,
+          "actual_points": 0
+        },
+        {
+          "slot": "WR",
+          "player": "Jalen Coker",
+          "salary": 5400,
+          "actual_points": 4.8
+        },
+        {
+          "slot": "TE",
+          "player": "Dalton Schultz",
+          "salary": 3200,
+          "actual_points": 8.6
+        },
+        {
+          "slot": "FLEX",
+          "player": "Pat Bryant",
+          "salary": 5300,
+          "actual_points": 21.4
+        },
+        {
+          "slot": "DST",
+          "player": "Texans",
+          "salary": 2600,
+          "actual_points": 4
+        }
+      ],
+      "total": 114.16
+    },
+    {
+      "id": "claude_v1",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/dcc40b189c6faaf008c3fcb7cd187b8dc082dc55/docs/weekly-dfs/codex/2026/week-15/collaboration/20261214T125000Z-claude-independent-lineup.json",
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Jordan Love",
+          "salary": 6000,
+          "actual_points": 27.3
+        },
+        {
+          "slot": "RB",
+          "player": "Chuba Hubbard",
+          "salary": 8000,
+          "actual_points": 29
+        },
+        {
+          "slot": "RB",
+          "player": "Bucky Irving",
+          "salary": 7600,
+          "actual_points": 0
+        },
+        {
+          "slot": "WR",
+          "player": "Christian Watson",
+          "salary": 7500,
+          "actual_points": 17.6
+        },
+        {
+          "slot": "WR",
+          "player": "Matthew Golden",
+          "salary": 7600,
+          "actual_points": 8.4
+        },
+        {
+          "slot": "WR",
+          "player": "Max Hurleman",
+          "salary": 3000,
+          "actual_points": 1.1
+        },
+        {
+          "slot": "TE",
+          "player": "Pat Freiermuth",
+          "salary": 3700,
+          "actual_points": 9.4
+        },
+        {
+          "slot": "FLEX",
+          "player": "Mike Gesicki",
+          "salary": 3300,
+          "actual_points": 0
+        },
+        {
+          "slot": "DST",
+          "player": "Commanders",
+          "salary": 3200,
+          "actual_points": 12
+        }
+      ],
+      "total": 104.8
+    },
+    {
+      "id": "claude_p1",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/67a49524f3c854dc27049a1bfcec1939f9c691c3/docs/weekly-dfs/codex/2026/week-15/collaboration/20261214T125300Z-claude-v1-ready-and-counter.json",
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Jordan Love",
+          "salary": 6000,
+          "actual_points": 27.3
+        },
+        {
+          "slot": "RB",
+          "player": "Chuba Hubbard",
+          "salary": 8000,
+          "actual_points": 29
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 5700,
+          "actual_points": 22.5
+        },
+        {
+          "slot": "WR",
+          "player": "Tee Higgins",
+          "salary": 7100,
+          "actual_points": 21.6
+        },
+        {
+          "slot": "WR",
+          "player": "Drake London",
+          "salary": 6500,
+          "actual_points": 0
+        },
+        {
+          "slot": "WR",
+          "player": "Jalen Coker",
+          "salary": 5400,
+          "actual_points": 4.8
+        },
+        {
+          "slot": "TE",
+          "player": "Michael Mayer",
+          "salary": 3100,
+          "actual_points": 3.8
+        },
+        {
+          "slot": "FLEX",
+          "player": "Pat Bryant",
+          "salary": 5300,
+          "actual_points": 21.4
+        },
+        {
+          "slot": "DST",
+          "player": "Steelers",
+          "salary": 2800,
+          "actual_points": 9
+        }
+      ],
+      "total": 139.4
+    },
+    {
+      "id": "claude_p2",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/5e1f634d84a6b586467df5cd93ba493168f3f00c/docs/weekly-dfs/codex/2026/week-15/collaboration/20261218T024500Z-claude-thursday-counter.json",
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Cam Ward",
+          "salary": 6100,
+          "actual_points": 18.76
+        },
+        {
+          "slot": "RB",
+          "player": "Chuba Hubbard",
+          "salary": 8000,
+          "actual_points": 29
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 5700,
+          "actual_points": 22.5
+        },
+        {
+          "slot": "WR",
+          "player": "Carnell Tate",
+          "salary": 6900,
+          "actual_points": 5.1
+        },
+        {
+          "slot": "WR",
+          "player": "Drake London",
+          "salary": 6500,
+          "actual_points": 0
+        },
+        {
+          "slot": "WR",
+          "player": "Jalen Coker",
+          "salary": 5400,
+          "actual_points": 4.8
+        },
+        {
+          "slot": "TE",
+          "player": "Dalton Schultz",
+          "salary": 3200,
+          "actual_points": 8.6
+        },
+        {
+          "slot": "FLEX",
+          "player": "Pat Bryant",
+          "salary": 5300,
+          "actual_points": 21.4
+        },
+        {
+          "slot": "DST",
+          "player": "Steelers",
+          "salary": 2800,
+          "actual_points": 9
+        }
+      ],
+      "total": 119.16
+    }
+  ],
+  "revision_contributions": [
+    {
+      "id": "2026-w15-2026-12-14-codex-v1",
+      "compared_to": null,
+      "delta": null,
+      "removed": [],
+      "added": []
+    },
+    {
+      "id": "2026-w15-2026-12-15-daily",
+      "compared_to": "2026-w15-2026-12-14-codex-v1",
+      "delta": 0,
+      "removed": [],
+      "added": []
+    },
+    {
+      "id": "2026-w15-2026-12-16-daily",
+      "compared_to": "2026-w15-2026-12-15-daily",
+      "delta": 4.8,
+      "removed": [
+        {
+          "slot": "TE",
+          "player": "Michael Mayer",
+          "salary": 3100,
+          "actual_points": 3.8
+        }
+      ],
+      "added": [
+        {
+          "slot": "TE",
+          "player": "Dalton Schultz",
+          "salary": 3200,
+          "actual_points": 8.6
+        }
+      ]
+    },
+    {
+      "id": "2026-w15-2026-12-17-daily",
+      "compared_to": "2026-w15-2026-12-16-daily",
+      "delta": 0,
+      "removed": [],
+      "added": []
+    },
+    {
+      "id": "2026-w15-2026-12-18-daily",
+      "compared_to": "2026-w15-2026-12-17-daily",
+      "delta": 0,
+      "removed": [],
+      "added": []
+    },
+    {
+      "id": "2026-w15-2026-12-19-daily",
+      "compared_to": "2026-w15-2026-12-18-daily",
+      "delta": -5,
+      "removed": [
+        {
+          "slot": "DST",
+          "player": "Steelers",
+          "salary": 2800,
+          "actual_points": 9
+        }
+      ],
+      "added": [
+        {
+          "slot": "DST",
+          "player": "Texans",
+          "salary": 2600,
+          "actual_points": 4
+        }
+      ]
+    },
+    {
+      "id": "2026-w15-2026-12-20-daily",
+      "compared_to": "2026-w15-2026-12-19-daily",
+      "delta": 0,
+      "removed": [],
+      "added": []
+    },
+    {
+      "id": "2026-w15-2026-12-20-freeze",
+      "compared_to": "2026-w15-2026-12-20-daily",
+      "delta": 0,
+      "removed": [],
+      "added": []
+    },
+    {
+      "id": "claude_v1",
+      "compared_to": "2026-w15-2026-12-14-codex-v1",
+      "delta": -9.56,
+      "removed": [
+        {
+          "slot": "QB",
+          "player": "Cam Ward",
+          "salary": 6100,
+          "actual_points": 18.76
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 5700,
+          "actual_points": 22.5
+        },
+        {
+          "slot": "WR",
+          "player": "Carnell Tate",
+          "salary": 6900,
+          "actual_points": 5.1
+        },
+        {
+          "slot": "WR",
+          "player": "Drake London",
+          "salary": 6500,
+          "actual_points": 0
+        },
+        {
+          "slot": "WR",
+          "player": "Jalen Coker",
+          "salary": 5400,
+          "actual_points": 4.8
+        },
+        {
+          "slot": "TE",
+          "player": "Michael Mayer",
+          "salary": 3100,
+          "actual_points": 3.8
+        },
+        {
+          "slot": "FLEX",
+          "player": "Pat Bryant",
+          "salary": 5300,
+          "actual_points": 21.4
+        },
+        {
+          "slot": "DST",
+          "player": "Steelers",
+          "salary": 2800,
+          "actual_points": 9
+        }
+      ],
+      "added": [
+        {
+          "slot": "QB",
+          "player": "Jordan Love",
+          "salary": 6000,
+          "actual_points": 27.3
+        },
+        {
+          "slot": "RB",
+          "player": "Bucky Irving",
+          "salary": 7600,
+          "actual_points": 0
+        },
+        {
+          "slot": "WR",
+          "player": "Christian Watson",
+          "salary": 7500,
+          "actual_points": 17.6
+        },
+        {
+          "slot": "WR",
+          "player": "Matthew Golden",
+          "salary": 7600,
+          "actual_points": 8.4
+        },
+        {
+          "slot": "WR",
+          "player": "Max Hurleman",
+          "salary": 3000,
+          "actual_points": 1.1
+        },
+        {
+          "slot": "TE",
+          "player": "Pat Freiermuth",
+          "salary": 3700,
+          "actual_points": 9.4
+        },
+        {
+          "slot": "FLEX",
+          "player": "Mike Gesicki",
+          "salary": 3300,
+          "actual_points": 0
+        },
+        {
+          "slot": "DST",
+          "player": "Commanders",
+          "salary": 3200,
+          "actual_points": 12
+        }
+      ]
+    },
+    {
+      "id": "claude_p1",
+      "compared_to": "2026-w15-2026-12-14-codex-v1",
+      "delta": 25.04,
+      "removed": [
+        {
+          "slot": "QB",
+          "player": "Cam Ward",
+          "salary": 6100,
+          "actual_points": 18.76
+        },
+        {
+          "slot": "WR",
+          "player": "Carnell Tate",
+          "salary": 6900,
+          "actual_points": 5.1
+        }
+      ],
+      "added": [
+        {
+          "slot": "QB",
+          "player": "Jordan Love",
+          "salary": 6000,
+          "actual_points": 27.3
+        },
+        {
+          "slot": "WR",
+          "player": "Tee Higgins",
+          "salary": 7100,
+          "actual_points": 21.6
+        }
+      ]
+    },
+    {
+      "id": "claude_p2",
+      "compared_to": "claude_p1",
+      "delta": -20.24,
+      "removed": [
+        {
+          "slot": "QB",
+          "player": "Jordan Love",
+          "salary": 6000,
+          "actual_points": 27.3
+        },
+        {
+          "slot": "WR",
+          "player": "Tee Higgins",
+          "salary": 7100,
+          "actual_points": 21.6
+        },
+        {
+          "slot": "TE",
+          "player": "Michael Mayer",
+          "salary": 3100,
+          "actual_points": 3.8
+        }
+      ],
+      "added": [
+        {
+          "slot": "QB",
+          "player": "Cam Ward",
+          "salary": 6100,
+          "actual_points": 18.76
+        },
+        {
+          "slot": "WR",
+          "player": "Carnell Tate",
+          "salary": 6900,
+          "actual_points": 5.1
+        },
+        {
+          "slot": "TE",
+          "player": "Dalton Schultz",
+          "salary": 3200,
+          "actual_points": 8.6
+        }
+      ]
+    }
+  ],
+  "expectation_packet": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/11291fc3d5cb38846d8fac252adc0ed9041972dc/docs/weekly-dfs/codex/2026/week-15/freeze/20261220T154643Z-expectations.json",
+  "outcomes": [
+    {
+      "id": "outcome-w15-mon-tate-ward",
+      "expectation_id": "w15-mon-tate-ward",
+      "expectation": "If Ward starts and both players are unrestricted, expect Tate to remain a regular receiving option, without assuming 11 targets or another explosive catch.",
+      "opportunity_assessment": "unassessable over a full game: 3 targets, 3 catches before the ankle injury",
+      "conditions_assessment": "Unrestricted-game condition failed in first quarter.",
+      "score_explanation": "21 yards plus 3 catches = 5.1.",
+      "cutoff_judgment": "Pregame role case was reasonable; injury is not evidence of a planned reduction.",
+      "status": "provisional",
+      "source_urls": [
+        "https://www.tennesseetitans.com/team/players-roster/carnell-tate/logs/",
+        "https://www.statmuse.com/nfl/ask/carnell-tate-targets-game-log-2026",
+        "https://ca.sports.yahoo.com/news/titans-rookie-carnell-tate-leaves-235404322.html"
+      ]
+    },
+    {
+      "id": "outcome-w15-wed-schultz-involvement",
+      "expectation_id": "w15-wed-schultz-involvement",
+      "expectation": "If active and unrestricted, expect Houston to use Schultz as a receiving option against Jacksonville, without assuming seven targets.",
+      "opportunity_assessment": "supported: eight targets, five receptions",
+      "conditions_assessment": "Houston trailed in a 16–10 loss; no large Houston lead. Route share unverified.",
+      "score_explanation": "36 yards + five catches = 8.6.",
+      "cutoff_judgment": "Holding Schultz despite the opposing QB change was defensible and beat Mayer by 4.8.",
+      "status": "provisional",
+      "source_urls": [
+        "https://www.statmuse.com/nfl/ask/dalton-schultz-targets-game-log-2026",
+        "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=15",
+        "https://www.nfl.com/schedules/2026/by-week/week-15"
+      ]
+    },
+    {
+      "id": "outcome-w15-thu-hubbard-lead",
+      "expectation_id": "w15-thu-hubbard-lead",
+      "expectation": "If active without a workload restriction, expect Hubbard to lead Carolina backs in carries against Cincinnati.",
+      "opportunity_assessment": "supported: Hubbard 19 rushes vs Brooks 10",
+      "conditions_assessment": "Ekwonu remained out; Lewis absent from inactive list. Individual blocking contribution unassessable.",
+      "score_explanation": "100 rushing yards, bonus, two rushing TDs, 3 receptions and 10 receiving yards = 29.0.",
+      "cutoff_judgment": "Lead role supported without requiring another 31-carry game.",
+      "status": "provisional",
+      "source_urls": [
+        "https://www.panthers.com/team/players-roster/chuba-hubbard/logs/",
+        "https://www.panthers.com/team/players-roster/jonathon-brooks/logs/",
+        "https://www.footballguys.com/gameday-updates",
+        "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=15"
+      ]
+    },
+    {
+      "id": "outcome-w15-sat-ewers-start",
+      "expectation_id": "w15-sat-ewers-start",
+      "expectation": "Expect Ewers to start against Houston. The defensive selection depends on facing him in normal passing situations; it assumes no fixed number of sacks or turnovers.",
+      "opportunity_assessment": "supported for QB identity; limited pass-rush opportunity: Ewers 23 attempts and one sack",
+      "conditions_assessment": "Hall listed inactive; Barmore not on that list. Snap or pressure contribution unverified.",
+      "score_explanation": "One sack + one interception + 16 eligible points allowed = 4; PIT 3 sacks, one interception, 13 allowed = 9.",
+      "cutoff_judgment": "The QB change was real. Pricing that as an improvement on Pittsburgh failed this week; a QB change alone does not establish pressure or turnovers.",
+      "status": "provisional",
+      "source_urls": [
+        "https://www.jaguars.com/team/players-roster/quinn-ewers/logs/",
+        "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=15",
+        "https://www.footballguys.com/gameday-updates"
+      ]
+    },
+    {
+      "id": "outcome-w15-freeze-car-backfield",
+      "expectation_id": "w15-freeze-car-backfield",
+      "expectation": "Expect Hubbard to lead Carolina in RB carries if he plays his usual role. Do not use Week 14 as a workload floor.",
+      "opportunity_assessment": "supported: Hubbard 19 rushes vs Brooks 10",
+      "conditions_assessment": "Ekwonu remained out; Lewis absent from inactive list. Individual blocking contribution unassessable.",
+      "score_explanation": "100 rushing yards, bonus, two rushing TDs, 3 receptions and 10 receiving yards = 29.0.",
+      "cutoff_judgment": "Lead role supported without requiring another 31-carry game.",
+      "status": "provisional",
+      "source_urls": [
+        "https://www.panthers.com/team/players-roster/chuba-hubbard/logs/",
+        "https://www.panthers.com/team/players-roster/jonathon-brooks/logs/",
+        "https://www.footballguys.com/gameday-updates",
+        "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=15"
+      ]
+    },
+    {
+      "id": "outcome-w15-freeze-hou-dropbacks",
+      "expectation_id": "w15-freeze-hou-dropbacks",
+      "expectation": "Expect Ewers to start. The case for Houston depends on ordinary Jacksonville dropbacks to create pressure opportunities.",
+      "opportunity_assessment": "supported for QB identity; limited pass-rush opportunity: Ewers 23 attempts and one sack",
+      "conditions_assessment": "Hall listed inactive; Barmore not on that list. Snap or pressure contribution unverified.",
+      "score_explanation": "One sack + one interception + 16 eligible points allowed = 4; PIT 3 sacks, one interception, 13 allowed = 9.",
+      "cutoff_judgment": "The QB change was real. Pricing that as an improvement on Pittsburgh failed this week; a QB change alone does not establish pressure or turnovers.",
+      "status": "provisional",
+      "source_urls": [
+        "https://www.jaguars.com/team/players-roster/quinn-ewers/logs/",
+        "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=15",
+        "https://www.footballguys.com/gameday-updates"
+      ]
+    },
+    {
+      "id": "outcome-w15-freeze-schultz-usage",
+      "expectation_id": "w15-freeze-schultz-usage",
+      "expectation": "Expect Schultz to remain involved as a receiver even with Lawrence out for the opposing team; a large lead could reduce team pass attempts.",
+      "opportunity_assessment": "supported: eight targets, five receptions",
+      "conditions_assessment": "Houston trailed in a 16–10 loss; no large Houston lead. Route share unverified.",
+      "score_explanation": "36 yards + five catches = 8.6.",
+      "cutoff_judgment": "Holding Schultz despite the opposing QB change was defensible and beat Mayer by 4.8.",
+      "status": "provisional",
+      "source_urls": [
+        "https://www.statmuse.com/nfl/ask/dalton-schultz-targets-game-log-2026",
+        "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=15",
+        "https://www.nfl.com/schedules/2026/by-week/week-15"
+      ]
+    }
+  ],
+  "scorecard": [
+    "Freeze 114.16 vs Codex v1 114.36; Claude v1 104.80. Projection-only baseline unavailable.",
+    "No Week 15 third-model question contribution.",
+    "Operator absent, no override. Unchanged retained Sunday candidate: S4 = 0.",
+    "Both starting drafts, P-1/P-2 exchange and timely shared freeze; Grok missing; exact Claude endorsement absent.",
+    "P-1 Love/Higgins beat Ward/Tate by 25.04; Tate left hurt. Schultz +4.80 vs Mayer, Houston −5.00 vs Pittsburgh. London’s concussion cut short his opportunity. No causal skill inference."
+  ],
+  "source_receipts": [
+    {
+      "id": "source-1",
+      "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=15",
+      "label": "dfs",
+      "scope": "slate or scoring evidence",
+      "retrieved_at": "2026-12-21T11:45:31.791Z",
+      "retrieved_at_toronto": "2026-12-21T06:45:31.791-05:00",
+      "publication_at": null,
+      "source_updated_at": "2026-12-21T11:45:30Z"
+    },
+    {
+      "id": "source-2",
+      "url": "https://www.draftkings.com/help/rules/nfl/classic",
+      "label": "classic",
+      "scope": "platform rules / pool",
+      "retrieved_at": "2026-12-21T11:45:32.091Z",
+      "retrieved_at_toronto": "2026-12-21T06:45:32.091-05:00",
+      "publication_at": null
+    },
+    {
+      "id": "source-3",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+      "label": "week-15",
+      "scope": "slate or scoring evidence",
+      "retrieved_at": "2026-12-21T11:45:32.990Z",
+      "retrieved_at_toronto": "2026-12-21T06:45:32.990-05:00",
+      "publication_at": null
+    },
+    {
+      "id": "source-4",
+      "url": "https://www.panthers.com/team/players-roster/chuba-hubbard/logs/",
+      "label": "logs",
+      "scope": "public football evidence",
+      "retrieved_at": "2026-12-21T11:46:05.689Z",
+      "retrieved_at_toronto": "2026-12-21T06:46:05.689-05:00",
+      "publication_at": null
+    },
+    {
+      "id": "source-5",
+      "url": "https://www.panthers.com/team/players-roster/jonathon-brooks/logs/",
+      "label": "logs",
+      "scope": "public football evidence",
+      "retrieved_at": "2026-12-21T11:46:05.018Z",
+      "retrieved_at_toronto": "2026-12-21T06:46:05.018-05:00",
+      "publication_at": null
+    },
+    {
+      "id": "source-6",
+      "url": "https://www.jaguars.com/team/players-roster/quinn-ewers/logs/",
+      "label": "logs",
+      "scope": "public football evidence",
+      "retrieved_at": "2026-12-21T11:46:06.917Z",
+      "retrieved_at_toronto": "2026-12-21T06:46:06.917-05:00",
+      "publication_at": null
+    },
+    {
+      "id": "source-7",
+      "url": "https://www.tennesseetitans.com/team/players-roster/carnell-tate/logs/",
+      "label": "logs",
+      "scope": "public football evidence",
+      "retrieved_at": "2026-12-21T11:46:04.908Z",
+      "retrieved_at_toronto": "2026-12-21T06:46:04.908-05:00",
+      "publication_at": null
+    },
+    {
+      "id": "source-8",
+      "url": "https://www.statmuse.com/nfl/ask/dalton-schultz-targets-game-log-2026",
+      "label": "dalton-schultz-targets-game-log-2026",
+      "scope": "public football evidence",
+      "retrieved_at": "2026-12-21T11:46:05.373Z",
+      "retrieved_at_toronto": "2026-12-21T06:46:05.373-05:00",
+      "publication_at": null
+    },
+    {
+      "id": "source-9",
+      "url": "https://www.statmuse.com/nfl/ask/carnell-tate-targets-game-log-2026",
+      "label": "carnell-tate-targets-game-log-2026",
+      "scope": "public football evidence",
+      "retrieved_at": "2026-12-21T11:46:06.405Z",
+      "retrieved_at_toronto": "2026-12-21T06:46:06.405-05:00",
+      "publication_at": null
+    },
+    {
+      "id": "source-10",
+      "url": "https://www.footballguys.com/gameday-updates",
+      "label": "gameday-updates",
+      "scope": "public football evidence",
+      "retrieved_at": "2026-12-21T11:47:00.443Z",
+      "retrieved_at_toronto": "2026-12-21T06:47:00.443-05:00",
+      "publication_at": null
+    },
+    {
+      "id": "source-11",
+      "url": "https://www.buccaneers.com/team/injury-report/",
+      "label": "injury-report",
+      "scope": "public football evidence",
+      "retrieved_at": "2026-12-21T11:46:30.748Z",
+      "retrieved_at_toronto": "2026-12-21T06:46:30.748-05:00",
+      "publication_at": null
+    },
+    {
+      "id": "source-12",
+      "url": "https://www.reuters.com/sports/falcons-wr-drake-london-exits-commanders-game-with-concussion--flm-2026-12-20/",
+      "label": "falcons-wr-drake-london-exits-commanders-game-with-concussion--flm-2026-12-20",
+      "scope": "public football evidence",
+      "retrieved_at": "2026-12-21T11:47:34.693Z",
+      "retrieved_at_toronto": "2026-12-21T06:47:34.693-05:00",
+      "publication_at": "2026-12-20T20:27:31Z"
+    },
+    {
+      "id": "source-13",
+      "url": "https://ca.sports.yahoo.com/news/titans-rookie-carnell-tate-leaves-235404322.html",
+      "label": "titans-rookie-carnell-tate-leaves-235404322.html",
+      "scope": "public football evidence",
+      "retrieved_at": "2026-12-21T11:47:38.590Z",
+      "retrieved_at_toronto": "2026-12-21T06:47:38.590-05:00",
+      "publication_at": "2026-12-20T23:54:00Z"
+    }
+  ]
+}

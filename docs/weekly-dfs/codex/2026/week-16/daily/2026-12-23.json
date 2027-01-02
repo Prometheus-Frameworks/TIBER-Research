@@ -1,0 +1,387 @@
+{
+  "id": "2026-w16-2026-12-23-daily",
+  "date": "2026-12-23",
+  "recorded_at": "2026-12-23T11:14:35.417Z",
+  "recorded_at_toronto": "2026-12-23T06:14:35.417-05:00",
+  "time_precision": "millisecond",
+  "order": 3,
+  "label": "Wednesday · Wallace held with Beck starting",
+  "kind": "daily",
+  "status": "complete",
+  "season": 2026,
+  "week": 16,
+  "slate_date": "2026-12-27",
+  "slate_label": "Sunday main · 8 games · group 158533",
+  "platform": "DraftKings",
+  "salary_cap": 50000,
+  "salary_total": 48700,
+  "salary_remaining": 1300,
+  "projected_total": null,
+  "projection": null,
+  "actual_total": null,
+  "frozen": false,
+  "official_pool_verified": true,
+  "picks": [
+    {
+      "slot": "QB",
+      "position": "QB",
+      "player": "Justin Herbert",
+      "team": "LAC",
+      "opponent": "MIA",
+      "home": false,
+      "official_id": "45432218",
+      "salary": 5600,
+      "game_info": "LAC@MIA 12/27/2026 01:00PM ET",
+      "roster_eligibility": "QB",
+      "status_at_export": null,
+      "salary_verified_at": "2026-12-23T11:13:19.749Z",
+      "projected_points": null,
+      "actual_points": null,
+      "rationale": "291 yards and two touchdowns on 45 attempts after 272 and three on 26 attempts. At $5,600 the passing role funds Hubbard and Olave.",
+      "source_urls": [
+        "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+        "https://www.chargers.com/team/players-roster/justin-herbert/logs/"
+      ]
+    },
+    {
+      "slot": "RB",
+      "position": "RB",
+      "player": "Chuba Hubbard",
+      "team": "CAR",
+      "opponent": "PIT",
+      "home": false,
+      "official_id": "45432270",
+      "salary": 8200,
+      "game_info": "CAR@PIT 12/27/2026 01:00PM ET",
+      "roster_eligibility": "RB/FLEX",
+      "status_at_export": null,
+      "salary_verified_at": "2026-12-23T11:13:19.749Z",
+      "projected_points": null,
+      "actual_points": null,
+      "rationale": "Led Brooks 19–10 in carries and caught three. Pay for lead work, not a repeat of two TDs or the 100-yard bonus.",
+      "source_urls": [
+        "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+        "https://www.panthers.com/team/players-roster/chuba-hubbard/logs/",
+        "https://www.panthers.com/team/players-roster/jonathon-brooks/logs/"
+      ]
+    },
+    {
+      "slot": "RB",
+      "position": "RB",
+      "player": "Ashton Jeanty",
+      "team": "LV",
+      "opponent": "TEN",
+      "home": true,
+      "official_id": "45432280",
+      "salary": 6400,
+      "game_info": "TEN@LV 12/27/2026 04:05PM ET",
+      "roster_eligibility": "RB/FLEX",
+      "status_at_export": null,
+      "salary_verified_at": "2026-12-23T11:13:19.749Z",
+      "projected_points": null,
+      "actual_points": null,
+      "rationale": "Four catches in consecutive weeks; 14 rushes and four grabs last game. The 86 receiving yards on four catches are not a baseline.",
+      "source_urls": [
+        "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+        "https://www.raiders.com/team/players-roster/ashton-jeanty/logs/"
+      ]
+    },
+    {
+      "slot": "WR",
+      "position": "WR",
+      "player": "Quentin Johnston",
+      "team": "LAC",
+      "opponent": "MIA",
+      "home": false,
+      "official_id": "45432512",
+      "salary": 4600,
+      "game_info": "LAC@MIA 12/27/2026 01:00PM ET",
+      "roster_eligibility": "WR/FLEX",
+      "status_at_export": null,
+      "salary_verified_at": "2026-12-23T11:13:19.749Z",
+      "projected_points": null,
+      "actual_points": null,
+      "rationale": "Johnston drew eight and nine targets in the last two games, vs McConkey’s seven and four. Same QB pairing at $4,600; his lower snap count and a possible Harris return limit conviction.",
+      "source_urls": [
+        "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+        "https://www.chargers.com/team/players-roster/quentin-johnston/logs/",
+        "https://www.statmuse.com/nfl/ask/quentin-johnston-targets-game-log-2026",
+        "https://32scouts.com/gameroster?away=SF&home=LAC&pos=WR&team=LAC&w=15"
+      ]
+    },
+    {
+      "slot": "WR",
+      "position": "WR",
+      "player": "Chris Olave",
+      "team": "NO",
+      "opponent": "ARI",
+      "home": true,
+      "official_id": "45432474",
+      "salary": 6900,
+      "game_info": "ARI@NO 12/27/2026 01:00PM ET",
+      "roster_eligibility": "WR/FLEX",
+      "status_at_export": null,
+      "salary_verified_at": "2026-12-23T11:13:19.749Z",
+      "projected_points": null,
+      "actual_points": null,
+      "rationale": "104 yards on three receptions after 146 on seven. Six targets last game and a 65-yard gain make the bonus fragile.",
+      "source_urls": [
+        "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+        "https://www.neworleanssaints.com/team/players-roster/chris-olave/logs/",
+        "https://www.statmuse.com/nfl/ask/chris-olave-targets-game-log-2026"
+      ]
+    },
+    {
+      "slot": "WR",
+      "position": "WR",
+      "player": "KC Concepcion Jr.",
+      "team": "CLE",
+      "opponent": "BAL",
+      "home": false,
+      "official_id": "45432490",
+      "salary": 5300,
+      "game_info": "CLE@BAL 12/27/2026 01:00PM ET",
+      "roster_eligibility": "WR/FLEX",
+      "status_at_export": null,
+      "salary_verified_at": "2026-12-23T11:13:19.749Z",
+      "projected_points": null,
+      "actual_points": null,
+      "rationale": "Nine catches for 79 the prior week, then two for 36 on three targets. At $5,300 the upside is affordable, but target concentration is unsettled.",
+      "source_urls": [
+        "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+        "https://www.statmuse.com/nfl/ask/kc-concepcion-targets-game-log-2026"
+      ]
+    },
+    {
+      "slot": "TE",
+      "position": "TE",
+      "player": "Hunter Henry",
+      "team": "NE",
+      "opponent": "NYJ",
+      "home": false,
+      "official_id": "45432792",
+      "salary": 4000,
+      "game_info": "NE@NYJ 12/27/2026 01:00PM ET",
+      "roster_eligibility": "TE/FLEX",
+      "status_at_export": null,
+      "salary_verified_at": "2026-12-23T11:13:19.749Z",
+      "projected_points": null,
+      "actual_points": null,
+      "rationale": "Pittsburgh announced Will Howard will start for injured Rudolph. Henry drew six targets in each of his last two games, with five catches for 40 on Monday. Prefer that receiving role for $500 more; no repeat TD assumed.",
+      "source_urls": [
+        "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+        "https://www.patriots.com/team/players-roster/hunter-henry/logs/",
+        "https://www.statmuse.com/nfl/ask/hunter-henry-targets-game-log-2026",
+        "https://www.reuters.com/sports/steelers-turning-will-howard-quarterback-against-panthers--flm-2026-12-21/",
+        "https://www.patriots.com/team/players-roster/tommy-devito/logs/"
+      ]
+    },
+    {
+      "slot": "FLEX",
+      "position": "WR",
+      "player": "Harrison Wallace III",
+      "team": "ARI",
+      "opponent": "NO",
+      "home": false,
+      "official_id": "45432508",
+      "salary": 4700,
+      "game_info": "ARI@NO 12/27/2026 01:00PM ET",
+      "roster_eligibility": "WR/FLEX",
+      "status_at_export": null,
+      "salary_verified_at": "2026-12-23T11:13:19.749Z",
+      "projected_points": null,
+      "actual_points": null,
+      "rationale": "Keep Tuesday’s nine. Arizona named Beck the starter; the gamebook credits him with three completions to Wallace totaling 79 yards on two late scoring drives. Keep Wallace over Egbuka, without treating late deficit volume as a normal game plan.",
+      "source_urls": [
+        "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+        "https://www.azcardinals.com/team/players-roster/harrison-wallace-iii/logs/",
+        "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-21",
+        "https://static.www.nfl.com/image/upload/v1797812274/gamecenter/ac60617b-4feb-11f1-abca-2c54536568a9.pdf"
+      ]
+    },
+    {
+      "slot": "DST",
+      "position": "DST",
+      "player": "Chargers",
+      "team": "LAC",
+      "opponent": "MIA",
+      "home": false,
+      "official_id": "45432966",
+      "salary": 3000,
+      "game_info": "LAC@MIA 12/27/2026 01:00PM ET",
+      "roster_eligibility": "DST",
+      "status_at_export": null,
+      "salary_verified_at": "2026-12-23T11:13:19.749Z",
+      "projected_points": null,
+      "actual_points": null,
+      "rationale": "Miami allowed four sacks last game. Prefer pressure opportunities at $3,000; no assumed defensive touchdown. A comfortable Chargers lead could suppress Herbert/Johnston volume.",
+      "source_urls": [
+        "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+        "https://www.statmuse.com/nfl/ask/miami-dolphins-sacks-allowed-game-log-2026"
+      ]
+    }
+  ],
+  "slate": {
+    "cycle": "2026-W16",
+    "round": 1,
+    "group": 158533,
+    "slate_date": "2026-12-27",
+    "platform": "DraftKings NFL Classic",
+    "first_kickoff": "2026-12-27T18:00:00Z",
+    "freeze_before": "2026-12-27T17:30:00Z",
+    "freeze_before_toronto": "2026-12-27T12:30:00-05:00",
+    "games": [
+      "ARI@NO 12/27/2026 01:00PM ET",
+      "CAR@PIT 12/27/2026 01:00PM ET",
+      "CLE@BAL 12/27/2026 01:00PM ET",
+      "LAC@MIA 12/27/2026 01:00PM ET",
+      "NE@NYJ 12/27/2026 01:00PM ET",
+      "SF@KC 12/27/2026 04:25PM ET",
+      "TB@ATL 12/27/2026 01:00PM ET",
+      "TEN@LV 12/27/2026 04:05PM ET"
+    ],
+    "csv_path": "docs/weekly-dfs/codex/2026/week-16/daily/2026-12-23-group-158533.csv",
+    "csv_source": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+    "salary_retrieved_at": "2026-12-23T11:13:19.749Z",
+    "pool_rows": 420,
+    "salary_cap": 50000,
+    "slots": [
+      "QB",
+      "RB",
+      "RB",
+      "WR",
+      "WR",
+      "WR",
+      "TE",
+      "FLEX",
+      "DST"
+    ],
+    "rules_url": "https://www.draftkings.com/help/rules/nfl/classic",
+    "nfl_schedule": "https://www.nfl.com/schedules/2026/by-week/week-16",
+    "platform_listing": "https://www.draftkings.com/lobby/getcontests?sport=NFL",
+    "coverage": "Eight Sunday afternoon games; Christmas, Saturday, Sunday night JAX–DAL and Monday excluded."
+  },
+  "summary": "Keep Tuesday’s nine. Arizona named Beck the starter; the gamebook credits him with three completions to Wallace totaling 79 yards on two late scoring drives. Keep Wallace over Egbuka, without treating late deficit volume as a normal game plan.",
+  "counterargument": "Beck’s three documented completions came against a defense protecting a multi-score lead. Wallace could run fewer routes or see less aggressive passing in a close game. Egbuka diversifies away from ARI–NO and fits easily.",
+  "previous_snapshot_id": "2026-w16-2026-12-22-daily",
+  "previous_snapshot_reference": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/00765d9bf9e190b20b40ffdbd460751c88de4d39/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-22.json",
+  "prior_cycle_reference": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/407d75fb9bb5efac65925deb11c7a55b444d6ee1/docs/weekly-dfs/codex/2026/week-15/freeze/20261220T154822Z.json",
+  "classification": "unchanged",
+  "revisions": [],
+  "alternatives": [
+    "Egbuka at FLEX ($4,900) would cost $48,900, leave $1,100 and separate FLEX from Olave’s game. His last three receiving lines were 5/57, 5/39 and 2/21; those results do not establish more opportunities than Wallace."
+  ],
+  "triggers": [
+    "Revisit if Arizona changes starters, limits Wallace, or practice evidence shifts receiver roles. Compare his targets and routes by score situation after Sunday.",
+    "Continue to check Tre’ Harris participation before treating Tuesday’s Johnston target advantage as durable."
+  ],
+  "origin": "agent_chosen",
+  "exposure": "Revisited the earlier Claude Wallace/Egbuka contingency. No new operator player guidance or provider input observed.",
+  "runtime": "Codex; exact runtime unverified. GitHub, Firecrawl, web search, league capabilities. No qualified retained ROP/TTS used.",
+  "source_receipts": [
+    {
+      "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=15",
+      "retrieved_at": "2026-12-23T11:13:18.502Z",
+      "publication_at": null,
+      "updated_at": null,
+      "retrieved_at_toronto": "2026-12-23T06:13:18.502-05:00"
+    },
+    {
+      "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+      "retrieved_at": "2026-12-23T11:13:19.749Z",
+      "publication_at": null,
+      "updated_at": null,
+      "retrieved_at_toronto": "2026-12-23T06:13:19.749-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+      "retrieved_at": "2026-12-23T11:13:23.126Z",
+      "publication_at": null,
+      "updated_at": null,
+      "retrieved_at_toronto": "2026-12-23T06:13:23.126-05:00"
+    },
+    {
+      "url": "https://www.draftkings.com/help/rules/nfl/classic",
+      "retrieved_at": "2026-12-23T11:13:21.511Z",
+      "publication_at": null,
+      "updated_at": null,
+      "retrieved_at_toronto": "2026-12-23T06:13:21.511-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/injuries/league/2026/reg16",
+      "retrieved_at": "2026-12-23T11:13:22.053Z",
+      "publication_at": null,
+      "updated_at": null,
+      "retrieved_at_toronto": "2026-12-23T06:13:22.053-05:00"
+    },
+    {
+      "url": "https://www.azcardinals.com/team/players-roster/harrison-wallace-iii/logs/",
+      "retrieved_at": "2026-12-23T11:13:21.793Z",
+      "publication_at": null,
+      "updated_at": null,
+      "retrieved_at_toronto": "2026-12-23T06:13:21.793-05:00"
+    },
+    {
+      "url": "https://www.buccaneers.com/team/players-roster/emeka-egbuka/logs/",
+      "retrieved_at": "2026-12-23T11:13:20.764Z",
+      "publication_at": null,
+      "updated_at": null,
+      "retrieved_at_toronto": "2026-12-23T06:13:20.764-05:00"
+    },
+    {
+      "url": "https://www.azcardinals.com/team/injury-report/",
+      "retrieved_at": "2026-12-23T11:13:20.424Z",
+      "publication_at": null,
+      "updated_at": null,
+      "retrieved_at_toronto": "2026-12-23T06:13:20.424-05:00"
+    },
+    {
+      "url": "https://www.chargers.com/team/injury-report/",
+      "retrieved_at": "2026-12-23T11:13:20.447Z",
+      "publication_at": null,
+      "updated_at": null,
+      "retrieved_at_toronto": "2026-12-23T06:13:20.447-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-21",
+      "retrieved_at": "2026-12-23T11:13:38.989Z",
+      "publication_at": null,
+      "updated_at": null,
+      "retrieved_at_toronto": "2026-12-23T06:13:38.989-05:00",
+      "publication_display": "Dec 21, 2026 11:40 AM; updated 10:39 PM; timezone not stated in retrieved text"
+    },
+    {
+      "url": "https://www.nfl.com/games/jets-at-cardinals-2026-reg-15?active-tab=plays",
+      "retrieved_at": "2026-12-23T11:13:47.450Z",
+      "publication_at": null,
+      "updated_at": null,
+      "retrieved_at_toronto": "2026-12-23T06:13:47.450-05:00"
+    },
+    {
+      "url": "https://www.newyorkjets.com/news/jets-cardinals-nfl-game-recap-12-20-2026",
+      "retrieved_at": "2026-12-23T11:14:00.315Z",
+      "publication_at": null,
+      "updated_at": null,
+      "retrieved_at_toronto": "2026-12-23T06:14:00.315-05:00",
+      "publication_display": "Dec 20, 2026 10:00 PM; timezone not stated"
+    },
+    {
+      "url": "https://static.www.nfl.com/image/upload/v1797812274/gamecenter/ac60617b-4feb-11f1-abca-2c54536568a9.pdf",
+      "retrieved_at": "2026-12-23T11:14:35.417Z",
+      "publication_at": null,
+      "retrieved_at_toronto": "2026-12-23T06:14:35.417-05:00"
+    }
+  ],
+  "prior_football_sources": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/00765d9bf9e190b20b40ffdbd460751c88de4d39/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-22.json",
+  "collaboration_inputs": [
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a7fa531790731d07e35ea1037075a2e1fd66922c/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-21.json",
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/75bc22d236c852d4263cbc5eb0f0553c20eb143d/docs/weekly-dfs/codex/2026/week-16/collaboration/20261221T134000Z-claude-w16-counter.json"
+  ],
+  "review_check": {
+    "status": "provisional",
+    "result": "Week 15 public DK table reports 11 finals. All named active players and three DST values match the prior review; inactive Bucky zero retained from that review. No material correction, no earlier complete feed lineup awaiting a total.",
+    "review": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a7fa531790731d07e35ea1037075a2e1fd66922c/docs/weekly-dfs/codex/2026/week-15/reviews/20261221T114836Z.json"
+  },
+  "pool_check": "Current group 158533, eight games, 420 rows. All nine IDs, slots, game times and salaries rechecked. Slovis Q in CSV is not a starting assignment.",
+  "collaboration_status": "Tuesday P-1 exchange stands; separate Claude v1 and Grok pass not observed; no new stage, endorsement or freeze."
+}

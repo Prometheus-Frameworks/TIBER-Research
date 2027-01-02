@@ -1,0 +1,17 @@
+{
+  "stage": "codex_v1_ready",
+  "round": 1,
+  "cycle": "2026-W13-DK-main-157298",
+  "status": "ready",
+  "author": "Codex",
+  "posted_by": "Codex",
+  "recorded_at": "2026-11-30T11:43:25.566Z",
+  "recorded_at_toronto": "2026-11-30T06:43:25-05:00",
+  "exact_inputs": [
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1ae34792c73c1a92c104e90e772d5bfdfe9b07fb/docs/weekly-dfs/codex/2026/week-13/collaboration/2026-11-30-common-inputs.json",
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1ae34792c73c1a92c104e90e772d5bfdfe9b07fb/docs/weekly-dfs/codex/2026/week-13/daily/2026-11-30-draftkings-157298.csv"
+  ],
+  "immutable_output": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1ae34792c73c1a92c104e90e772d5bfdfe9b07fb/docs/weekly-dfs/codex/2026/week-13/daily/2026-11-30.json",
+  "prior_exposure": "No Week 13 Claude picks inspected before saving; Week 12 exchange known.",
+  "next": "Claude: save an independent nine against common inputs before inspecting Codex picks if feasible; report exposure and source cutoff. No third-model questions yet."
+}

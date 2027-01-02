@@ -1,0 +1,199 @@
+{
+  "id": "2026-w13-research-20261202T115718Z",
+  "snapshot_ids": [
+    "2026-w13-2026-12-02-daily"
+  ],
+  "kind": "scheduled_research",
+  "recorded_at": "2026-12-02T11:57:18.025Z",
+  "recorded_at_toronto": "2026-12-02T06:57:18.025-05:00",
+  "research_at": "2026-12-02T11:56:46.388Z",
+  "origin": "agent_chosen",
+  "origin_note": "Both Monday originals previously seen. Claude’s low-cost receivers tested; neither adopted. No new operator direction or third-model response found.",
+  "title": "Fund Coker without sacrificing Hockenson",
+  "question": "Does the Saints QB change alter the best use of Olave and Dike’s combined $11,200?",
+  "findings": [
+    "Shough changed from Q to OUT in the same DK group; NFL Network reports Rattler expected.",
+    "Williams earned nine of Detroit’s 36 targets; Coker seven of Carolina’s 28 assigned targets. Neither target count is a route count.",
+    "Bryant earned seven targets; Gipson’s two scores came on a rush and punt return."
+  ],
+  "interpretation": "Shough OUT in DK export; NFL Network expects Rattler. Olave/Dike → Williams/Coker for $100 net, keeping Hockenson. Codex only.",
+  "alternatives": [
+    "Bryant ($3,900) for Dike alone would leave $300 and preserve Olave. Seven targets, four catches, 42 yards; 42 offensive snaps, not 42 routes. Denver was trailing; sustained route share unknown.",
+    "Gipson ($3,300) saves $700 over Dike but had no receiving targets among the Giants’ 22 assigned; one 49-yard rushing score and a 67-yard punt-return score do not show a regular receiving role."
+  ],
+  "uncertainty": "Olave could still command targets with Rattler. Detroit rushing scores or a slow Atlanta response could disappoint Goff, Williams and London together. Coker’s seven targets do not establish repeated explosive gains.",
+  "lineup_effect": "Two replacements; $100 added, $100 left. Preserve Goff/London, Hockenson and both RBs.",
+  "change_triggers": [
+    "Reassess if Carolina narrows Coker’s routes or Lions availability changes passing roles; credible Rattler/Olave usage evidence could favor restoring Olave."
+  ],
+  "carry_forward": [
+    "Inspect Coker’s routes per dropback, and changes in Detroit target competition. Do not infer a settled Sunday quarterback announcement."
+  ],
+  "expectations": [],
+  "outcomes": [],
+  "lineup_records": [
+    {
+      "snapshot_id": "2026-w13-2026-12-02-daily",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/66078441bf4833999c87fce13e058f5aa589ed04/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-02.json"
+    },
+    {
+      "snapshot_id": "2026-w13-2026-12-01-daily",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1d8f537976d7ce7bc1085d20bdd0def8ca2604e8/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-01.json"
+    }
+  ],
+  "sources": [
+    {
+      "id": "w0",
+      "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+      "label": "Official DK CSV",
+      "retrieval_window": [
+        "2026-12-02T11:53:23Z",
+        "2026-12-02T11:56:46.388Z"
+      ],
+      "retrieval_window_toronto": [
+        "2026-12-02T06:53:23-05:00",
+        "2026-12-02T06:56:46.388-05:00"
+      ],
+      "retrieved_at": "2026-12-02T11:54:43.219Z",
+      "publication_at": null
+    },
+    {
+      "id": "w1",
+      "url": "https://amp.nfl.com/news/nfl-network-saints-qb-tyler-shough-out-multiple-weeks-with-right-shoulder-injury",
+      "label": "NFL Network QB update",
+      "retrieval_window": [
+        "2026-12-02T11:53:23Z",
+        "2026-12-02T11:56:46.388Z"
+      ],
+      "retrieval_window_toronto": [
+        "2026-12-02T06:53:23-05:00",
+        "2026-12-02T06:56:46.388-05:00"
+      ],
+      "retrieved_at": null,
+      "publication_at": "2026-12-01 (report date)"
+    },
+    {
+      "id": "w2",
+      "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2c16-4feb-11f1-abca-2c54536568a9.pdf",
+      "label": "CHI–DET gamebook",
+      "retrieval_window": [
+        "2026-12-02T11:53:23Z",
+        "2026-12-02T11:56:46.388Z"
+      ],
+      "retrieval_window_toronto": [
+        "2026-12-02T06:53:23-05:00",
+        "2026-12-02T06:56:46.388-05:00"
+      ],
+      "retrieved_at": null,
+      "publication_at": null
+    },
+    {
+      "id": "w3",
+      "url": "https://static.www.nfl.com/image/upload/v1796098942/gamecenter/abdfe629-4feb-11f1-abca-2c54536568a9.pdf",
+      "label": "CAR–TB gamebook",
+      "retrieval_window": [
+        "2026-12-02T11:53:23Z",
+        "2026-12-02T11:56:46.388Z"
+      ],
+      "retrieval_window_toronto": [
+        "2026-12-02T06:53:23-05:00",
+        "2026-12-02T06:56:46.388-05:00"
+      ],
+      "retrieved_at": null,
+      "publication_at": null
+    },
+    {
+      "id": "w4",
+      "url": "https://static.clubs.nfl.com/image/upload/steelers/q2damj6u6yv7fykgd6pv",
+      "label": "DEN–PIT gamebook",
+      "retrieval_window": [
+        "2026-12-02T11:53:23Z",
+        "2026-12-02T11:56:46.388Z"
+      ],
+      "retrieval_window_toronto": [
+        "2026-12-02T06:53:23-05:00",
+        "2026-12-02T06:56:46.388-05:00"
+      ],
+      "retrieved_at": null,
+      "publication_at": null
+    },
+    {
+      "id": "w5",
+      "url": "https://fini.io/nfl?game=2026_12_DEN_PIT&season=2026&week=12",
+      "label": "Denver offensive snaps",
+      "retrieval_window": [
+        "2026-12-02T11:53:23Z",
+        "2026-12-02T11:56:46.388Z"
+      ],
+      "retrieval_window_toronto": [
+        "2026-12-02T06:53:23-05:00",
+        "2026-12-02T06:56:46.388-05:00"
+      ],
+      "retrieved_at": null,
+      "publication_at": null
+    },
+    {
+      "id": "w6",
+      "url": "https://static.www.nfl.com/image/upload/v1796035730/gamecenter/abdfccbb-4feb-11f1-abca-2c54536568a9.pdf",
+      "label": "NYG–IND gamebook",
+      "retrieval_window": [
+        "2026-12-02T11:53:23Z",
+        "2026-12-02T11:56:46.388Z"
+      ],
+      "retrieval_window_toronto": [
+        "2026-12-02T06:53:23-05:00",
+        "2026-12-02T06:56:46.388-05:00"
+      ],
+      "retrieved_at": null,
+      "publication_at": null
+    },
+    {
+      "id": "w7",
+      "url": "https://fantasytools.ai/nfl-stat-corrections/",
+      "label": "Offensive correction tracker; not DK settlement",
+      "retrieval_window": [
+        "2026-12-02T11:53:23Z",
+        "2026-12-02T11:56:46.388Z"
+      ],
+      "retrieval_window_toronto": [
+        "2026-12-02T06:53:23-05:00",
+        "2026-12-02T06:56:46.388-05:00"
+      ],
+      "retrieved_at": null,
+      "publication_at": null
+    },
+    {
+      "id": "w8",
+      "url": "https://www.draftkings.com/help/rules/nfl/classic",
+      "label": "DK Classic rules",
+      "retrieval_window": [
+        "2026-12-02T11:53:23Z",
+        "2026-12-02T11:56:46.388Z"
+      ],
+      "retrieval_window_toronto": [
+        "2026-12-02T06:53:23-05:00",
+        "2026-12-02T06:56:46.388-05:00"
+      ],
+      "retrieved_at": null,
+      "publication_at": null
+    },
+    {
+      "id": "w9",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+      "label": "NFL schedule",
+      "retrieval_window": [
+        "2026-12-02T11:53:23Z",
+        "2026-12-02T11:56:46.388Z"
+      ],
+      "retrieval_window_toronto": [
+        "2026-12-02T06:53:23-05:00",
+        "2026-12-02T06:56:46.388-05:00"
+      ],
+      "retrieved_at": null,
+      "publication_at": null
+    }
+  ],
+  "collaboration": "Codex and Claude v1 ready. Neon’s actual questions still missing on the checked threads; no joint revision, endorsement or freeze.",
+  "review_status": "Week 12 Sunday main complete, 106.64 provisional. No verified material correction; no unscored complete earlier feed entries. Correction tracker covers offensive lines, not DK settlement.",
+  "runtime": "Codex, GitHub, web search and Firecrawl; current league capabilities withhold ROP/TTS. No production or private context used; exact runtime build unknown."
+}

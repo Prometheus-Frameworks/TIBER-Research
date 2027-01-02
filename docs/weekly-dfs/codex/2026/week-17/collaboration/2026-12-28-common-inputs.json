@@ -1,0 +1,140 @@
+{
+  "id": "2026-w17-common-inputs-v1",
+  "cycle": "2026-W17 / 155989",
+  "season": 2026,
+  "slate_date": "2027-01-03",
+  "budget": 50000,
+  "slots": [
+    "QB",
+    "RB",
+    "RB",
+    "WR",
+    "WR",
+    "WR",
+    "TE",
+    "FLEX",
+    "DST"
+  ],
+  "minimum_games": 2,
+  "group": {
+    "DraftGroupId": 155989,
+    "ContestTypeId": 21,
+    "StartDate": "2027-01-03T18:00:00.0000000Z",
+    "StartDateEst": "2027-01-03T13:00:00.0000000",
+    "SortOrder": 999,
+    "DraftGroupTag": "Featured",
+    "GameTypeId": 1,
+    "GameType": null,
+    "SportSortOrder": 0,
+    "Sport": "NFL",
+    "SportId": 1,
+    "GameCount": 11,
+    "ContestStartTimeSuffix": null,
+    "ContestStartTimeType": 0,
+    "Games": null,
+    "DraftGroupSeriesId": 2,
+    "GameSetKey": "E1055F4B7AC8427E65E751E86185FAF2",
+    "AllowUGC": true
+  },
+  "competitions": [
+    [
+      "LAR @ TB",
+      "2027-01-03T18:00:00.0000000Z"
+    ],
+    [
+      "NO @ ATL",
+      "2027-01-03T18:00:00.0000000Z"
+    ],
+    [
+      "SEA @ CAR",
+      "2027-01-03T18:00:00.0000000Z"
+    ],
+    [
+      "IND @ CLE",
+      "2027-01-03T18:00:00.0000000Z"
+    ],
+    [
+      "NYG @ DAL",
+      "2027-01-03T18:00:00.0000000Z"
+    ],
+    [
+      "BUF @ MIA",
+      "2027-01-03T18:00:00.0000000Z"
+    ],
+    [
+      "MIN @ NYJ",
+      "2027-01-03T18:00:00.0000000Z"
+    ],
+    [
+      "PIT @ TEN",
+      "2027-01-03T18:00:00.0000000Z"
+    ],
+    [
+      "LV @ ARI",
+      "2027-01-03T21:05:00.0000000Z"
+    ],
+    [
+      "DET @ CHI",
+      "2027-01-03T21:25:00.0000000Z"
+    ],
+    [
+      "PHI @ SF",
+      "2027-01-03T21:25:00.0000000Z"
+    ]
+  ],
+  "export_path_same_commit": "2026/week-17/collaboration/2026-12-28-group-155989.csv",
+  "export_rows": 574,
+  "export_coverage": "Official salary rows as returned; tags do not verify Sunday participation.",
+  "source_cutoff": "2026-12-28T11:57:31Z",
+  "source_cutoff_toronto": "2026-12-28T06:57:31-05:00",
+  "freeze_before": "2027-01-03T12:30:00-05:00",
+  "earliest_kickoff": "2027-01-03T13:00:00-05:00",
+  "excluded": [
+    "BAL–CIN Thursday",
+    "WAS–JAX and KC–LAC Saturday",
+    "DEN–NE Sunday night",
+    "HOU–GB Monday"
+  ],
+  "scoring": "DraftKings NFL Classic, full PPR, 300/100/100 individual bonuses and platform DST points-allowed treatment. See rules.",
+  "common_sources": [
+    {
+      "url": "https://www.draftkings.com/lobby/getcontests?sport=NFL",
+      "retrieved_at": "2026-12-28T11:53:08Z",
+      "retrieved_at_toronto": "2026-12-28T06:53:08-05:00",
+      "publication_at": null,
+      "publication_display": null
+    },
+    {
+      "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=155989",
+      "retrieved_at": "2026-12-28T11:53:52Z",
+      "retrieved_at_toronto": "2026-12-28T06:53:52-05:00",
+      "publication_at": null,
+      "publication_display": null
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-17",
+      "retrieved_at": "2026-12-28T11:53:54Z",
+      "retrieved_at_toronto": "2026-12-28T06:53:54-05:00",
+      "publication_at": null,
+      "publication_display": null
+    },
+    {
+      "url": "https://www.draftkings.com/help/rules/nfl",
+      "retrieved_at": "2026-12-28T11:53:25Z",
+      "retrieved_at_toronto": "2026-12-28T06:53:25-05:00",
+      "publication_at": null,
+      "publication_display": null
+    }
+  ],
+  "prior_lessons": [
+    {
+      "locator": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/5eb0aa63f4fdbdf1b930ae1afd4076cd998f1030/docs/weekly-dfs/codex/2026/week-16/freeze/20261227T161558Z-expectations.json",
+      "lesson": "Check actual opportunities independently of scoring. Opponent and availability conditions may differ."
+    }
+  ],
+  "limits": [
+    "No current-week coherent projected-points model or official game-day designations verified.",
+    "The NFL REG17 shorthand and NFL injury URL returned Week 16; use the explicit Week 17 schedule and DK game set. No Week 16 absence is rolled into Week 17."
+  ],
+  "season_stop": "Last slate Jan 3; Jan 4 review/scoring only; retain provisional/missing and stop. No subsequent slate or handoff."
+}

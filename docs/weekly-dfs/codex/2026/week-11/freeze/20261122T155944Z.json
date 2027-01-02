@@ -1,0 +1,908 @@
+{
+  "schema_version": "tiber-dfs-notebook/v1",
+  "id": "2026-w11-final-20261122T155944Z",
+  "date": "2026-11-22",
+  "recorded_at": "2026-11-22T15:59:44Z",
+  "recorded_at_toronto": "2026-11-22T10:59:44-05:00",
+  "time_precision": "observed",
+  "order": 2,
+  "label": "Shared final — Claude + Codex",
+  "kind": "freeze",
+  "status": "complete",
+  "season": 2026,
+  "week": 11,
+  "slate_date": "2026-11-22",
+  "slate_label": "DraftKings NFL Sunday main, November 22 — group 156561",
+  "platform": "DraftKings",
+  "salary_cap": 50000,
+  "salary_total": 48500,
+  "salary_remaining": 1500,
+  "projected_total": 147.6,
+  "actual_total": null,
+  "frozen": true,
+  "official_pool_verified": true,
+  "price_status": "official_export_verified",
+  "projection": {
+    "provider": "FullTime Fantasy / FFToolbox",
+    "model": "FullTime Fantasy weekly DraftKings projections; version unknown",
+    "as_of": "2026-11-21T23:00:00Z",
+    "as_of_display": "Sat 6:00 PM ET · Week 11",
+    "as_of_note": "November21 date resolved from Saturday of Week11; provider news ingestion/version unknown.",
+    "source_url": "https://fftoolbox.fulltimefantasy.com/football/draftkings-fulltimefantasy-scores.php?dgi=156561",
+    "observed_at": "2026-11-22T15:57:46Z",
+    "annotation_at": "2026-11-22T15:57:46Z",
+    "scoring_basis": "Provider labels DraftKings Main Slate (10 games), group156561. Rounded displayed estimates; not Codex forecasts.",
+    "coverage": "Nine coherent current Main156561 estimates;200 unique rendered model rows, not a complete519-player projection pool or optimal lineup.",
+    "immutable_snapshot": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0c5b7cb8aa6d9810794b0b32a57d3f1c8b736099/docs/weekly-dfs/codex/2026/week-11/freeze/20261122T155746Z-projections.json"
+  },
+  "picks": [
+    {
+      "slot": "QB",
+      "position": "QB",
+      "player": "Dak Prescott",
+      "team": "DAL",
+      "opponent": "TEN",
+      "home": true,
+      "salary": 6700,
+      "projected_points": 29,
+      "actual_points": null,
+      "rationale": "Retain documented Dak/Pickens pairing with Dallas protection and TE-availability risks, not guaranteed vacated targets. Current opponent table now corroborates Booker/Ferguson OUT and Schoonmaker Q.",
+      "salary_source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?draftGroupId=156561",
+      "salary_receipt": "QB,Dak Prescott (44943629),Dak Prescott,44943629,QB,6700,TEN@DAL 11/22/2026 01:00PM ET,DAL,22.1,",
+      "salary_verified_at": "2026-11-22T11:45:42Z",
+      "official_player_id": "44943629",
+      "official_name": "Dak Prescott",
+      "roster_eligibility": "QB",
+      "platform_status": "",
+      "projection_source_url": "https://fftoolbox.fulltimefantasy.com/football/draftkings-fulltimefantasy-scores.php?dgi=156561"
+    },
+    {
+      "slot": "RB",
+      "position": "RB",
+      "player": "James Cook III",
+      "team": "BUF",
+      "opponent": "MIA",
+      "home": true,
+      "salary": 7900,
+      "projected_points": 21.5,
+      "actual_points": null,
+      "rationale": "Retain prior rushing lead; current Buffalo report has no Cook injury row. Do not infer a receiving floor, repeated long TD or Sunday active certification.",
+      "salary_source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?draftGroupId=156561",
+      "salary_receipt": "RB,James Cook III (44943700),James Cook III,44943700,RB/FLEX,7900,MIA@BUF 11/22/2026 01:00PM ET,BUF,20.8,",
+      "salary_verified_at": "2026-11-22T11:45:42Z",
+      "official_player_id": "44943700",
+      "official_name": "James Cook III",
+      "roster_eligibility": "RB/FLEX",
+      "platform_status": "",
+      "projection_source_url": "https://fftoolbox.fulltimefantasy.com/football/draftkings-fulltimefantasy-scores.php?dgi=156561"
+    },
+    {
+      "slot": "RB",
+      "position": "RB",
+      "player": "Emmett Johnson",
+      "team": "KC",
+      "opponent": "ARI",
+      "home": true,
+      "salary": 6000,
+      "actual_points": null,
+      "projected_points": 27.2,
+      "rationale": "Keep at $6,000 with Walker OUT; last week’s 22 carries and seven targets support opportunity, with healthy Ott and two offensive-line absences limiting repeatability. Arizona named Josh Johnson, which can change game script but does not establish RB allocation.",
+      "salary_source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?draftGroupId=156561",
+      "salary_verified_at": "2026-11-22T11:45:42Z",
+      "salary_receipt": "RB,Emmett Johnson (44943722),Emmett Johnson,44943722,RB/FLEX,6000,ARI@KC 11/22/2026 01:00PM ET,KC,11.3,",
+      "official_player_id": "44943722",
+      "official_name": "Emmett Johnson",
+      "roster_eligibility": "RB/FLEX",
+      "platform_status": "",
+      "projection_source_url": "https://fftoolbox.fulltimefantasy.com/football/draftkings-fulltimefantasy-scores.php?dgi=156561"
+    },
+    {
+      "slot": "WR",
+      "position": "WR",
+      "player": "George Pickens",
+      "team": "DAL",
+      "opponent": "TEN",
+      "home": true,
+      "salary": 6800,
+      "projected_points": 20.4,
+      "actual_points": null,
+      "rationale": "Retain documented involvement rather than repeat TD outcome; Dallas two-player allocation13500. TE absences do not automatically transfer targets.",
+      "salary_source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?draftGroupId=156561",
+      "salary_receipt": "WR,George Pickens (44943942),George Pickens,44943942,WR/FLEX,6800,TEN@DAL 11/22/2026 01:00PM ET,DAL,17.1,",
+      "salary_verified_at": "2026-11-22T11:45:42Z",
+      "official_player_id": "44943942",
+      "official_name": "George Pickens",
+      "roster_eligibility": "WR/FLEX",
+      "platform_status": "",
+      "projection_source_url": "https://fftoolbox.fulltimefantasy.com/football/draftkings-fulltimefantasy-scores.php?dgi=156561"
+    },
+    {
+      "slot": "WR",
+      "position": "WR",
+      "player": "Jordyn Tyson",
+      "team": "NO",
+      "opponent": "CHI",
+      "home": false,
+      "salary": 5200,
+      "projected_points": 8.7,
+      "actual_points": null,
+      "rationale": "Retain Friday chest FP/no designation; Saints three OL OUT and one-game role sample remain counterarguments. No early Sunday active list inspected.",
+      "salary_source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?draftGroupId=156561",
+      "salary_receipt": "WR,Jordyn Tyson (44943970),Jordyn Tyson,44943970,WR/FLEX,5200,NO@CHI 11/22/2026 01:00PM ET,NO,12.5,",
+      "salary_verified_at": "2026-11-22T11:45:42Z",
+      "official_player_id": "44943970",
+      "official_name": "Jordyn Tyson",
+      "roster_eligibility": "WR/FLEX",
+      "platform_status": "",
+      "projection_source_url": "https://fftoolbox.fulltimefantasy.com/football/draftkings-fulltimefantasy-scores.php?dgi=156561"
+    },
+    {
+      "slot": "WR",
+      "position": "WR",
+      "player": "Elic Ayomanor",
+      "team": "TEN",
+      "opponent": "DAL",
+      "home": false,
+      "salary": 3700,
+      "projected_points": 9,
+      "actual_points": null,
+      "rationale": "Keep at $3,700; prior observed 37 routes and ten targets vs Dike’s 35 routes and three targets support the competing role case. Tate’s Friday full practice/questionable status keeps this the weakest assumption; no confirmed rotation.",
+      "salary_source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?draftGroupId=156561",
+      "salary_receipt": "WR,Elic Ayomanor (44944030),Elic Ayomanor,44944030,WR/FLEX,3700,TEN@DAL 11/22/2026 01:00PM ET,TEN,5.9,",
+      "salary_verified_at": "2026-11-22T11:45:42Z",
+      "official_player_id": "44944030",
+      "official_name": "Elic Ayomanor",
+      "roster_eligibility": "WR/FLEX",
+      "platform_status": "",
+      "projection_source_url": "https://fftoolbox.fulltimefantasy.com/football/draftkings-fulltimefantasy-scores.php?dgi=156561"
+    },
+    {
+      "slot": "TE",
+      "position": "TE",
+      "player": "Sam LaPorta",
+      "team": "DET",
+      "opponent": "TB",
+      "home": true,
+      "salary": 4400,
+      "projected_points": 14,
+      "actual_points": null,
+      "rationale": "Retain funding TE and prior participation. Current Lions report has no LaPorta row; opposing Mayfield remains LP/Q. No target gain inferred.",
+      "salary_source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?draftGroupId=156561",
+      "salary_receipt": "TE,Sam LaPorta (44944318),Sam LaPorta,44944318,TE/FLEX,4400,TB@DET 11/22/2026 01:00PM ET,DET,10.6,",
+      "salary_verified_at": "2026-11-22T11:45:42Z",
+      "official_player_id": "44944318",
+      "official_name": "Sam LaPorta",
+      "roster_eligibility": "TE/FLEX",
+      "platform_status": "",
+      "projection_source_url": "https://fftoolbox.fulltimefantasy.com/football/draftkings-fulltimefantasy-scores.php?dgi=156561"
+    },
+    {
+      "slot": "FLEX",
+      "position": "WR",
+      "player": "Jakobi Meyers",
+      "team": "JAX",
+      "opponent": "NYG",
+      "home": false,
+      "salary": 4500,
+      "projected_points": 12,
+      "actual_points": null,
+      "rationale": "Retain receiving FLEX after dated primary no-designation report; Hainsey OUT/Monheim expected replacement and historical target-source conflict remain.",
+      "salary_source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?draftGroupId=156561",
+      "salary_receipt": "WR,Jakobi Meyers (44944000),Jakobi Meyers,44944000,WR/FLEX,4500,JAX@NYG 11/22/2026 04:25PM ET,JAX,9.1,",
+      "salary_verified_at": "2026-11-22T11:45:42Z",
+      "official_player_id": "44944000",
+      "official_name": "Jakobi Meyers",
+      "roster_eligibility": "WR/FLEX",
+      "platform_status": "",
+      "projection_source_url": "https://fftoolbox.fulltimefantasy.com/football/draftkings-fulltimefantasy-scores.php?dgi=156561"
+    },
+    {
+      "slot": "DST",
+      "position": "DST",
+      "player": "Pittsburgh Steelers",
+      "team": "PIT",
+      "opponent": "PHI",
+      "home": false,
+      "salary": 3300,
+      "projected_points": 5.8,
+      "actual_points": null,
+      "rationale": "Keep at $3,300 versus team-confirmed Joe Milton. Herbig OUT weakens the pressure case; Watt and Heyward practiced fully, and Wicks is out. No sacks or activity guaranteed.",
+      "salary_source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?draftGroupId=156561",
+      "salary_receipt": "DST,Steelers (44944534),Steelers,44944534,DST,3300,PIT@PHI 11/22/2026 01:00PM ET,PIT,8,",
+      "salary_verified_at": "2026-11-22T11:45:42Z",
+      "official_player_id": "44944534",
+      "official_name": "Steelers",
+      "roster_eligibility": "DST",
+      "platform_status": "",
+      "projection_source_url": "https://fftoolbox.fulltimefantasy.com/football/draftkings-fulltimefantasy-scores.php?dgi=156561"
+    }
+  ],
+  "research_board": [],
+  "summary": "Hold P-3 unchanged. Claude accepted the Johnson-for-Williams revision and the Ayomanor hold and explicitly endorsed the nine; Codex as final editor explicitly endorses and freezes those same nine. Grok's real Week 11 questions shaped the earlier joint revision; no new question pass claimed.",
+  "counterargument": "Ayomanor’s role is the weakest assumption: Tate was full Friday but remains questionable, and a return can reduce Ayomanor’s routes despite Robinson’s IR placement. Johnson’s 22 carries and seven targets came without Ott; Ott is now full and two KC linemen are out. Pittsburgh loses Herbig.",
+  "revisions": [],
+  "revision_classification": "unchanged",
+  "revision_note": "No changes from Sunday morning daily; P-2→P-3 was Williams to Johnson (−$1,300) on Saturday. No forced spend.",
+  "previous_snapshot_id": "2026-w11-2026-11-22-daily",
+  "previous_snapshot_reference": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/2f705fbb8766a245c56734be4a22f29fc8575367/docs/weekly-dfs/codex/2026/week-11/daily/2026-11-22.json",
+  "previous_cycle_final": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/88752e288a2957ac7a994b105dc53caed43a5d47/docs/weekly-dfs/codex/2026/week-10/freeze/20261115T163039Z.md",
+  "slate": {
+    "identity_status": "Official DK group156561 export and primary NFL schedule verified",
+    "draft_group_id": "156561",
+    "earliest_kickoff": "2026-11-22T18:00:00Z",
+    "deadline": "2026-11-22T17:30:00Z",
+    "deadline_toronto": "2026-11-22T12:30:00-05:00",
+    "rule": "Archive BEFORE Sunday 12:30 p.m. America/Toronto, or BEFORE first included kickoff if earlier.",
+    "expected_games": [
+      {
+        "game": "MIA@BUF",
+        "kickoff": "2026-11-22T18:00:00Z"
+      },
+      {
+        "game": "BAL@CAR",
+        "kickoff": "2026-11-22T18:00:00Z"
+      },
+      {
+        "game": "NO@CHI",
+        "kickoff": "2026-11-22T18:00:00Z"
+      },
+      {
+        "game": "TEN@DAL",
+        "kickoff": "2026-11-22T18:00:00Z"
+      },
+      {
+        "game": "TB@DET",
+        "kickoff": "2026-11-22T18:00:00Z"
+      },
+      {
+        "game": "ARI@KC",
+        "kickoff": "2026-11-22T18:00:00Z"
+      },
+      {
+        "game": "PIT@PHI",
+        "kickoff": "2026-11-22T18:00:00Z"
+      },
+      {
+        "game": "NYJ@LAC",
+        "kickoff": "2026-11-22T21:05:00Z"
+      },
+      {
+        "game": "JAX@NYG",
+        "kickoff": "2026-11-22T21:25:00Z"
+      },
+      {
+        "game": "LV@DEN",
+        "kickoff": "2026-11-22T21:25:00Z"
+      }
+    ],
+    "excluded": [
+      {
+        "game": "IND@HOU",
+        "reason": "ThursdayNovember19"
+      },
+      {
+        "game": "MIN@SF",
+        "reason": "SundaynightNovember22, MexicoCity"
+      },
+      {
+        "game": "CIN@WAS",
+        "reason": "MondayNovember23"
+      }
+    ],
+    "byes": [
+      "ATL",
+      "CLE",
+      "GB",
+      "LAR",
+      "NE",
+      "SEA"
+    ],
+    "coverage_limit": "Official exported pool membership/positions/salaries verified; blank/Q platform labels do not certify Sunday active status."
+  },
+  "constraints": {
+    "roster": "QB,RB,RB,WR,WR,WR,TE,FLEX(RB/WR/TE),DST; at least two games.",
+    "complete_lineup_verified": true,
+    "budget_note": "Nine unique official IDs, required slots, seven games within same ten-game main, $48,500/$1,500.",
+    "important_unchanged_picks": [
+      "Dak Prescott",
+      "James Cook III",
+      "Emmett Johnson",
+      "George Pickens",
+      "Jordyn Tyson",
+      "Elic Ayomanor",
+      "Sam LaPorta",
+      "Jakobi Meyers",
+      "Pittsburgh Steelers"
+    ],
+    "unknowns": [
+      "Sunday actives not yet inspected at this early clock",
+      "Tate availability and Titan WR allocation",
+      "PIT Queen/Elliott availability and pressure without Herbig",
+      "KC Johnson/Ott workload and blocking without Moore/Smith",
+      "Pollard/Carter workload after Spears IR",
+      "Tyson repeat participation and Meyers historical target conflict",
+      "Claude exact P-3 response still missing; model assumptions and projection-only optimum unavailable"
+    ],
+    "change_triggers": [
+      "Verified Johnson limitation or a credible Ott-majority role before freeze would reopen Williams/other funded RB options.",
+      "Tate availability plus credible receiver-allocation evidence may change Ayomanor; full practice alone is not an automatic Dike selection.",
+      "PIT final personnel and PHI offensive support may reopen the DST comparison; no automatic sack forecast from Milton's prior game.",
+      "New sourced restrictions on Tyson/Meyers or core players require a dated funded candidate; post-freeze news remains observation only.",
+      "Archive exact final before Nov22 17:30UTC; no waiting past cutoff for provider replies."
+    ],
+    "official_eligibility_verified": true
+  },
+  "sources": [
+    {
+      "id": "schedule",
+      "label": "NFL official Week 11 schedule",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-11",
+      "retrieved_at": "2026-11-22T15:57:46Z",
+      "retrieval_note": "End-of-pass retrieval receipt; individual read clocks were not retained. Not publication time.",
+      "publication_at": null,
+      "publication_display": null,
+      "scope": "Verifies November 22 slate window, 1 p.m. earliest. Network labels immaterial."
+    },
+    {
+      "id": "rules",
+      "label": "DraftKings NFL Classic rules",
+      "url": "https://www.draftkings.com/help/rules/nfl/classic",
+      "retrieved_at": "2026-11-22T15:57:46Z",
+      "retrieval_note": "End-of-pass retrieval receipt; individual read clocks were not retained. Not publication time.",
+      "publication_at": null,
+      "publication_display": null,
+      "scope": "QB/2RB/3WR/TE/FLEX/DST, $50,000; PPR, yardage, touchdowns/interceptions/lost fumbles, 300/100/100 bonuses and DST events/points allowed."
+    },
+    {
+      "id": "official",
+      "label": "DraftKings official group 156561 CSV",
+      "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?draftGroupId=156561",
+      "retrieved_at": "2026-11-22T15:57:46Z",
+      "retrieval_note": "End-of-pass retrieval receipt; individual read clocks were not retained. Not publication time.",
+      "publication_at": null,
+      "publication_display": null,
+      "scope": "519 unique IDs; same ten games and all nine slot/player/salary/team/game rows verified; blank status is not active certification."
+    },
+    {
+      "id": "model",
+      "label": "FullTime Fantasy / FFToolbox",
+      "url": "https://fftoolbox.fulltimefantasy.com/football/draftkings-fulltimefantasy-scores.php?dgi=156561",
+      "retrieved_at": "2026-11-22T15:57:46Z",
+      "retrieval_note": "End-of-pass retrieval receipt; individual read clocks were not retained. Not publication time.",
+      "publication_at": "2026-11-21T23:00:00Z",
+      "publication_display": null,
+      "scope": "Selected Main Slate (10 games), group 156561. 200 rendered projection rows; selected nine all match; publication display Sat 6:00 p.m. ET Week 11."
+    },
+    {
+      "id": "modelcsv",
+      "label": "FullTime Fantasy download",
+      "url": "https://fftoolbox.fulltimefantasy.com/football/ExportToCSV.cfm?type=dk&dgi=156561",
+      "retrieved_at": "2026-11-22T15:57:46Z",
+      "retrieval_note": "End-of-pass retrieval receipt; individual read clocks were not retained. Not publication time.",
+      "publication_at": null,
+      "publication_display": null,
+      "scope": "Linked download returned no players; no complete comparable projection-only baseline verified."
+    },
+    {
+      "id": "kc",
+      "label": "Chiefs injury report",
+      "url": "https://www.chiefs.com/news/week-11-injury-report-cardinals-vs-chiefs-2026",
+      "retrieved_at": "2026-11-22T15:57:46Z",
+      "retrieval_note": "End-of-pass retrieval receipt; individual read clocks were not retained. Not publication time.",
+      "publication_at": null,
+      "publication_display": "Published Nov 20 2:02 p.m.; page updated label Nov 13 2:30 a.m. conflict; zone unstated.",
+      "scope": "Walker OUT, Jaydn Ott full/no status, Jaylon Moore and Trey Smith OUT, Norman-Lott and Woods questionable. Friday body wins over anomalous updated Nov 13 label."
+    },
+    {
+      "id": "ten",
+      "label": "Titans injury report",
+      "url": "https://www.tennesseetitans.com/news/week-11-injury-report-titans-at-cowboys",
+      "retrieved_at": "2026-11-22T15:57:46Z",
+      "retrieval_note": "End-of-pass retrieval receipt; individual read clocks were not retained. Not publication time.",
+      "publication_at": null,
+      "publication_display": "Updated Nov 20 2:36 p.m.; zone unstated.",
+      "scope": "Tate limited Wednesday/Thursday, full Friday, questionable. Full practice is not a Sunday active or role confirmation."
+    },
+    {
+      "id": "spears",
+      "label": "Titans transaction",
+      "url": "https://www.tennesseetitans.com/news/titans-place-rb-tyjae-spears-on-injured-reserve",
+      "retrieved_at": "2026-11-22T15:57:46Z",
+      "retrieval_note": "End-of-pass retrieval receipt; individual read clocks were not retained. Not publication time.",
+      "publication_at": null,
+      "publication_display": "Nov 21 12:34 p.m.; zone unstated.",
+      "scope": "Spears placed on IR; Michael Carter elevated. Newer transaction supersedes Spears Q in practice report."
+    },
+    {
+      "id": "pit",
+      "label": "Steelers injury report",
+      "url": "https://www.steelers.com/news/week-11-injury-report-eagles",
+      "retrieved_at": "2026-11-22T15:57:46Z",
+      "retrieval_note": "End-of-pass retrieval receipt; individual read clocks were not retained. Not publication time.",
+      "publication_at": null,
+      "publication_display": "Nov 21 12:15 p.m.; zone unstated.",
+      "scope": "Saturday downgrades Herbig to OUT; Queen/Elliott Q, Watt/Heyward full Friday, Wicks OUT and Smith full. Old Friday Herbig Q prose and league practice table are superseded."
+    },
+    {
+      "id": "milton",
+      "label": "Eagles coach confirmation",
+      "url": "https://www.philadelphiaeagles.com/news/nick-sirianni-confirms-joe-milton-will-start-at-quarterback",
+      "retrieved_at": "2026-11-22T15:57:46Z",
+      "retrieval_note": "End-of-pass retrieval receipt; individual read clocks were not retained. Not publication time.",
+      "publication_at": null,
+      "publication_display": "Nov 18 3:00 p.m.; zone unstated.",
+      "scope": "Sirianni named Joe Milton to start; not new Sunday news."
+    },
+    {
+      "id": "no",
+      "label": "Saints final practice report",
+      "url": "https://www.neworleanssaints.com/news/injury-report-chicago-bears-vs-new-orleans-saints-2026-nfl-week-11-friday",
+      "retrieved_at": "2026-11-22T15:57:46Z",
+      "retrieval_note": "End-of-pass retrieval receipt; individual read clocks were not retained. Not publication time.",
+      "publication_at": null,
+      "publication_display": "Nov 20 1:21 p.m.; zone unstated.",
+      "scope": "Tyson chest LP/LP/FP, no designation; offensive-line absences remain."
+    },
+    {
+      "id": "jax",
+      "label": "Jaguars injury report",
+      "url": "https://www.jaguars.com/team/injury-report/",
+      "retrieved_at": "2026-11-22T15:57:46Z",
+      "retrieval_note": "End-of-pass retrieval receipt; individual read clocks were not retained. Not publication time.",
+      "publication_at": null,
+      "publication_display": null,
+      "scope": "Meyers ankle LP/no designation. 4:25 p.m. kickoff; game-day inactive list not available before this selection."
+    },
+    {
+      "id": "buf",
+      "label": "Bills injury report",
+      "url": "https://www.buffalobills.com/team/injury-report/",
+      "retrieved_at": "2026-11-22T15:57:46Z",
+      "retrieval_note": "End-of-pass retrieval receipt; individual read clocks were not retained. Not publication time.",
+      "publication_at": null,
+      "publication_display": null,
+      "scope": "No Cook listing in Week 11 table. Does not establish active status or usage."
+    },
+    {
+      "id": "dal",
+      "label": "Cowboys injury report",
+      "url": "https://www.dallascowboys.com/team/injury-report/",
+      "retrieved_at": "2026-11-22T15:57:46Z",
+      "retrieval_note": "End-of-pass retrieval receipt; individual read clocks were not retained. Not publication time.",
+      "publication_at": null,
+      "publication_display": null,
+      "scope": "No Prescott/Pickens injury row; team practice report not a Sunday inactive list. Titans preview’s opponent table fills more Friday fields; Tate’s own team report governs."
+    },
+    {
+      "id": "det",
+      "label": "Lions injury report",
+      "url": "https://www.detroitlions.com/team/injury-report/",
+      "retrieved_at": "2026-11-22T15:57:46Z",
+      "retrieval_note": "End-of-pass retrieval receipt; individual read clocks were not retained. Not publication time.",
+      "publication_at": null,
+      "publication_display": null,
+      "scope": "No LaPorta row. Opposing Mayfield Q still formal; separate NFL report expects him to play."
+    },
+    {
+      "id": "league",
+      "label": "NFL Week 11 practice/status hub",
+      "url": "https://www.nfl.com/injuries/league/2026/REG11",
+      "retrieved_at": "2026-11-22T15:57:46Z",
+      "retrieval_note": "End-of-pass retrieval receipt; individual read clocks were not retained. Not publication time.",
+      "publication_at": null,
+      "publication_display": null,
+      "scope": "Official practice/status entries; not complete Sunday inactive lists. Older Herbig Q and Spears Q superseded by dated team updates."
+    },
+    {
+      "id": "report",
+      "label": "NFL Week 11 injury-status article",
+      "url": "https://www.nfl.com/news/nfl-week-11-injury-report-2026-season",
+      "retrieved_at": "2026-11-22T15:57:46Z",
+      "retrieval_note": "End-of-pass retrieval receipt; individual read clocks were not retained. Not publication time.",
+      "publication_at": null,
+      "publication_display": null,
+      "scope": "Shows Beck OUT, Tate questionable; stale Spears Q compared with dated IR transaction."
+    },
+    {
+      "id": "beck",
+      "label": "NFL report on Arizona quarterback",
+      "url": "https://www.nfl.com/news/cardinals-preparing-to-start-josh-johnson-chiefs-carson-beck",
+      "retrieved_at": "2026-11-22T15:57:46Z",
+      "retrieval_note": "End-of-pass retrieval receipt; individual read clocks were not retained. Not publication time.",
+      "publication_at": null,
+      "publication_display": "Downgrade reported Saturday Nov 21; article publication clock not established.",
+      "scope": "Article body says Arizona downgraded Carson Beck to OUT Saturday and will start Josh Johnson. Older page description still Q; use body and corroborating team report."
+    },
+    {
+      "id": "beckteam",
+      "label": "Cardinals injury report",
+      "url": "https://www.azcardinals.com/team/injury-report/",
+      "retrieved_at": "2026-11-22T15:57:46Z",
+      "retrieval_note": "End-of-pass retrieval receipt; individual read clocks were not retained. Not publication time.",
+      "publication_at": null,
+      "publication_display": null,
+      "scope": "Carson Beck OUT; corroborates the NFL report and supersedes older KC opponent table."
+    },
+    {
+      "id": "mayfield",
+      "label": "NFL report on Tampa Bay quarterback",
+      "url": "https://www.nfl.com/news/buccaneers-baker-mayfield-will-play-vs-lions",
+      "retrieved_at": "2026-11-22T15:57:46Z",
+      "retrieval_note": "End-of-pass retrieval receipt; individual read clocks were not retained. Not publication time.",
+      "publication_at": null,
+      "publication_display": null,
+      "scope": "NFL Network reports Mayfield expects to play through foot pain; no confirmation from a Sunday inactive list and no assumed healthy game script."
+    },
+    {
+      "id": "kcg",
+      "label": "NFL ARI–KC game center",
+      "url": "https://www.nfl.com/games/cardinals-at-chiefs-2026-reg-11",
+      "retrieved_at": "2026-11-22T15:57:46Z",
+      "retrieval_note": "End-of-pass retrieval receipt; individual read clocks were not retained. Not publication time.",
+      "publication_at": null,
+      "publication_display": null,
+      "scope": "Pregame and practice data seen; no complete game-day inactive list observed."
+    },
+    {
+      "id": "teng",
+      "label": "NFL TEN–DAL game center",
+      "url": "https://www.nfl.com/games/titans-at-cowboys-2026-reg-11",
+      "retrieved_at": "2026-11-22T15:57:46Z",
+      "retrieval_note": "End-of-pass retrieval receipt; individual read clocks were not retained. Not publication time.",
+      "publication_at": null,
+      "publication_display": null,
+      "scope": "Pregame and practice data seen; no complete game-day inactive list observed."
+    },
+    {
+      "id": "pitg",
+      "label": "NFL PIT–PHI game center",
+      "url": "https://www.nfl.com/games/steelers-at-eagles-2026-reg-11",
+      "retrieved_at": "2026-11-22T15:57:46Z",
+      "retrieval_note": "End-of-pass retrieval receipt; individual read clocks were not retained. Not publication time.",
+      "publication_at": null,
+      "publication_display": null,
+      "scope": "Pregame and practice data seen; no complete game-day inactive list observed."
+    },
+    {
+      "id": "inactive",
+      "label": "NFL guessed inactive article URL",
+      "url": "https://www.nfl.com/news/nfl-inactives-week-11-2026-nfl-season",
+      "retrieved_at": "2026-11-22T15:57:46Z",
+      "retrieval_note": "End-of-pass retrieval receipt; individual read clocks were not retained. Not publication time.",
+      "publication_at": null,
+      "publication_display": null,
+      "scope": "Returned 404; no evidence of game-day availability from this URL."
+    }
+  ],
+  "source_failures": [
+    "Complete Sunday inactive lists not observed before selection; active status unresolved.",
+    "FullTime projection CSV link returned no players; no verified full projection pool.",
+    "No qualified retained ROP/TTS accessed."
+  ],
+  "collaboration": {
+    "cycle": "2026-week-11",
+    "round": 1,
+    "codex_v1_ready": "ready — retained original",
+    "claude_v1_ready": "ready — retained original; timestamp/exposure discrepancies preserved",
+    "grok_questions_ready": "ready — actual G-W11-Q1–Q6 on original pair; runtime/model unverified",
+    "collaboration_ready": "ready — Claude P-1 proposed Williams/LaPorta; Codex P-2 proposed Tyson and retained Pittsburgh; Claude accepted P-2, then accepted Johnson and Ayomanor hold for P-3",
+    "final_frozen": "complete",
+    "shared_final": true,
+    "joint_endorsement": true,
+    "claude_disposition": "Exact P-3 endorsed, pending no material change to nine. Did not independently refresh all nine football roles.",
+    "codex_disposition": "Endorse exact archived P-3 selection as final editor at 2026-11-22T15:59:44Z",
+    "missing_contributions": [],
+    "unresolved_disagreements": [
+      "No pick disagreement. Claude treated Johnson’s prior usage as an upper case and gave an informal share range; Codex retained only the qualitative workload risk, not a numeric forecast. Dike remains defensible but no observed WR4/rotation trigger."
+    ],
+    "next_action": "Postgame evidence and outcome review only; late information cannot change this scored selection."
+  },
+  "confounders": {
+    "operator_input": "Standing protocol only; no player-specific selection input or override. Earlier relay recorded separately.",
+    "material_tool_change": "No known model change asserted; official group already verified Friday, selected slots remain verified.",
+    "availability_limit": "Team status evidence; no complete Sunday inactives observed."
+  },
+  "carry_forward": [
+    "Test role applicability anew: lead carries supported Johnson but two receiving TDs are not a floor.",
+    "Preserve failed changes: Dell cost6 points versus Allen despite corrected information; do not prefer a correction only because it scored well.",
+    "Assess Warren team passing opportunity separately from snap share and vacated targets.",
+    "High game total did not guarantee Watkins's role; compare whole-lineup concentration once prices exist."
+  ],
+  "alternatives": [
+    {
+      "player": "Javonte Williams",
+      "replaces": "Emmett Johnson",
+      "total": 49800,
+      "remainder": 200,
+      "reason": "More proven lead workload; +$1,300 and more Dallas concentration. No new adverse Johnson availability evidence; decline."
+    },
+    {
+      "player": "Tony Pollard",
+      "replaces": "Emmett Johnson",
+      "total": 49000,
+      "remainder": 1000,
+      "reason": "Spears IR improves case but Carter elevated and receiving redistribution unknown; +$500 with more game concentration."
+    },
+    {
+      "player": "Chimere Dike",
+      "replaces": "Elic Ayomanor",
+      "total": 48300,
+      "remainder": 1700,
+      "reason": "FullTime 12.3 vs 9.0, but no observed role redistribution that outweighs the prior targets/routes; $200 saving does not fund another change."
+    },
+    {
+      "player": "Chiefs DST",
+      "replaces": "Pittsburgh Steelers",
+      "total": 49200,
+      "remainder": 800,
+      "reason": "Beck OUT/Josh Johnson starts strengthens contrast; KC DL questionable, and stacking KC reduces seven distinct games to six. Preserve PIT pressure case with Herbig caveat."
+    }
+  ],
+  "research_board_status": "Complete unchanged P-3 morning candidate; prior substantiveexchange/Grok stage retained, exactP3Claude response missing; not frozen.",
+  "prior_scoring": {
+    "status": "provisional unchanged",
+    "week10_final": 198.92,
+    "check": "Fresh NFL Week10 schedule confirms prior Sunday final. All earlier complete snapshots already scored; partials intentionally null. DK article still shows Dak38.02 vs retained reconstructed38.42; no newly supported material correction or settled-platform source. Final198.92 remains provisional.",
+    "review_reference": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/cda901f8217aa0a94beb1010d69ef696d1fb194c/docs/weekly-dfs/codex/2026/week-10/reviews/20261118T115217Z-score-discrepancy.json"
+  },
+  "important_unchanged_picks": [
+    "Dak Prescott",
+    "James Cook III",
+    "Emmett Johnson",
+    "George Pickens",
+    "Jordyn Tyson",
+    "Elic Ayomanor",
+    "Sam LaPorta",
+    "Jakobi Meyers",
+    "Pittsburgh Steelers"
+  ],
+  "whole_lineup": {
+    "distinct_games": 7,
+    "DAL_salary": 13500,
+    "TEN_DAL_salary": 17200,
+    "KC_salary": 6000,
+    "previous_P2_DAL_salary": 20800,
+    "previous_P2_TEN_DAL_salary": 24500,
+    "comparison_to_P2": [
+      {
+        "from": "Javonte Williams",
+        "to": "Emmett Johnson",
+        "salary_delta": -1300,
+        "classification": "new_evidence",
+        "reason": "Walker currentWeek11 OUT restores lead-opportunity basis previously withdrawn on expected return. Johnson's archived role, lower price than Williams and reduced Dallas concentration support the change; Ott and OL losses retained as contrary evidence."
+      }
+    ],
+    "comparison_to_claude_original": [
+      {
+        "from": "Tony Pollard",
+        "to": "Emmett Johnson",
+        "salary_delta": -500
+      },
+      {
+        "from": "Dalton Kincaid",
+        "to": "Sam LaPorta",
+        "salary_delta": -400
+      },
+      {
+        "from": "Ryan Flournoy",
+        "to": "Jordyn Tyson",
+        "salary_delta": -100
+      }
+    ]
+  },
+  "expectation_packet": {
+    "retained_expectation_refs": [
+      {
+        "id": "2026-w11-williams-run-role-20261117T163712Z",
+        "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/7d17110ebb6d7906965dd45037dd7c32a87865ca/docs/weekly-dfs/codex/journal/20261117T163712Z.json"
+      },
+      {
+        "id": "2026-w11-ayomanor-condition-20261117T163712Z",
+        "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/7d17110ebb6d7906965dd45037dd7c32a87865ca/docs/weekly-dfs/codex/journal/20261117T163712Z.json"
+      },
+      {
+        "id": "2026-w11-pit-pressure-condition-20261117T163712Z",
+        "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/7d17110ebb6d7906965dd45037dd7c32a87865ca/docs/weekly-dfs/codex/journal/20261117T163712Z.json"
+      },
+      {
+        "id": "2026-w11-cook-rushing-role-20261117T163712Z",
+        "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/7d17110ebb6d7906965dd45037dd7c32a87865ca/docs/weekly-dfs/codex/journal/20261117T163712Z.json"
+      },
+      {
+        "id": "2026-w11-tyson-health-role-20261119T111008Z",
+        "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/c940a79221091fa83515dca3549a85a187275d85/docs/weekly-dfs/codex/journal/20261119T111008Z.json"
+      },
+      {
+        "id": "2026-w11-johnson-lead-role-20261121T110954Z",
+        "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/f499e8a4e1cab3371e29489382b9b4ad964eb90e/docs/weekly-dfs/codex/journal/20261121T110954Z.json"
+      }
+    ],
+    "new_expectation_ids": [],
+    "note": "Existing prospectiveclaims retained; no freeze binding in morningdaily. Final should recover originalPickens/TysonroleIDs as well as applicablecurrentpackets; do not infer missing expectations."
+  },
+  "salary_snapshot": {
+    "path": "docs/weekly-dfs/codex/2026/week-11/daily/2026-11-22-draftkings-156561.csv",
+    "source_url": "https://www.draftkings.com/lineup/getavailableplayerscsv?draftGroupId=156561",
+    "rows": 519,
+    "unique_ids": 519,
+    "scope": "Current official CSV text via Firecrawl, normalized finalnewline.519uniqueIDs/tenfixtures; nine selectedoriginalsalaries/positions/team/game match; no Sunday active guarantee.",
+    "retrieved_at": "2026-11-22T11:45:42Z"
+  },
+  "projection_snapshot_path": "docs/weekly-dfs/codex/2026/week-11/daily/2026-11-22-projections.json",
+  "record_type": "dfs_freeze",
+  "recorded_at_utc": "2026-11-22T15:59:44Z",
+  "freeze_at_utc": "2026-11-22T15:59:44Z",
+  "evidence_cutoff": "2026-11-22T15:57:46Z",
+  "author": "Claude and Codex",
+  "final_editor": "Codex",
+  "deadline_utc": "2026-11-22T17:30:00Z",
+  "deadline_toronto": "2026-11-22T12:30:00-05:00",
+  "earliest_kickoff": "2026-11-22T18:00:00Z",
+  "draft_group_id": "156561",
+  "selected_lineup_binding": {
+    "lineup_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/f499e8a4e1cab3371e29489382b9b4ad964eb90e/docs/weekly-dfs/codex/2026/week-11/daily/2026-11-21.json",
+    "lineup_blob_sha": "9a5143331bf2906015846dd8d585cf96720925c4",
+    "json_pointer": "/picks",
+    "latest_unchanged_daily": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/2f705fbb8766a245c56734be4a22f29fc8575367/docs/weekly-dfs/codex/2026/week-11/daily/2026-11-22.json",
+    "latest_daily_blob_sha": "e260b71d84852080a29fe0419a52410275448de7",
+    "original_salary_snapshot": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/f499e8a4e1cab3371e29489382b9b4ad964eb90e/docs/weekly-dfs/codex/2026/week-11/daily/2026-11-21-draftkings-156561.csv",
+    "original_salary_blob_sha": "d199afdd0e1401b9910f0e8474344393c14da36d",
+    "official_revalidation": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0c5b7cb8aa6d9810794b0b32a57d3f1c8b736099/docs/weekly-dfs/codex/2026/week-11/freeze/20261122T155746Z-draftkings-156561.csv",
+    "official_revalidation_retrieved_at": "2026-11-22T15:57:46Z",
+    "scope": "Exact original slot/official ID/player/position/salary slate selection; fresh rationale and source clocks attached in this separate freeze."
+  },
+  "expectation_binding": {
+    "packet_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0c5b7cb8aa6d9810794b0b32a57d3f1c8b736099/docs/weekly-dfs/codex/2026/week-11/freeze/20261122T155746Z-evidence.json",
+    "expectation_ids": [
+      "2026-w11-pickens-role-1117",
+      "2026-w11-tyson-role-1117",
+      "2026-w11-ayomanor-condition-20261117T163712Z",
+      "2026-w11-pit-pressure-condition-20261117T163712Z",
+      "2026-w11-cook-rushing-role-20261117T163712Z",
+      "2026-w11-tyson-health-role-20261119T111008Z",
+      "2026-w11-johnson-lead-role-20261121T110954Z"
+    ],
+    "originals": [
+      {
+        "id": "2026-w11-pickens-role-1117",
+        "recorded_at": "2026-11-17T11:52:14Z",
+        "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/ed581e4a7a40f8f3a9adf5acfb08776038345d36/docs/weekly-dfs/codex/journal/20261117T115214Z.json",
+        "bound": true
+      },
+      {
+        "id": "2026-w11-tyson-role-1117",
+        "recorded_at": "2026-11-17T11:52:14Z",
+        "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/ed581e4a7a40f8f3a9adf5acfb08776038345d36/docs/weekly-dfs/codex/journal/20261117T115214Z.json",
+        "bound": true
+      },
+      {
+        "id": "2026-w11-ayomanor-condition-20261117T163712Z",
+        "recorded_at": "2026-11-17T16:37:12Z",
+        "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/7d17110ebb6d7906965dd45037dd7c32a87865ca/docs/weekly-dfs/codex/journal/20261117T163712Z.json",
+        "bound": true
+      },
+      {
+        "id": "2026-w11-pit-pressure-condition-20261117T163712Z",
+        "recorded_at": "2026-11-17T16:37:12Z",
+        "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/7d17110ebb6d7906965dd45037dd7c32a87865ca/docs/weekly-dfs/codex/journal/20261117T163712Z.json",
+        "bound": true
+      },
+      {
+        "id": "2026-w11-cook-rushing-role-20261117T163712Z",
+        "recorded_at": "2026-11-17T16:37:12Z",
+        "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/7d17110ebb6d7906965dd45037dd7c32a87865ca/docs/weekly-dfs/codex/journal/20261117T163712Z.json",
+        "bound": true
+      },
+      {
+        "id": "2026-w11-tyson-health-role-20261119T111008Z",
+        "recorded_at": "2026-11-19T11:10:08Z",
+        "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/c940a79221091fa83515dca3549a85a187275d85/docs/weekly-dfs/codex/journal/20261119T111008Z.json",
+        "bound": true
+      },
+      {
+        "id": "2026-w11-johnson-lead-role-20261121T110954Z",
+        "recorded_at": "2026-11-21T11:09:54Z",
+        "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/f499e8a4e1cab3371e29489382b9b4ad964eb90e/docs/weekly-dfs/codex/journal/20261121T110954Z.json",
+        "bound": true
+      }
+    ],
+    "retired_or_superseded": [
+      {
+        "id": "2026-w11-johnson-condition-1117",
+        "recorded_at": "2026-11-17T11:52:14Z",
+        "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/ed581e4a7a40f8f3a9adf5acfb08776038345d36/docs/weekly-dfs/codex/journal/20261117T115214Z.json",
+        "bound": false
+      },
+      {
+        "id": "2026-w11-freiermuth-risk-1117",
+        "recorded_at": "2026-11-17T11:52:14Z",
+        "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/ed581e4a7a40f8f3a9adf5acfb08776038345d36/docs/weekly-dfs/codex/journal/20261117T115214Z.json",
+        "bound": false
+      },
+      {
+        "id": "2026-w11-williams-run-role-20261117T163712Z",
+        "recorded_at": "2026-11-17T16:37:12Z",
+        "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/7d17110ebb6d7906965dd45037dd7c32a87865ca/docs/weekly-dfs/codex/journal/20261117T163712Z.json",
+        "bound": false
+      }
+    ],
+    "current_qualifications": [
+      "Robinson IR removes one possible return from original Ayomanor condition; Tate Friday FP/Q and competitor routes remain relevant.",
+      "Herbig OUT weakens retained Pittsburgh pressure case; retain original expectation text.",
+      "Johnson's Saturday expectation supersedes the earlier Tuesday availability condition; Ott full is a material uncertainty, not a snap-share forecast."
+    ]
+  },
+  "projection_only_baseline": {
+    "status": "unavailable",
+    "why": "200 rendered projection rows vs 519 official eligible IDs; export did not provide additional rows."
+  },
+  "last_availability_observation": {
+    "observed_at": "2026-11-22T15:57:46Z",
+    "observed_at_toronto": "2026-11-22T10:57:46-05:00",
+    "all_selected_sunday_actives_certified": false,
+    "note": "Official team injury reports and NFL game centers were re-read; complete Sunday game-day lists were not visible in those sources at the check. No selected player has a current official OUT designation in inspected evidence. Do not infer active status from blank DK flags, absence from practice report or full participation."
+  },
+  "change_triggers": [
+    "New pre-cutoff evidence of Johnson inactive/limited would have reopened exact P‑2; no such official evidence observed at decision.",
+    "A credible WR4 or rotation report would have reopened the Dike comparison; Tate’s FP/Q alone does not identify the lost routes.",
+    "Late inactive announcements and all subsequent evidence are outcome context only; never revise the frozen nine."
+  ],
+  "unresolved_assumptions": [
+    "Ayomanor’s role is the weakest assumption: Tate was full Friday but remains questionable, and a return can reduce Ayomanor’s routes despite Robinson’s IR placement. Johnson’s 22 carries and seven targets came without Ott; Ott is now full and two KC linemen are out. Pittsburgh loses Herbig.",
+    "Meyers’s late game leaves confirmed game-day availability unresolved at cutoff; ankle limited/no designation is not assurance."
+  ],
+  "input_records": {
+    "codex_v1": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/078ea5e002f3eeb5fe15197fdd562b3f4f5d6906/docs/weekly-dfs/codex/2026/week-11/daily/2026-11-17.json",
+    "claude_v1": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/bd01626c3ab7005c37d996a965675e87c5226bdf/docs/weekly-dfs/codex/2026/week-11/collaboration/20261117T140000Z-claude-v1.json",
+    "grok_questions": "https://github.com/Prometheus-Frameworks/TIBER-Research/pull/144#issuecomment-6951178993",
+    "grok_retained": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/c81fed924a51ee1e019492342503483453888bae/docs/weekly-dfs/codex/2026/week-11/collaboration/20261117T163504Z-grok-questions-receipt.md",
+    "claude_p1": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/d3e886c7228389ae056c85de3b15e12109a74995/docs/weekly-dfs/codex/2026/week-11/collaboration/20261117T163000Z-claude-grok-response.json",
+    "codex_integration_p2": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/82a53202ef5d8fdffb1c06112d8e6c5e360c273a/docs/weekly-dfs/codex/2026/week-11/daily/20261117T163504Z-editor-integration.json",
+    "claude_p2": "https://github.com/Prometheus-Frameworks/TIBER-Research/pull/144#issuecomment-6954497612",
+    "p3": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/f499e8a4e1cab3371e29489382b9b4ad964eb90e/docs/weekly-dfs/codex/2026/week-11/daily/2026-11-21.json",
+    "latest_daily": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/2f705fbb8766a245c56734be4a22f29fc8575367/docs/weekly-dfs/codex/2026/week-11/daily/2026-11-22.json",
+    "claude_p3": "https://github.com/Prometheus-Frameworks/TIBER-Research/pull/144#issuecomment-7079664187",
+    "claude_p3_original": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/86725c4202bdb00c3fc4805445b47f1de31715fc/docs/weekly-dfs/codex/2026/week-11/collaboration/20261122T131307Z-claude-p3-response.json",
+    "claude_p3_retained": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0c5b7cb8aa6d9810794b0b32a57d3f1c8b736099/docs/weekly-dfs/codex/2026/week-11/collaboration/20261122T131307Z-claude-p3-original.json"
+  },
+  "operator_seat": {
+    "participation": "absent",
+    "blind_calls": "absent",
+    "override": "none_received",
+    "pre_override_candidate": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/f499e8a4e1cab3371e29489382b9b4ad964eb90e/docs/weekly-dfs/codex/2026/week-11/daily/2026-11-21.json",
+    "override_salary_or_pick_delta": 0,
+    "note": "No player-specific operator selection or override observed. Prior relay process remains a confounder."
+  },
+  "runtime": {
+    "editor": "Codex",
+    "exact_model_version": null,
+    "claude": "Claude Code (as reported)",
+    "claude_model_version": null,
+    "grok": "Grok Bot",
+    "grok_model_version": null,
+    "source_tools": [
+      "Authorized GitHub",
+      "Firecrawl",
+      "web search",
+      "read-only TIBER capability inspection"
+    ],
+    "usage_cost": null
+  },
+  "validation": {
+    "slot_counts": "QB 1, RB 2, WR 3, TE 1, FLEX 1, DST 1",
+    "unique_ids": 9,
+    "salary_total": 48500,
+    "salary_remaining": 1500,
+    "distinct_selected_games": 7,
+    "official_group_rows": 519,
+    "official_group_games": 10,
+    "platform_game_membership": true,
+    "sunday_inactives_certified": false
+  },
+  "scoring_status": "pending; actual points null",
+  "temporal_integrity": {
+    "deadline_utc": "2026-11-22T17:30:00Z",
+    "late_news_policy": "Append separate observations or outcomes; immutable final holds."
+  },
+  "research_only": true
+}

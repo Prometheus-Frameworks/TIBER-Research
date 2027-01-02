@@ -1,0 +1,426 @@
+{
+  "schema_version": "tiber-dfs-journal/v1",
+  "entries": [
+    {
+      "id": "2026-w14-postgame-first-review",
+      "kind": "outcome_review",
+      "recorded_at": "2026-12-14T11:50:49.674Z",
+      "recorded_at_toronto": "2026-12-14T06:50:49.674-05:00",
+      "research_at": "2026-12-14T11:49:10.148Z",
+      "origin": "agent_chosen",
+      "origin_note": "Scored the earlier choices and tested the claims recorded at their actual cutoffs.",
+      "snapshot_ids": [
+        "2026-w14-2026-12-07-codex-v1",
+        "2026-w14-2026-12-08-daily",
+        "2026-w14-2026-12-09-daily",
+        "2026-w14-2026-12-10-daily",
+        "2026-w14-2026-12-11-daily",
+        "2026-w14-2026-12-12-daily",
+        "2026-w14-2026-12-13-daily",
+        "2026-w14-2026-12-13-freeze"
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w14-2026-12-07-codex-v1",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/92a88db38ea9d432c13ecd67214106a657a2e1c4/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-07.json"
+        },
+        {
+          "snapshot_id": "2026-w14-2026-12-08-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/4c1b3de92993f9517ac285426d233feb45511bf9/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-08.json"
+        },
+        {
+          "snapshot_id": "2026-w14-2026-12-09-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/eba07831ae3c2ab800b2417058d372494dea1687/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-09.json"
+        },
+        {
+          "snapshot_id": "2026-w14-2026-12-10-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/92dc9efe63723fbbf469c2f2a4db54c5c324da54/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-10.json"
+        },
+        {
+          "snapshot_id": "2026-w14-2026-12-11-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/92ca640cf05ada758ddcec99ec4b173bb02094fa/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-11.json"
+        },
+        {
+          "snapshot_id": "2026-w14-2026-12-12-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/7e5211fb52f5e81875c06d3881eb2a31add45c12/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-12.json"
+        },
+        {
+          "snapshot_id": "2026-w14-2026-12-13-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1c8b09fc9f92965d2cd6026e7bfe88ccbf1f7c8a/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-13.json"
+        },
+        {
+          "snapshot_id": "2026-w14-2026-12-13-freeze",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/2c812667d8a15f185de4f32a682dc4dd69d59a79/docs/weekly-dfs/codex/2026/week-14/freeze/20261213T161943Z.json"
+        }
+      ],
+      "title": "Hubbard delivered the biggest revision; two late receivers drew three targets each",
+      "question": "Which revisions changed the score and which role assumptions held?",
+      "why_it_matters": "Pregame selection quality and realized points are different observations.",
+      "findings": [
+        "Mon→Tue Barkley 6.1 to Jeanty 12.5 (+6.4), Waller 0 to Mayer 5.7 (+5.7): +12.1.",
+        "Tue→Fri Pollard 24.8 to Hubbard 42.5 (+17.7), Downs 3.7 to Allen 5.9 (+2.2): +19.9. Other revisions and freeze held. P-1E would add 0.9 replacing Evans with Downs; not selected."
+      ],
+      "interpretation": "The shared nine gained 32.00 over Codex v1, 15.84 over Claude v1. The largest swap gained 17.7 even though the replaced player, Pollard, scored 24.8 and fulfilled his own lead-role expectation.",
+      "alternatives": [
+        "Untriggered P-1E 132.68; +0.90 vs the freeze. Tremble’s 25.7 would beat Mayer’s 5.7, but Waller’s inactive notice was published after freeze. No retrospective selection."
+      ],
+      "uncertainty": "Partial role data, especially Evans routes; provisional stat corrections possible. Better final total in one slate cannot establish agent skill.",
+      "lineup_effect": "Outcome only. Final nine immutable.",
+      "change_triggers": [
+        "A material source/stat correction warrants a new review referencing this one."
+      ],
+      "carry_forward": [
+        "Track role, active status and workload separately. Three receiver targets do not establish a full route load."
+      ],
+      "sources": [
+        {
+          "id": "score",
+          "label": "score",
+          "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=14",
+          "retrieved_at": "2026-12-14T11:47:04.775Z",
+          "retrieved_at_toronto": "2026-12-14T06:47:04.775-05:00",
+          "publication_at": "2026-12-14T11:47:02Z",
+          "scope": "published DK scores; refresh clock not settlement"
+        },
+        {
+          "id": "rules",
+          "label": "rules",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "retrieved_at": "2026-12-14T11:48:27.346Z",
+          "retrieved_at_toronto": "2026-12-14T06:48:27.346-05:00",
+          "publication_at": null,
+          "scope": "Football source or rules; web batch completion is retrieval upper bound."
+        },
+        {
+          "id": "inact",
+          "label": "inact",
+          "url": "https://www.panthers.com/news/week-14-inactives-vs-new-orleans-no-darren-waller-this-week-panther-saints-nfc-south",
+          "retrieved_at": "2026-12-14T11:48:27.346Z",
+          "retrieved_at_toronto": "2026-12-14T06:48:27.346-05:00",
+          "publication_at": "2026-12-13T16:33:00Z",
+          "scope": "Football source or rules; web batch completion is retrieval upper bound."
+        },
+        {
+          "id": "no",
+          "label": "no",
+          "url": "https://www.neworleanssaints.com/game-day/2026/reg-week14/panthers-vs-saints/recap",
+          "retrieved_at": "2026-12-14T11:48:27.346Z",
+          "retrieved_at_toronto": "2026-12-14T06:48:27.346-05:00",
+          "publication_at": null,
+          "scope": "Football source or rules; web batch completion is retrieval upper bound."
+        },
+        {
+          "id": "sf",
+          "label": "sf",
+          "url": "https://www.statmuse.com/nfl/game/12-13-2026-lar-at-sf-19260",
+          "retrieved_at": "2026-12-14T11:48:27.346Z",
+          "retrieved_at_toronto": "2026-12-14T06:48:27.346-05:00",
+          "publication_at": null,
+          "scope": "Football source or rules; web batch completion is retrieval upper bound."
+        },
+        {
+          "id": "lv",
+          "label": "lv",
+          "url": "https://www.statmuse.com/nfl/game/12-13-2026-lv-vs-lac-19257",
+          "retrieved_at": "2026-12-14T11:48:27.346Z",
+          "retrieved_at_toronto": "2026-12-14T06:48:27.346-05:00",
+          "publication_at": null,
+          "scope": "Football source or rules; web batch completion is retrieval upper bound."
+        },
+        {
+          "id": "ten",
+          "label": "ten",
+          "url": "https://static.www.nfl.com/image/upload/v1797197064/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf",
+          "retrieved_at": "2026-12-14T11:48:27.346Z",
+          "retrieved_at_toronto": "2026-12-14T06:48:27.346-05:00",
+          "publication_at": null,
+          "scope": "Football source or rules; web batch completion is retrieval upper bound."
+        }
+      ],
+      "outcomes": [
+        {
+          "id": "review-2026-w14-pollard-lead-dec07",
+          "expectation_id": "2026-w14-pollard-lead-dec07",
+          "expectation": "If available and unrestricted, expect Pollard to lead Tennessee backs in carries against Detroit.",
+          "original_record": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/d5a732b167dd4d52ddd31eb648d164b166ce5a39/docs/weekly-dfs/codex/journal/20261207T114719Z.json",
+          "opportunity_assessment": "supported",
+          "conditions_assessment": "18 carries for 62 yards, also five catches and two total TDs. A real lead role; losing the lineup slot did not falsify it.",
+          "score_explanation": "18 carries for 62 yards, also five catches and two total TDs. A real lead role; losing the lineup slot did not falsify it.",
+          "cutoff_judgment": "Reasonable conditional premise on the evidence in the original record; assess only the observed portion.",
+          "status": "provisional",
+          "source_urls": [
+            "https://static.www.nfl.com/image/upload/v1797197064/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf",
+            "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=14"
+          ]
+        },
+        {
+          "id": "review-w14-mayer-with-bowers-dec08",
+          "expectation_id": "w14-mayer-with-bowers-dec08",
+          "expectation": "If both Raiders tight ends play without a reported limitation, expect Mayer to continue receiving targets.",
+          "original_record": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/75b5a33e30c889c5ef7908615aad9342716d0bac/docs/weekly-dfs/codex/journal/20261208T113926Z.json",
+          "opportunity_assessment": "supported",
+          "conditions_assessment": "Six targets, three catches for 27; Bowers played (seven targets). Receiving involvement held; unrestricted routes not verified.",
+          "score_explanation": "Six targets, three catches for 27; Bowers played (seven targets). Receiving involvement held; unrestricted routes not verified.",
+          "cutoff_judgment": "Reasonable conditional premise on the evidence in the original record; assess only the observed portion.",
+          "status": "provisional",
+          "source_urls": [
+            "https://www.statmuse.com/nfl/game/12-13-2026-lv-vs-lac-19257",
+            "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=14"
+          ]
+        },
+        {
+          "id": "review-w14-thu-evans-role",
+          "expectation_id": "w14-thu-evans-role",
+          "expectation": "Conditional on resuming practice without a new workload restriction, expect Evans to remain a regular receiving option for Purdy alongside the other active receivers.",
+          "original_record": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/769f0efdb8a8b08eaf08404bbc038a70d0a29abe/docs/weekly-dfs/codex/journal/20261210T115928Z.json",
+          "opportunity_assessment": "unassessable",
+          "conditions_assessment": "Played, but only three targets, one catch for 18. Routes and limitation not established; appearance alone does not validate a regular role.",
+          "score_explanation": "Played, but only three targets, one catch for 18. Routes and limitation not established; appearance alone does not validate a regular role.",
+          "cutoff_judgment": "Reasonable conditional premise on the evidence in the original record; assess only the observed portion.",
+          "status": "provisional",
+          "source_urls": [
+            "https://www.statmuse.com/nfl/game/12-13-2026-lar-at-sf-19260",
+            "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=14"
+          ]
+        },
+        {
+          "id": "review-w14-fri-hubbard-dual-role",
+          "expectation_id": "w14-fri-hubbard-dual-role",
+          "expectation": "Expect work as both a runner and a receiver, including passing opportunities if Carolina trails.",
+          "original_record": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/edad4144ea7ec1dc7d4e7959731fd6b467f6d043/docs/weekly-dfs/codex/journal/20261211T115909Z.json",
+          "opportunity_assessment": "supported",
+          "conditions_assessment": "31 carries for 174 and three TDs, two catches for 21. Both forms of use observed; trailing-specific opportunities not isolated. Three TDs drove the spike.",
+          "score_explanation": "31 carries for 174 and three TDs, two catches for 21. Both forms of use observed; trailing-specific opportunities not isolated. Three TDs drove the spike.",
+          "cutoff_judgment": "Reasonable conditional premise on the evidence in the original record; assess only the observed portion.",
+          "status": "provisional",
+          "source_urls": [
+            "https://www.neworleanssaints.com/game-day/2026/reg-week14/panthers-vs-saints/recap",
+            "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=14"
+          ]
+        },
+        {
+          "id": "review-w14-freeze-evans-availability",
+          "expectation_id": "w14-freeze-evans-availability",
+          "expectation": "Treat Evans dressing as the expected outcome, conditional on passing his reported pregame test. Leave a full role unresolved.",
+          "original_record": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0e612c10ccb51ae25fe1f4e5c6de48b211a28b28/docs/weekly-dfs/codex/journal/20261213T162011Z.json",
+          "opportunity_assessment": "supported",
+          "conditions_assessment": "Evans played and caught a pass. The late pregame test did not result in an inactive. Full workload was never established.",
+          "score_explanation": "Evans played and caught a pass. The late pregame test did not result in an inactive. Full workload was never established.",
+          "cutoff_judgment": "Reasonable conditional premise on the evidence in the original record; assess only the observed portion.",
+          "status": "provisional",
+          "source_urls": [
+            "https://www.statmuse.com/nfl/game/12-13-2026-lar-at-sf-19260",
+            "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=14"
+          ]
+        },
+        {
+          "id": "review-w14-freeze-allen-samuel",
+          "expectation_id": "w14-freeze-allen-samuel",
+          "expectation": "Keep Allen as a receiving option with Purdy, but do not treat his previous 99-yard game or an absent Samuel as the baseline.",
+          "original_record": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0e612c10ccb51ae25fe1f4e5c6de48b211a28b28/docs/weekly-dfs/codex/journal/20261213T162011Z.json",
+          "opportunity_assessment": "supported",
+          "conditions_assessment": "Allen caught all three targets for 29; Samuel caught six of eight for 80. Allen stayed involved without repeating the 99 yards. Causation and route shares unresolved.",
+          "score_explanation": "Allen caught all three targets for 29; Samuel caught six of eight for 80. Allen stayed involved without repeating the 99 yards. Causation and route shares unresolved.",
+          "cutoff_judgment": "Reasonable conditional premise on the evidence in the original record; assess only the observed portion.",
+          "status": "provisional",
+          "source_urls": [
+            "https://www.statmuse.com/nfl/game/12-13-2026-lar-at-sf-19260",
+            "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=14"
+          ]
+        },
+        {
+          "id": "review-w14-freeze-panthers-dst-qb",
+          "expectation_id": "w14-freeze-panthers-dst-qb",
+          "expectation": "The Carolina defense will face a Saints offense without its listed starting QB Shough, the availability condition supporting this pick.",
+          "original_record": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0e612c10ccb51ae25fe1f4e5c6de48b211a28b28/docs/weekly-dfs/codex/journal/20261213T162011Z.json",
+          "opportunity_assessment": "supported",
+          "conditions_assessment": "Rattler started and passed for 327 yards. Carolina scored just 3 DK: three sacks + two interceptions − four for 35 PA. Correct QB premise did not imply a strong DST score.",
+          "score_explanation": "Rattler started and passed for 327 yards. Carolina scored just 3 DK: three sacks + two interceptions − four for 35 PA. Correct QB premise did not imply a strong DST score.",
+          "cutoff_judgment": "Reasonable conditional premise on the evidence in the original record; assess only the observed portion.",
+          "status": "provisional",
+          "source_urls": [
+            "https://www.neworleanssaints.com/game-day/2026/reg-week14/panthers-vs-saints/recap",
+            "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=14"
+          ]
+        }
+      ],
+      "review_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0034dcc22feddd1259c33adbfb3492186a206b3d/docs/weekly-dfs/codex/2026/week-14/reviews/20261214T114910Z.json"
+    },
+    {
+      "id": "2026-w15-monday-ward-tate",
+      "kind": "scheduled_research",
+      "recorded_at": "2026-12-14T11:50:49.674Z",
+      "recorded_at_toronto": "2026-12-14T06:50:49.674-05:00",
+      "research_at": "2026-12-14T11:50:04.246Z",
+      "origin": "agent_chosen",
+      "origin_note": "Codex did not inspect any Week 15 Claude player selections before saving; shared prior-week research and public prices were used. No new operator shortlist; Bryant was previously discussed, and his current price and targets were independently checked.",
+      "snapshot_ids": [
+        "2026-w15-2026-12-14-codex-v1"
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w15-2026-12-14-codex-v1",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0034dcc22feddd1259c33adbfb3492186a206b3d/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-14.json"
+        }
+      ],
+      "title": "Does Ward’s work with Tate support a $13,000 pairing?",
+      "question": "Which prior-week opportunities can carry to a new salary pool without relying on another explosive scoring play?",
+      "why_it_matters": "Ward’s passing and Tate’s receiving points can rise together; a lower-volume game also hurts both.",
+      "findings": [
+        "Ward attempted 40 passes after 25 in Week 13; he threw two TDs in each. Tate drew 11 targets in the loss.",
+        "Mayer drew six targets with Bowers. Jeanty drew nine and caught only four in a 41–18 loss. Trailing volume may inflate both roles.",
+        "Coker gained 90 yards on eight catches without scoring. Paying $13,400 for him and Hubbard depends on Carolina sustaining offensive volume."
+      ],
+      "interpretation": "Take the evidenced roles and leave the pace assumption open. Avoid making the two Tennessee touchdowns or Hubbard’s three rush TDs a baseline.",
+      "alternatives": [
+        "Stafford ($5,700) instead of Ward saves $400 but discards the Tate pairing. Reassess if Tennessee passing volume or line health weakens.",
+        "Schultz ($3,200) fits in place of Mayer and would spread risk away from LV; his three catches for 31 do not yet outweigh Mayer’s six-target evidence. Bowers dominating routes would reopen it."
+      ],
+      "uncertainty": "Four slots depend on Carolina and Las Vegas across two games, and Ward/Tate depend on the same passing attack. Last week’s 52-point Panthers performance and Tennessee’s 40 passes are poor baselines. Pittsburgh’s own Monday game has not yet informed the defense pick.",
+      "lineup_effect": "New slate; 49800 spent, 200 remaining.",
+      "change_triggers": [
+        "Which injuries from Week 14 carry into practice? No Week 15 game-day status inferred from a blank flag.",
+        "Are Jeanty and Mayer both earning passing work outside catch-up scripts?",
+        "All-nine coherent projections not verified; DK averages and last week’s projections are not forecasts."
+      ],
+      "carry_forward": [
+        "Check the first practice reports, Tennessee target competition and Las Vegas passing-down usage. Account for the Monday night game before retaining Pittsburgh."
+      ],
+      "sources": [
+        {
+          "id": "score",
+          "label": "score",
+          "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=14",
+          "retrieved_at": "2026-12-14T11:47:04.775Z",
+          "retrieved_at_toronto": "2026-12-14T06:47:04.775-05:00",
+          "publication_at": "2026-12-14T11:47:02Z",
+          "scope": "published DK scores; refresh clock not settlement"
+        },
+        {
+          "id": "rules",
+          "label": "rules",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "retrieved_at": "2026-12-14T11:48:27.346Z",
+          "retrieved_at_toronto": "2026-12-14T06:48:27.346-05:00",
+          "publication_at": null,
+          "scope": "Football source or rules; web batch completion is retrieval upper bound."
+        },
+        {
+          "id": "inact",
+          "label": "inact",
+          "url": "https://www.panthers.com/news/week-14-inactives-vs-new-orleans-no-darren-waller-this-week-panther-saints-nfc-south",
+          "retrieved_at": "2026-12-14T11:48:27.346Z",
+          "retrieved_at_toronto": "2026-12-14T06:48:27.346-05:00",
+          "publication_at": "2026-12-13T16:33:00Z",
+          "scope": "Football source or rules; web batch completion is retrieval upper bound."
+        },
+        {
+          "id": "no",
+          "label": "no",
+          "url": "https://www.neworleanssaints.com/game-day/2026/reg-week14/panthers-vs-saints/recap",
+          "retrieved_at": "2026-12-14T11:48:27.346Z",
+          "retrieved_at_toronto": "2026-12-14T06:48:27.346-05:00",
+          "publication_at": null,
+          "scope": "Football source or rules; web batch completion is retrieval upper bound."
+        },
+        {
+          "id": "sf",
+          "label": "sf",
+          "url": "https://www.statmuse.com/nfl/game/12-13-2026-lar-at-sf-19260",
+          "retrieved_at": "2026-12-14T11:48:27.346Z",
+          "retrieved_at_toronto": "2026-12-14T06:48:27.346-05:00",
+          "publication_at": null,
+          "scope": "Football source or rules; web batch completion is retrieval upper bound."
+        },
+        {
+          "id": "lv",
+          "label": "lv",
+          "url": "https://www.statmuse.com/nfl/game/12-13-2026-lv-vs-lac-19257",
+          "retrieved_at": "2026-12-14T11:48:27.346Z",
+          "retrieved_at_toronto": "2026-12-14T06:48:27.346-05:00",
+          "publication_at": null,
+          "scope": "Football source or rules; web batch completion is retrieval upper bound."
+        },
+        {
+          "id": "ten",
+          "label": "ten",
+          "url": "https://static.www.nfl.com/image/upload/v1797197064/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf",
+          "retrieved_at": "2026-12-14T11:48:27.346Z",
+          "retrieved_at_toronto": "2026-12-14T06:48:27.346-05:00",
+          "publication_at": null,
+          "scope": "Football source or rules; web batch completion is retrieval upper bound."
+        },
+        {
+          "id": "ward",
+          "label": "ward",
+          "url": "https://www.tennesseetitans.com/team/players-roster/cam-ward/logs/",
+          "retrieved_at": "2026-12-14T11:48:27.346Z",
+          "retrieved_at_toronto": "2026-12-14T06:48:27.346-05:00",
+          "publication_at": null,
+          "scope": "Football source or rules; web batch completion is retrieval upper bound."
+        },
+        {
+          "id": "den",
+          "label": "den",
+          "url": "https://static.www.nfl.com/image/upload/v1797197386/gamecenter/ac2094c8-4feb-11f1-abca-2c54536568a9.pdf",
+          "retrieved_at": "2026-12-14T11:48:27.346Z",
+          "retrieved_at_toronto": "2026-12-14T06:48:27.346-05:00",
+          "publication_at": null,
+          "scope": "Football source or rules; web batch completion is retrieval upper bound."
+        },
+        {
+          "id": "lon",
+          "label": "lon",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/drake-london-posts-8-126-1-line-in-week-14-loss",
+          "retrieved_at": "2026-12-14T11:48:27.346Z",
+          "retrieved_at_toronto": "2026-12-14T06:48:27.346-05:00",
+          "publication_at": null,
+          "scope": "Football source or rules; web batch completion is retrieval upper bound."
+        },
+        {
+          "id": "dk",
+          "label": "dk",
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157983",
+          "retrieved_at": "2026-12-14T11:47:30.644Z",
+          "retrieved_at_toronto": "2026-12-14T06:47:30.644-05:00",
+          "publication_at": null,
+          "scope": "official eligibility/price"
+        },
+        {
+          "id": "nfl",
+          "label": "nfl",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+          "retrieved_at": "2026-12-14T11:48:27.346Z",
+          "retrieved_at_toronto": "2026-12-14T06:48:27.346-05:00",
+          "publication_at": null,
+          "scope": "Football source or rules; web batch completion is retrieval upper bound."
+        },
+        {
+          "id": "model",
+          "label": "model",
+          "url": "https://dfs.studio/projections/draftkings/nfl/2026-12-20/main-157983",
+          "retrieved_at": "2026-12-14T11:47:31.832Z",
+          "retrieved_at_toronto": "2026-12-14T06:47:31.832-05:00",
+          "publication_at": "2026-12-14T11:42:00Z",
+          "scope": "displayed model leaders only; not all nine"
+        }
+      ],
+      "expectations": [
+        {
+          "id": "w15-mon-tate-ward",
+          "subject": "Carnell Tate",
+          "statement": "If Ward starts and both players are unrestricted, expect Tate to remain a regular receiving option, without assuming 11 targets or another explosive catch.",
+          "support": "11 targets against Detroit; Ward had 40 attempts there but only 25 the game before.",
+          "uncertainty": "Attempts and target competition can both change.",
+          "challenge": "A peripheral role despite normal participation by both, or a material quarterback/availability change.",
+          "observe": "Check starter, inactives, team pass attempts, Tate targets, and routes if verified; score TDs separately.",
+          "source_urls": [
+            "https://www.tennesseetitans.com/team/players-roster/cam-ward/logs/",
+            "https://static.www.nfl.com/image/upload/v1797197064/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf"
+          ],
+          "recorded_at": "2026-12-14T11:50:49.674Z"
+        }
+      ]
+    }
+  ]
+}

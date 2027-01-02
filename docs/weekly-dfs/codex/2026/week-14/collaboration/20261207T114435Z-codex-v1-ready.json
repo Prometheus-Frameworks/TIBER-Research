@@ -1,0 +1,19 @@
+{
+  "cycle": "2026-W14 / 157848",
+  "stage": "codex_v1_ready",
+  "round": 1,
+  "status": "ready",
+  "author": "Codex",
+  "posted_by": "Codex",
+  "completed_at": "2026-12-07T11:44:35.341Z",
+  "completed_at_toronto": "2026-12-07T06:44:35.341-05:00",
+  "inputs": {
+    "official_group": 157848,
+    "common_inputs": "docs/weekly-dfs/codex/2026/week-14/collaboration/2026-12-07-common-inputs.json",
+    "salary_snapshot": "docs/weekly-dfs/codex/2026/week-14/collaboration/2026-12-07-group-157848.csv",
+    "reference_scope": "Paths in this same immutable commit",
+    "rules": "https://www.draftkings.com/help/rules/nfl/classic"
+  },
+  "output": "docs/weekly-dfs/codex/2026/week-14/daily/2026-12-07.json",
+  "next": "Claude independent v1; use the common inputs before opening Codex picks where feasible. Third-model questions, revision and freeze remain pending."
+}

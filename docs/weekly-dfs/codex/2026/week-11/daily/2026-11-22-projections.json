@@ -1,0 +1,105 @@
+{
+  "schema_version": "tiber-external-model-observation/v1",
+  "recorded_at": "2026-11-22T11:45:42Z",
+  "projection": {
+    "provider": "FullTime Fantasy / FFToolbox",
+    "model": "FullTime Fantasy weekly DraftKings projections; version unknown",
+    "as_of": "2026-11-21T23:00:00Z",
+    "as_of_display": "Sat 6:00 PM ET · Week 11",
+    "as_of_note": "November21 date resolved from Saturday of Week11; provider news ingestion/version unknown.",
+    "source_url": "https://fftoolbox.fulltimefantasy.com/football/draftkings-fulltimefantasy-scores.php?dgi=156561",
+    "observed_at": "2026-11-22T11:45:42Z",
+    "annotation_at": "2026-11-22T11:45:42Z",
+    "scoring_basis": "Provider labels DraftKings Main Slate (10 games), group156561. Rounded displayed estimates; not Codex forecasts.",
+    "coverage": "Nine coherent current Main156561 estimates;200 unique rendered model rows, not a complete519-player projection pool or optimal lineup."
+  },
+  "selected": [
+    {
+      "player": "Dak Prescott",
+      "salary": 6700,
+      "points": 29
+    },
+    {
+      "player": "James Cook III",
+      "salary": 7900,
+      "points": 21.5
+    },
+    {
+      "player": "Emmett Johnson",
+      "salary": 6000,
+      "points": 27.2
+    },
+    {
+      "player": "George Pickens",
+      "salary": 6800,
+      "points": 20.4
+    },
+    {
+      "player": "Jordyn Tyson",
+      "salary": 5200,
+      "points": 8.7
+    },
+    {
+      "player": "Elic Ayomanor",
+      "salary": 3700,
+      "points": 9
+    },
+    {
+      "player": "Sam LaPorta",
+      "salary": 4400,
+      "points": 14
+    },
+    {
+      "player": "Jakobi Meyers",
+      "salary": 4500,
+      "points": 12
+    },
+    {
+      "player": "Pittsburgh Steelers",
+      "salary": 3300,
+      "points": 5.8
+    }
+  ],
+  "total": 147.6,
+  "complete_projection_pool_verified": false,
+  "projection_only_optimum": null,
+  "alternatives": [
+    {
+      "player": "Tony Pollard",
+      "salary": 6500,
+      "replaces": "Emmett Johnson",
+      "salary_delta": 500,
+      "total_if_substituted": 49000,
+      "remainder": 1000,
+      "projected_points": 23.2,
+      "current_selected_projected_points": 27.2,
+      "disposition": "decline this morning; viable before freeze",
+      "reason": "Saturday Spears IR is stronger than Friday Q and improves opportunity case; Carter elevation supplies replacement depth, not a quantified role. Prior Pollard receiving outlier remains. Johnson retains observed22carries/seven targets, costs500 less and avoids adding another TEN–DAL player."
+    },
+    {
+      "player": "Kansas City Chiefs",
+      "salary": 4000,
+      "official_player_id": "44944528",
+      "replaces": "Pittsburgh Steelers",
+      "salary_delta": 700,
+      "total_if_substituted": 49200,
+      "remainder": 800,
+      "projected_points": 6.2,
+      "current_selected_projected_points": 5.8,
+      "disposition": "decline this morning",
+      "reason": "Affordable after Herbig OUT; ARI Gaines OUT/Beck Q are relevant, but starter and pressure effects unquantified. KC Norman-Lott/Woods Q and own OL losses remain. Only+0.4 current external-model difference, adds a second KC selection and reduces distinct games7→6; not sufficient to prefer it."
+    },
+    {
+      "player": "Chimere Dike",
+      "salary": 3500,
+      "replaces": "Elic Ayomanor",
+      "salary_delta": -200,
+      "total_if_substituted": 48300,
+      "remainder": 1700,
+      "projected_points": 12.3,
+      "current_selected_projected_points": 9,
+      "disposition": "hold Ayomanor",
+      "reason": "Model favors Dike; retained attributed routes comparable but targets3vs10 favor Ayomanor. TateFP/Q alone does not identify which WR loses work."
+    }
+  ]
+}

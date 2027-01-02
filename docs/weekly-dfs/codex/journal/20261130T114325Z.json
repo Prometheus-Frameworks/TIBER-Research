@@ -1,0 +1,442 @@
+{
+  "schema_version": "tiber-dfs-journal/v1",
+  "entries": [
+    {
+      "id": "2026-w12-outcome-20261130T114325Z",
+      "kind": "outcome_review",
+      "recorded_at": "2026-11-30T11:43:25.566Z",
+      "recorded_at_toronto": "2026-11-30T06:43:25-05:00",
+      "research_at": "2026-11-30T11:43:25.566Z",
+      "origin": "mixed",
+      "origin_note": "Operator raised Higgins/Gesicki before the freeze; postgame assessment by Codex.",
+      "snapshot_ids": [
+        "2026-w12-2026-11-23-codex-v1",
+        "2026-w12-2026-11-24-daily",
+        "2026-w12-2026-11-25-daily",
+        "2026-w12-2026-11-26-daily",
+        "2026-w12-2026-11-27-daily",
+        "2026-w12-2026-11-28-daily",
+        "2026-w12-2026-11-29-daily",
+        "2026-w12-2026-11-29-freeze"
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w12-2026-11-23-codex-v1",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a55d419cb8dd6e2d36f5bcaaa48e440f8a53503e/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-23.md"
+        },
+        {
+          "snapshot_id": "2026-w12-2026-11-24-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/5e3741d266e5d5bc4bbcbeb9e1a255fdc69521d3/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-24.md"
+        },
+        {
+          "snapshot_id": "2026-w12-2026-11-25-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/6a57d4e01f976b0b6e1539b476dd70641504acea/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-25.md"
+        },
+        {
+          "snapshot_id": "2026-w12-2026-11-26-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/31f7d298840d163fbd9b65544aa97cbe1f24d6ca/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-26.md"
+        },
+        {
+          "snapshot_id": "2026-w12-2026-11-27-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/ae4e56f324fe14aa0e5104880461b81513857d00/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-27.md"
+        },
+        {
+          "snapshot_id": "2026-w12-2026-11-28-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/6daf7e07bdffbac314d177a00533932b3dccb521/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-28.md"
+        },
+        {
+          "snapshot_id": "2026-w12-2026-11-29-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/4fac23c790a4614cab0cd62d9ab65e1f693849b3/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-29.json"
+        },
+        {
+          "snapshot_id": "2026-w12-2026-11-29-freeze",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/79451d717e96995cd5a7dc6c8e235630f4db915d/docs/weekly-dfs/codex/2026/week-12/freeze/20261129T161358Z.json"
+        }
+      ],
+      "title": "Week 12: where the shared revision lost points",
+      "question": "Did the changes and their underlying assumptions hold?",
+      "findings": [
+        "Jacoby Brissett → Joe Burrow: 4.7 DK points.",
+        "Tony Pollard → Breece Hall: -11.9 DK points.",
+        "Trey McBride → Mike Gesicki: -16.6 DK points."
+      ],
+      "interpretation": "Hall for Pollard failed on points, and the historical concern that trailing would remove Pollard’s carries failed here. Gesicki had fewer targets than in Week 11 despite Higgins sitting; do not infer routes from that. One week cannot establish author skill.",
+      "uncertainty": [
+        "Route participation not settled from a box score.",
+        "Provisional scoring."
+      ],
+      "lineup_effect": "No pregame change; outcomes only.",
+      "carry_forward": [
+        "Check route and team pass-volume denominators separately."
+      ],
+      "sources": [
+        {
+          "id": "s3",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "label": "Classic scoring/slots",
+          "scope": "Classic scoring/slots",
+          "retrieved_at": "2026-11-30T11:39:27.367Z",
+          "retrieved_at_toronto": "2026-11-30T06:39:27-05:00",
+          "retrieval_window": null,
+          "publication_at": null
+        },
+        {
+          "id": "s5",
+          "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=12",
+          "label": "Completed Sunday games and DK-format scoring",
+          "scope": "Completed Sunday games and DK-format scoring",
+          "retrieved_at": "2026-11-30T11:39:28.202Z",
+          "retrieved_at_toronto": "2026-11-30T06:39:28-05:00",
+          "retrieval_window": null,
+          "publication_at": null
+        },
+        {
+          "id": "s6",
+          "url": "https://fantasydata.com/nfl/boxscore/19629-tennessee-titans-vs-jacksonville-jaguars-week-12-2026",
+          "label": "Week 12 opportunity evidence",
+          "scope": "Week 12 opportunity evidence",
+          "retrieved_at": null,
+          "retrieved_at_toronto": null,
+          "retrieval_window": [
+            "2026-11-30T11:39:28.202Z",
+            "2026-11-30T11:41:50.047Z"
+          ],
+          "publication_at": null
+        },
+        {
+          "id": "s9",
+          "url": "https://static.www.nfl.com/image/upload/v1795986707/gamecenter/abbf3917-4feb-11f1-abca-2c54536568a9.pdf",
+          "label": "Week 12 opportunity evidence",
+          "scope": "Week 12 opportunity evidence",
+          "retrieved_at": null,
+          "retrieved_at_toronto": null,
+          "retrieval_window": [
+            "2026-11-30T11:39:28.202Z",
+            "2026-11-30T11:41:50.047Z"
+          ],
+          "publication_at": null
+        },
+        {
+          "id": "w12-0",
+          "url": "https://static.www.nfl.com/image/upload/v1795987787/gamecenter/abdfc3c2-4feb-11f1-abca-2c54536568a9.pdf",
+          "label": "Week 12 role/availability and game completion",
+          "scope": "postgame evidence",
+          "retrieved_at": null,
+          "retrieval_window": [
+            "2026-11-30T11:39:26.787Z",
+            "2026-11-30T11:43:25.566Z"
+          ],
+          "publication_at": null
+        },
+        {
+          "id": "w12-1",
+          "url": "https://www.jaguars.com/news/in-and-out-2026-week-12-hainsey-active-washington-and-tuten-inactive-for-titans-vs-jaguars",
+          "label": "Week 12 role/availability and game completion",
+          "scope": "postgame evidence",
+          "retrieved_at": null,
+          "retrieval_window": [
+            "2026-11-30T11:39:26.787Z",
+            "2026-11-30T11:43:25.566Z"
+          ],
+          "publication_at": "2026-11-29T16:30:00Z"
+        },
+        {
+          "id": "w12-2",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-12",
+          "label": "Week 12 role/availability and game completion",
+          "scope": "postgame evidence",
+          "retrieved_at": null,
+          "retrieval_window": [
+            "2026-11-30T11:39:26.787Z",
+            "2026-11-30T11:43:25.566Z"
+          ],
+          "publication_at": null
+        }
+      ],
+      "outcomes": [
+        {
+          "id": "review-2026-w12-flowers-20261123T114841Z",
+          "expectation_id": "2026-w12-flowers-20261123T114841Z",
+          "expectation": "A meaningful share of Baltimore’s pass volume, conditional on the current QB context.",
+          "immutable_input": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/975d861b249d095c5829a7e1c3d5bd8ffaad49a4/docs/weekly-dfs/codex/journal/20261123T114841Z.json",
+          "opportunity_assessment": "supported",
+          "conditions_assessment": "Flowers caught five passes for 110 yards and the Ravens’ only passing TD on 27 Brissett attempts.",
+          "score_explanation": "Flowers caught five passes for 110 yards and the Ravens’ only passing TD on 27 Brissett attempts.",
+          "cutoff_judgment": "Prospective claim retained with its original conditions; no touchdown or point total establishes a route count.",
+          "status": "provisional",
+          "source_urls": [
+            "https://static.www.nfl.com/image/upload/v1795987787/gamecenter/abdfc3c2-4feb-11f1-abca-2c54536568a9.pdf"
+          ]
+        },
+        {
+          "id": "review-2026-w12-dike-20261123T114841Z",
+          "expectation_id": "2026-w12-dike-20261123T114841Z",
+          "expectation": "Enough passing work to merit the value slot while Tate is available.",
+          "immutable_input": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/975d861b249d095c5829a7e1c3d5bd8ffaad49a4/docs/weekly-dfs/codex/journal/20261123T114841Z.json",
+          "opportunity_assessment": "supported",
+          "conditions_assessment": "Dike earned eight targets with Tate also involved (nine); six catches yielded only 27 yards.",
+          "score_explanation": "Dike earned eight targets with Tate also involved (nine); six catches yielded only 27 yards.",
+          "cutoff_judgment": "Prospective claim retained with its original conditions; no touchdown or point total establishes a route count.",
+          "status": "provisional",
+          "source_urls": [
+            "https://fantasydata.com/nfl/boxscore/19629-tennessee-titans-vs-jacksonville-jaguars-week-12-2026"
+          ]
+        },
+        {
+          "id": "review-2026-w12-pollard-rushing-20261124T113734Z",
+          "expectation_id": "2026-w12-pollard-rushing-20261124T113734Z",
+          "expectation": "If available, expect Pollard to remain Tennessee’s leading RB by carries; a receiving floor is not assumed.",
+          "immutable_input": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/4f4b7ee1ce88f0751af7af0fc42360e9b297c55b/docs/weekly-dfs/codex/journal/20261124T113734Z.json",
+          "opportunity_assessment": "supported",
+          "conditions_assessment": "Pollard led Tennessee with 20 of the team's 29 carries in a loss; five receptions added 17 yards.",
+          "score_explanation": "Pollard led Tennessee with 20 of the team's 29 carries in a loss; five receptions added 17 yards.",
+          "cutoff_judgment": "Prospective claim retained with its original conditions; no touchdown or point total establishes a route count.",
+          "status": "provisional",
+          "source_urls": [
+            "https://fantasydata.com/nfl/boxscore/19629-tennessee-titans-vs-jacksonville-jaguars-week-12-2026"
+          ]
+        },
+        {
+          "id": "review-2026-w12-dike-rotation-20261125T113623Z",
+          "expectation_id": "2026-w12-dike-rotation-20261125T113623Z",
+          "expectation": "If the same four Titans receivers are available, expect Dike to run more routes than Ridley. No target or TD floor.",
+          "immutable_input": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0e131f37ed4146233db98c2c6051d28a090a1723/docs/weekly-dfs/codex/journal/20261125T113623Z.json",
+          "opportunity_assessment": "unassessable",
+          "conditions_assessment": "Eight targets do not settle whether Dike outrouted Ridley. Matched route counts missing.",
+          "score_explanation": "Eight targets do not settle whether Dike outrouted Ridley. Matched route counts missing.",
+          "cutoff_judgment": "Prospective claim retained with its original conditions; no touchdown or point total establishes a route count.",
+          "status": "unassessable",
+          "source_urls": [
+            "https://fantasydata.com/nfl/boxscore/19629-tennessee-titans-vs-jacksonville-jaguars-week-12-2026"
+          ]
+        },
+        {
+          "id": "review-2026-w12-flowers-role-20261126T111929Z",
+          "expectation_id": "2026-w12-flowers-role-20261126T111929Z",
+          "expectation": "If cleared to play without a reported workload restriction and Brissett starts, expect Flowers to run more routes than Bateman if both play.",
+          "immutable_input": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/92cc8acf79b95cc90c752268b753490db34dfd6d/docs/weekly-dfs/codex/journal/20261126T111929Z.json",
+          "opportunity_assessment": "unassessable",
+          "conditions_assessment": "Brissett started; Flowers produced. Comparable Flowers/Bateman routes not verified.",
+          "score_explanation": "Brissett started; Flowers produced. Comparable Flowers/Bateman routes not verified.",
+          "cutoff_judgment": "Prospective claim retained with its original conditions; no touchdown or point total establishes a route count.",
+          "status": "unassessable",
+          "source_urls": [
+            "https://static.www.nfl.com/image/upload/v1795987787/gamecenter/abdfc3c2-4feb-11f1-abca-2c54536568a9.pdf"
+          ]
+        },
+        {
+          "id": "review-2026-w12-meyers-routes-20261127T115320Z",
+          "expectation_id": "2026-w12-meyers-routes-20261127T115320Z",
+          "expectation": "If active without a reported restriction or in-game injury, expect Meyers to run routes on a majority of Jacksonville dropbacks.",
+          "immutable_input": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/eda3271d86b0fcb02d640990fc858f386a2678c1/docs/weekly-dfs/codex/journal/20261127T115320Z.json",
+          "opportunity_assessment": "unassessable",
+          "conditions_assessment": "Meyers played and had eight targets. His share of team dropbacks with a route is unverified.",
+          "score_explanation": "Meyers played and had eight targets. His share of team dropbacks with a route is unverified.",
+          "cutoff_judgment": "Prospective claim retained with its original conditions; no touchdown or point total establishes a route count.",
+          "status": "unassessable",
+          "source_urls": [
+            "https://fantasydata.com/nfl/boxscore/19629-tennessee-titans-vs-jacksonville-jaguars-week-12-2026"
+          ]
+        },
+        {
+          "id": "review-2026-w12-jax-route-order-20261128T114455Z",
+          "expectation_id": "2026-w12-jax-route-order-20261128T114455Z",
+          "expectation": "With Washington out and both playing unrestricted, expect Meyers to run more routes than Cameron.",
+          "immutable_input": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/52f673186f5af5b5c2110f6f34751db0f2785721/docs/weekly-dfs/codex/journal/20261128T114455Z.json",
+          "opportunity_assessment": "unassessable",
+          "conditions_assessment": "Washington sat. Meyers and Cameron had eight and six targets; route order remains unverified.",
+          "score_explanation": "Washington sat. Meyers and Cameron had eight and six targets; route order remains unverified.",
+          "cutoff_judgment": "Prospective claim retained with its original conditions; no touchdown or point total establishes a route count.",
+          "status": "unassessable",
+          "source_urls": [
+            "https://fantasydata.com/nfl/boxscore/19629-tennessee-titans-vs-jacksonville-jaguars-week-12-2026"
+          ]
+        },
+        {
+          "id": "review-2026-w12-gesicki-routes-20261129T161319Z",
+          "expectation_id": "2026-w12-gesicki-routes-20261129T161319Z",
+          "expectation": "If Higgins sits and Gesicki plays without in-game limitation, expect Gesicki's share of Bengals pass routes to rise versus Week 11, without assuming a touchdown.",
+          "immutable_input": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/79451d717e96995cd5a7dc6c8e235630f4db915d/docs/weekly-dfs/codex/journal/20261129T161358Z.json",
+          "opportunity_assessment": "unassessable",
+          "conditions_assessment": "Higgins sat, but Cincinnati attempted only 19 passes. Gesicki caught one of two targets for 11 yards; routes per dropback and any limitation are unverified.",
+          "score_explanation": "Higgins sat, but Cincinnati attempted only 19 passes. Gesicki caught one of two targets for 11 yards; routes per dropback and any limitation are unverified.",
+          "cutoff_judgment": "Prospective claim retained with its original conditions; no touchdown or point total establishes a route count.",
+          "status": "unassessable",
+          "source_urls": [
+            "https://static.www.nfl.com/image/upload/v1795986707/gamecenter/abbf3917-4feb-11f1-abca-2c54536568a9.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-w13-initial-20261130T114325Z",
+      "kind": "scheduled_research",
+      "recorded_at": "2026-11-30T11:43:25.566Z",
+      "recorded_at_toronto": "2026-11-30T06:43:25-05:00",
+      "research_at": "2026-11-30T11:41:50.047Z",
+      "origin": "agent_chosen",
+      "origin_note": "Codex independent selection; no current-week player guidance or other author picks used.",
+      "snapshot_ids": [
+        "2026-w13-2026-11-30-codex-v1"
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w13-2026-11-30-codex-v1",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1ae34792c73c1a92c104e90e772d5bfdfe9b07fb/docs/weekly-dfs/codex/2026/week-13/daily/2026-11-30.json"
+        }
+      ],
+      "title": "Which volume survives a change of game script?",
+      "question": "Can the receiving work support Swift and the low-cost Tennessee FLEX?",
+      "findings": [
+        "Seven catches on eight targets add a receiving path; nine carries leave him vulnerable to a committee.",
+        "Eight targets and six receptions; only 27 receiving yards. Low-cost volume, weakest upside assumption."
+      ],
+      "interpretation": "Start with Shough and Olave; Pollard and Swift can catch passes even when behind. Dike’s short targets fund London without paying for last week’s touchdowns.",
+      "uncertainty": [
+        "Tennessee accounts for two slots. If its passing work moves away from Dike, short gains give little protection; Shough’s pass attempts need to convert into scores.",
+        "dfsroto reverses several venues compared with official CSV and NFL schedule, and its displayed DST table omits Cleveland. No team or individual projection used."
+      ],
+      "alternatives": [
+        "Malachi Fields ($4,100) for Dike costs $100; four catches for 140 yards do not establish a repeatable route advantage. A change of QB for Cincinnati could change the Browns case."
+      ],
+      "lineup_effect": "Opening nine $49600; $400 left.",
+      "change_triggers": [
+        "Verify Dike and Fields routes per team dropback, Tennessee receiver availability, and Burrow status before deciding.",
+        "Check Jacksonville WR availability before extrapolating Meyers’s role."
+      ],
+      "carry_forward": [
+        "Test role persistence against routes and targets, independently of touchdowns."
+      ],
+      "sources": [
+        {
+          "id": "s0",
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157298",
+          "label": "Official salary CSV",
+          "scope": "Official salary CSV",
+          "retrieved_at": "2026-11-30T11:39:52.736Z",
+          "retrieved_at_toronto": "2026-11-30T06:39:52-05:00",
+          "retrieval_window": null,
+          "publication_at": null
+        },
+        {
+          "id": "s1",
+          "url": "https://www.draftkings.com/lobby/getcontests?sport=NFL",
+          "label": "Featured Sunday Classic group",
+          "scope": "Featured Sunday Classic group",
+          "retrieved_at": "2026-11-30T11:39:26.787Z",
+          "retrieved_at_toronto": "2026-11-30T06:39:26-05:00",
+          "retrieval_window": null,
+          "publication_at": null
+        },
+        {
+          "id": "s2",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+          "label": "NFL Sunday schedule",
+          "scope": "NFL Sunday schedule",
+          "retrieved_at": "2026-11-30T11:40:56.189Z",
+          "retrieved_at_toronto": "2026-11-30T06:40:56-05:00",
+          "retrieval_window": null,
+          "publication_at": null
+        },
+        {
+          "id": "s3",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "label": "Classic scoring/slots",
+          "scope": "Classic scoring/slots",
+          "retrieved_at": "2026-11-30T11:39:27.367Z",
+          "retrieved_at_toronto": "2026-11-30T06:39:27-05:00",
+          "retrieval_window": null,
+          "publication_at": null
+        },
+        {
+          "id": "s4",
+          "url": "https://dfsroto.win/projections",
+          "label": "Incomplete model; venue conflicts",
+          "scope": "Incomplete model; venue conflicts",
+          "retrieved_at": "2026-11-30T11:40:42.746Z",
+          "retrieved_at_toronto": "2026-11-30T06:40:42-05:00",
+          "retrieval_window": null,
+          "publication_at": null
+        },
+        {
+          "id": "s5",
+          "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=12",
+          "label": "Completed Sunday games and DK-format scoring",
+          "scope": "Completed Sunday games and DK-format scoring",
+          "retrieved_at": "2026-11-30T11:39:28.202Z",
+          "retrieved_at_toronto": "2026-11-30T06:39:28-05:00",
+          "retrieval_window": null,
+          "publication_at": null
+        },
+        {
+          "id": "s6",
+          "url": "https://fantasydata.com/nfl/boxscore/19629-tennessee-titans-vs-jacksonville-jaguars-week-12-2026",
+          "label": "Week 12 opportunity evidence",
+          "scope": "Week 12 opportunity evidence",
+          "retrieved_at": null,
+          "retrieved_at_toronto": null,
+          "retrieval_window": [
+            "2026-11-30T11:39:28.202Z",
+            "2026-11-30T11:41:50.047Z"
+          ],
+          "publication_at": null
+        },
+        {
+          "id": "s7",
+          "url": "https://www.fsroundup.com/nfl/game/atlanta-falcons-at-minnesota-vikings-2026-11-29",
+          "label": "Week 12 opportunity evidence",
+          "scope": "Week 12 opportunity evidence",
+          "retrieved_at": null,
+          "retrieved_at_toronto": null,
+          "retrieval_window": [
+            "2026-11-30T11:39:28.202Z",
+            "2026-11-30T11:41:50.047Z"
+          ],
+          "publication_at": null
+        },
+        {
+          "id": "s8",
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2c16-4feb-11f1-abca-2c54536568a9.pdf",
+          "label": "Week 12 opportunity evidence",
+          "scope": "Week 12 opportunity evidence",
+          "retrieved_at": null,
+          "retrieved_at_toronto": null,
+          "retrieval_window": [
+            "2026-11-30T11:39:28.202Z",
+            "2026-11-30T11:41:50.047Z"
+          ],
+          "publication_at": null
+        },
+        {
+          "id": "s9",
+          "url": "https://static.www.nfl.com/image/upload/v1795986707/gamecenter/abbf3917-4feb-11f1-abca-2c54536568a9.pdf",
+          "label": "Week 12 opportunity evidence",
+          "scope": "Week 12 opportunity evidence",
+          "retrieved_at": null,
+          "retrieved_at_toronto": null,
+          "retrieval_window": [
+            "2026-11-30T11:39:28.202Z",
+            "2026-11-30T11:41:50.047Z"
+          ],
+          "publication_at": null
+        }
+      ],
+      "expectations": [
+        {
+          "id": "2026-w13-pollard-lead-20261130T114325Z",
+          "recorded_at": "2026-11-30T11:43:25.566Z",
+          "subject": "Tony Pollard",
+          "statement": "If both Pollard and Spears play without an in-game limitation, Pollard is expected to lead Tennessee RBs in carries.",
+          "support": "Led with 20 carries in Week 12 despite a losing game script.",
+          "challenge": "Another Titans running back matches or exceeds his carries under those conditions.",
+          "uncertainty": "Rotation can change with practice or game conditions.",
+          "observe": "Check availability and compare RB rushing attempts in the NFL gamebook.",
+          "source_urls": [
+            "https://fantasydata.com/nfl/boxscore/19629-tennessee-titans-vs-jacksonville-jaguars-week-12-2026"
+          ]
+        }
+      ],
+      "outcomes": []
+    }
+  ]
+}

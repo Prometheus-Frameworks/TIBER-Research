@@ -1,0 +1,26 @@
+{
+  "cycle": "2026-W15 / 157983",
+  "round": 1,
+  "stage": "codex_v1_ready",
+  "status": "ready",
+  "author": "Codex",
+  "posted_by": "Codex via authorized GitHub connection",
+  "completed_at": "2026-12-14T11:50:49.674Z",
+  "completed_at_toronto": "2026-12-14T06:50:49.674-05:00",
+  "decision_at": "2026-12-14T11:50:04.246Z",
+  "inputs": [
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0034dcc22feddd1259c33adbfb3492186a206b3d/docs/weekly-dfs/codex/2026/week-15/collaboration/2026-12-14-common-inputs.json",
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0034dcc22feddd1259c33adbfb3492186a206b3d/docs/weekly-dfs/codex/2026/week-15/collaboration/2026-12-14-group-157983.csv",
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0034dcc22feddd1259c33adbfb3492186a206b3d/docs/weekly-dfs/codex/2026/week-14/reviews/20261214T114910Z.json"
+  ],
+  "immutable_output": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0034dcc22feddd1259c33adbfb3492186a206b3d/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-14.json",
+  "prior_exposure": "Codex did not inspect any Week 15 Claude player selections before saving; shared prior-week research and public prices were used. No new operator shortlist; Bryant was previously discussed, and his current price and targets were independently checked.",
+  "stages": {
+    "codex_v1_ready": "ready",
+    "claude_v1_ready": "not observed",
+    "grok_questions_ready": "not observed",
+    "collaboration_ready": "pending",
+    "final_frozen": "pending"
+  },
+  "next_handoff": "Claude: save an independent v1 using the common inputs and salary CSV before inspecting Codex choices if feasible. Report actual evidence cutoff, exposure, author, commit and locator."
+}

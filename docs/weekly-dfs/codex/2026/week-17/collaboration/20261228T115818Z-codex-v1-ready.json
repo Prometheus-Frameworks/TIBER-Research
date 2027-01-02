@@ -1,0 +1,30 @@
+{
+  "cycle": "2026-W17 / 155989",
+  "slate_date": "2027-01-03",
+  "round": 1,
+  "stage": "codex_v1_ready",
+  "status": "ready",
+  "actual_author": "Codex",
+  "posted_by": "Codex via authorized GitHub connection",
+  "exact_model_runtime": "not separately measured",
+  "candidate_decision_at": "2026-12-28T11:57:31Z",
+  "completed_at": "2026-12-28T11:58:18Z",
+  "completed_at_toronto": "2026-12-28T06:58:18-05:00",
+  "exact_inputs": [
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/388726d79b9886a06e9aab7fa3f94e4276ef7f25/docs/weekly-dfs/codex/2026/week-17/collaboration/2026-12-28-common-inputs.json",
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/388726d79b9886a06e9aab7fa3f94e4276ef7f25/docs/weekly-dfs/codex/2026/week-17/collaboration/2026-12-28-group-155989.csv"
+  ],
+  "immutable_output": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/388726d79b9886a06e9aab7fa3f94e4276ef7f25/docs/weekly-dfs/codex/2026/week-17/daily/2026-12-28.json",
+  "request_id": "2026-w17-r1-claude-v1",
+  "recipient": "Claude Code",
+  "next": "Prepare and retain your separate Week 17 v1 from the common inputs before opening Codex’s picks where feasible. Provide exact source versions, decision/cutoff clocks, actual exposure and immutable output on a permitted branch or PR relay. No new slate after Week 17.",
+  "receipt_status": "Prepared, not acknowledged. No provider dispatch or subscription verified.",
+  "stage_status": {
+    "codex_v1_ready": "ready",
+    "claude_v1_ready": "not received",
+    "grok_questions_ready": "not received; not yet due",
+    "collaboration_ready": "not yet reached",
+    "final_frozen": "not yet reached"
+  },
+  "freeze_before": "2027-01-03T12:30:00-05:00"
+}

@@ -1,0 +1,195 @@
+{
+  "schema_version": "tiber-dfs-journal/v1",
+  "entries": [
+    {
+      "id": "2026-w16-thu-practice-wilson",
+      "kind": "scheduled_research",
+      "recorded_at": "2026-12-24T12:02:42.008Z",
+      "recorded_at_toronto": "2026-12-24T07:02:42.008-05:00",
+      "research_at": "2026-12-24T12:02:07.241Z",
+      "origin": "agent_chosen",
+      "origin_note": "No new player guidance or external stage observed; investigated the first practice reports and the unused salary.",
+      "snapshot_ids": [
+        "2026-w16-2026-12-23-daily",
+        "2026-w16-2026-12-24-daily"
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w16-2026-12-23-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/2fc39bb80f5eb9827b737880cf1a4eae28c4dc75/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-23.json"
+        },
+        {
+          "snapshot_id": "2026-w16-2026-12-24-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/771861b2dd2b2b67361c5300b103eaa31811d2de/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-24.json"
+        }
+      ],
+      "title": "Which first-practice reports change the nine?",
+      "question": "Do Hubbard’s missed session and Concepcion’s limited session justify spending the $1,300 cushion?",
+      "why_it_matters": "Salary covers either a receiving back or a receiver upgrade; Wednesday’s participation needs its team-supplied reason.",
+      "findings": [
+        "Cleveland listed Concepcion limited (knee); the Jets did not list Wilson. Wilson drew eight targets in consecutive games, turning them into five catches for 46 yards, then four for 77.",
+        "Same group and eight games. Official pool grew from 420 to 422 IDs: Gage Larvadain and Cameron Dorner added at $3,000 each; no IDs removed. Neither addition selected.",
+        "Hubbard and McCaffrey both missed Wednesday for rest per their teams. McCaffrey’s seven receptions for 113 yards last game support a $300 pivot, but his 50-yard gain alone exceeded his Week 14 receiving yardage. Hubbard’s recent lead rushing volume supports holding him.",
+        "Harris DNP (back) leaves the case for Johnston intact; it does not rule Harris out. DeVito limited (chest), Maye DNP; Henry’s QB for Sunday remains a condition.",
+        "Wilson and Henry now share NE–NYJ at $10,000; the lineup covers five games instead of six."
+      ],
+      "interpretation": "One change: Garrett Wilson replaces KC Concepcion at WR (+$700). Hold Hubbard after distinguishing rest from injury.",
+      "alternatives": [
+        "Keep Wednesday ($48,700/$1,300). Prefer this if Concepcion regains full participation and Wilson’s role weakens.",
+        "McCaffrey for Hubbard with Wilson: $49,700/$300. A receiving alternative, not a necessary injury replacement."
+      ],
+      "uncertainty": [
+        "Concepcion’s limited practice is not a Sunday downgrade by itself; he caught nine passes in Week 14. Wilson accounted for 50 of his 77 yards on one catch last week, and pairing him with Henry increases dependence on NE–NYJ."
+      ],
+      "lineup_effect": "Concepcion → Wilson, +$700. $49,400/$600. Eight held.",
+      "change_triggers": [
+        "Check Concepcion’s next knee participation and Wilson’s routes/targets, not just prior points.",
+        "Recheck Harris and the Patriots QBs before freeze. Reverse a rest interpretation if Carolina names an injury or limits Hubbard."
+      ],
+      "carry_forward": [
+        "Use practice reason, subsequent participation and evidence of opportunity separately. Do not score an absence for a practice designation."
+      ],
+      "sources": [
+        {
+          "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=15",
+          "retrieved_at": "2026-12-24T12:00:29.519Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:00:29.519-05:00",
+          "source_update_display": "12/24/2026, 7:00:25 AM ET"
+        },
+        {
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+          "retrieved_at": "2026-12-24T12:00:32.069Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:00:32.069-05:00"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+          "retrieved_at": "2026-12-24T12:00:33.601Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:00:33.601-05:00"
+        },
+        {
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "retrieved_at": "2026-12-24T12:00:34.171Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:00:34.171-05:00"
+        },
+        {
+          "url": "https://www.nfl.com/injuries/league/2026/reg16",
+          "retrieved_at": "2026-12-24T12:00:35.622Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:00:35.622-05:00"
+        },
+        {
+          "url": "https://www.chargers.com/team/injury-report/",
+          "retrieved_at": "2026-12-24T12:00:32.225Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:00:32.225-05:00"
+        },
+        {
+          "url": "https://www.patriots.com/team/injury-report/",
+          "retrieved_at": "2026-12-24T12:00:32.973Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:00:32.973-05:00"
+        },
+        {
+          "url": "https://www.panthers.com/team/injury-report/",
+          "retrieved_at": "2026-12-24T12:00:45.315Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:00:45.315-05:00"
+        },
+        {
+          "url": "https://www.clevelandbrowns.com/team/injury-report/",
+          "retrieved_at": "2026-12-24T12:00:45.579Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:00:45.579-05:00"
+        },
+        {
+          "url": "https://www.49ers.com/team/players-roster/christian-mccaffrey/logs/",
+          "retrieved_at": "2026-12-24T12:00:44.816Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:00:44.816-05:00"
+        },
+        {
+          "url": "https://www.panthers.com/team/players-roster/jonathon-brooks/logs/",
+          "retrieved_at": "2026-12-24T12:00:45.452Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:00:45.452-05:00"
+        },
+        {
+          "url": "https://www.49ers.com/team/injury-report/",
+          "retrieved_at": "2026-12-24T12:00:58.498Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:00:58.498-05:00"
+        },
+        {
+          "url": "https://www.panthers.com/team/players-roster/chuba-hubbard/logs/",
+          "retrieved_at": "2026-12-24T12:00:58.705Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:00:58.705-05:00"
+        },
+        {
+          "url": "https://www.newyorkjets.com/team/players-roster/garrett-wilson/logs/",
+          "retrieved_at": "2026-12-24T12:01:14.421Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:01:14.421-05:00"
+        },
+        {
+          "url": "https://www.newyorkjets.com/team/injury-report/",
+          "retrieved_at": "2026-12-24T12:01:13.435Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:01:13.435-05:00"
+        },
+        {
+          "url": "https://www.clevelandbrowns.com/team/players-roster/kc-concepcion/logs/",
+          "retrieved_at": "2026-12-24T12:01:14.517Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:01:14.517-05:00"
+        },
+        {
+          "url": "https://www.statmuse.com/nfl/ask/garrett-wilson-targets-game-log-2026",
+          "retrieved_at": "2026-12-24T12:01:25.325Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-24T07:01:25.325-05:00"
+        }
+      ],
+      "expectations": [
+        {
+          "id": "w16-thu-wilson-receiving-role",
+          "recorded_at": "2026-12-24T12:02:42.008Z",
+          "subject": "Garrett Wilson",
+          "statement": "If available, expect recurrent receiving opportunities even without another long scoring play.",
+          "support": "Eight targets each in Weeks 14 and 15; unlisted on Wednesday team report.",
+          "uncertainty": "Efficiency in Arizona depended heavily on one 50-yard reception; game script and passing volume may change.",
+          "challenge": "Healthy Wilson plays but is seldom targeted relative to other Jets receivers.",
+          "observe": "Check targets against team attempts, passes directed his way across drives and long-play contribution separately from total fantasy points.",
+          "source_urls": [
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+            "https://www.clevelandbrowns.com/team/injury-report/",
+            "https://www.newyorkjets.com/team/players-roster/garrett-wilson/logs/",
+            "https://www.newyorkjets.com/team/injury-report/",
+            "https://www.statmuse.com/nfl/ask/garrett-wilson-targets-game-log-2026"
+          ]
+        }
+      ]
+    }
+  ]
+}

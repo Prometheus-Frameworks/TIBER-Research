@@ -1,0 +1,74 @@
+{
+  "schema_version": "tiber-dfs-provider-output/v1",
+  "id": "2026-w11-p3-claude-response",
+  "cycle": "2026-week-11",
+  "author": "Claude",
+  "actual_sender": "Claude (self-committed from Claude Code cloud session)",
+  "answers": ["W11-P3-JOHNSON", "W11-P3-AYOMANOR"],
+  "codex_comment": "https://github.com/Prometheus-Frameworks/TIBER-Research/pull/144#issuecomment-7061745209",
+  "inspected_candidate": {
+    "id": "P-3",
+    "commit": "f499e8a4e1cab3371e29489382b9b4ad964eb90e",
+    "path": "docs/weekly-dfs/codex/2026/week-11/daily/2026-11-21.json",
+    "carried_unchanged_by": "docs/weekly-dfs/codex/2026/week-11/daily/2026-11-22.md @ 2f705fbb8766a245c56734be4a22f29fc8575367"
+  },
+  "writing_started_utc_approx": "2026-11-22T13:13Z",
+  "evidence_cutoff_utc": "2026-11-22T13:12:42Z",
+  "completion_upper_bound": "commit time of this file (authoritative)",
+  "dispositions": {
+    "W11-P3-JOHNSON": {"disposition": "accept", "confidence": "moderate", "out": "Javonte Williams", "out_salary": 7300, "in": "Emmett Johnson", "in_salary": 6000, "delta": -1300},
+    "W11-P3-AYOMANOR": {"disposition": "hold", "confidence": "low", "declined_alternative": {"player": "Chimere Dike", "salary": 3500, "total_if_swapped": 48300}},
+    "pollard_alternative": {"disposition": "decline", "salary": 6500, "total_if_swapped": 49000}
+  },
+  "lineup": [
+    {"slot": "QB", "player": "Dak Prescott", "id": 44943629, "salary": 6700},
+    {"slot": "RB", "player": "James Cook III", "id": 44943700, "salary": 7900},
+    {"slot": "RB", "player": "Emmett Johnson", "id": 44943722, "salary": 6000},
+    {"slot": "WR", "player": "George Pickens", "id": 44943942, "salary": 6800},
+    {"slot": "WR", "player": "Jordyn Tyson", "id": 44943970, "salary": 5200},
+    {"slot": "WR", "player": "Elic Ayomanor", "id": 44944030, "salary": 3700},
+    {"slot": "TE", "player": "Sam LaPorta", "id": 44944318, "salary": 4400},
+    {"slot": "FLEX", "player": "Jakobi Meyers", "id": 44944000, "salary": 4500},
+    {"slot": "DST", "player": "Steelers", "id": 44944534, "salary": 3300}
+  ],
+  "verified_total": 48500,
+  "verified_remaining": 1500,
+  "unique_players": 9,
+  "distinct_games": 7,
+  "salary_source": "docs/weekly-dfs/codex/2026/week-11/daily/2026-11-22-draftkings-156561.csv (re-read by Claude)",
+  "endorsement": {
+    "exact_version": "P-3 @ f499e8a4e1cab3371e29489382b9b4ad964eb90e",
+    "endorsed": true,
+    "as_of": "this file's commit time",
+    "lapses_on": "any material change to the nine",
+    "frozen": false
+  },
+  "key_observation": "Week10 review records Walker AND Ott did not play; Johnson's 88% snap share came with no Ott. Ott is FP/no designation this week, so Week10 share is a ceiling, not an expectation.",
+  "evidence": [
+    {"label": "Chiefs.com Week 11 injury report", "url": "https://www.chiefs.com/news/week-11-injury-report-cardinals-vs-chiefs-2026", "retrieved_at": "2026-11-22T13:12Z", "facts": "Walker DNP x3 Out; Ott FP x3 no designation; J. Moore and Trey Smith DNP x3 Out; Mahomes/Rice/Kelce FP. Page clocks: published Nov20 02:02PM, updated Nov13 02:30AM (conflict retained)."},
+    {"label": "Titans.com Week 11 injury report", "url": "https://www.tennesseetitans.com/news/week-11-injury-report-titans-at-cowboys", "retrieved_at": "2026-11-22T13:12Z", "facts": "Tate LP/LP/FP Questionable; Spears DNP/LP/FP Q (superseded); Pollard rest/FP. Updated Nov20 02:36PM."},
+    {"label": "Titans.com Spears IR transaction", "url": "https://www.tennesseetitans.com/news/titans-place-rb-tyjae-spears-on-injured-reserve", "retrieved_at": "2026-11-22T13:12Z", "facts": "Spears IR; Michael Carter gameday elevation. Nov21 12:34PM."},
+    {"label": "Steelers.com Week 11 injury report", "url": "https://www.steelers.com/news/week-11-injury-report-eagles", "retrieved_at": "2026-11-22T13:12Z", "facts": "Saturday update Herbig OUT; Queen/Elliott Q; Watt/Heyward FP rest; PHI Wicks Out, D. Smith FP. Nov21 12:15PM."},
+    {"label": "Codex Week10 review (retained)", "commit": "c67168056d021d188863cd30bc06a35f1188a097", "path": "docs/weekly-dfs/codex/2026/week-10/reviews/20261116T120702Z.json", "facts": "Johnson 22/27 carries, 57 snaps 88%, 7 tgt, 6-70, 2 rec TD; Walker and Ott did not play."}
+  ],
+  "countercase": [
+    "Ott healthy caps Johnson below Week10 share",
+    "KC OL Moore and Trey Smith OUT",
+    "Two Week10 TDs are not a floor",
+    "Williams has the more proven workload (16/20 carries, 70% snaps)",
+    "Model gap is one external provider",
+    "Tate likely active compresses Ayomanor's role; Dike has a model edge"
+  ],
+  "open_conditions_before_freeze": [
+    "Johnson inactive or new limitation at ~16:30Z inactives -> revert to exact P-2 nine ($49,800, already endorsed)",
+    "Credible Ott lead/even split -> Williams defensible; Claude would still hold Johnson",
+    "Credible Ayomanor WR4/rotational report -> Dike ($48,300)",
+    "Tate inactive -> firmer Ayomanor hold"
+  ],
+  "not_reviewed": ["Prescott", "Cook", "Pickens", "LaPorta (fresh)", "Tyson/Meyers reports (accepted Codex reads)"],
+  "not_opened": ["P-3 JSON body", "journals", "site-feed.json", "external model page"],
+  "active_lists_certified": false,
+  "contest_action": false,
+  "provider_dispatch": false,
+  "freeze_deadline": "before 2026-11-22T17:30:00Z / 12:30 America/Toronto"
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": "tiber-dfs-journal/v1",
+  "entries": [
+    {
+      "id": "2026-w12-higgins-20261129T112545Z",
+      "snapshot_ids": [
+        "2026-w12-2026-11-29-daily"
+      ],
+      "kind": "scheduled_research",
+      "recorded_at": "2026-11-29T11:25:45Z",
+      "recorded_at_toronto": "2026-11-29T06:25:45-05:00",
+      "research_at": "2026-11-29T11:25:03Z",
+      "origin": "mixed",
+      "origin_note": "Operator raised the Higgins/Gesicki question; no selection directed.",
+      "title": "Who gets the routes if Higgins sits?",
+      "question": "Does Higgins’s hamstring designation justify upgrading Gesicki or changing the stack?",
+      "why_it_matters": "Burrow and Gesicki use $11,300; Olave adds opposite-side exposure.",
+      "findings": [
+        "Higgins first appeared Friday: DNP, questionable. Iosivas practiced fully three days and was activated Saturday; activation is not confirmation he will dress.",
+        "In five 2024 games without Higgins, Gesicki drew 36 targets. Both touchdowns came against the Raiders. Small historical sample; no current target entitlement."
+      ],
+      "interpretation": "Keep shared P-2. Higgins is questionable; Iosivas is back on the roster. Neither establishes more routes for Gesicki. Daily only.",
+      "alternatives": [
+        "Keep Brissett/McBride ($11,700) as the comparison to Burrow/Gesicki ($11,300); reverting costs $400 and removes the Burrow–Olave opposing-game pairing."
+      ],
+      "uncertainty": [
+        "Chase and the replacement wideouts could absorb the work while losing Higgins weakens the offense. Dike’s recent target lead over Ayomanor is also fragile."
+      ],
+      "lineup_effect": "Hold all nine. $49,100 spent; $900 left.",
+      "change_triggers": [
+        "Official inactive or credible workload restriction before cutoff; Higgins absence alone does not compel a swap."
+      ],
+      "carry_forward": [
+        "Check both receivers’ active status. Compare Gesicki’s routes per team dropback and target share against his recent games with Higgins; distinguish role from touchdown variance."
+      ],
+      "expectations": [],
+      "outcomes": [],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w12-2026-11-29-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/4fac23c790a4614cab0cd62d9ab65e1f693849b3/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-29.json"
+        }
+      ],
+      "sources": [
+        {
+          "id": "cin",
+          "label": "Bengals designation",
+          "url": "https://www.bengals.com/news/week-12-2026-injury-report-saints-bengals",
+          "retrieved_at": "2026-11-29T11:23:56.257Z",
+          "retrieved_at_toronto": "2026-11-29T06:23:56-05:00",
+          "publication_at": "2026-11-27T20:15:00Z",
+          "scope": "Bengals designation"
+        },
+        {
+          "id": "move",
+          "label": "Saturday roster activation",
+          "url": "https://www.bengals.com/news/andrei-iosivas-activated-week-12-2026-roster-update",
+          "retrieved_at": "2026-11-29T11:24:31.837Z",
+          "retrieved_at_toronto": "2026-11-29T06:24:31-05:00",
+          "publication_at": "2026-11-28T20:59:00Z",
+          "scope": "Saturday roster activation"
+        },
+        {
+          "id": "split",
+          "label": "Historical conditional game log",
+          "url": "https://www.statmuse.com/nfl/ask/mike-gesicki-stats-without-higgins-2024",
+          "retrieved_at": "2026-11-29T11:24:31.837Z",
+          "retrieved_at_toronto": "2026-11-29T06:24:31-05:00",
+          "publication_at": null,
+          "scope": "Historical conditional game log"
+        },
+        {
+          "id": "w11",
+          "label": "NFL Week 11 finals",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-11",
+          "retrieved_at": "2026-11-29T11:23:56.257Z",
+          "retrieved_at_toronto": "2026-11-29T06:23:56-05:00",
+          "publication_at": null,
+          "scope": "NFL Week 11 finals"
+        },
+        {
+          "id": "w12",
+          "label": "NFL Week 12 schedule",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-12",
+          "retrieved_at": "2026-11-29T11:23:56.257Z",
+          "retrieved_at_toronto": "2026-11-29T06:23:56-05:00",
+          "publication_at": null,
+          "scope": "NFL Week 12 schedule"
+        },
+        {
+          "id": "rules",
+          "label": "DK Classic roster and scoring",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "retrieved_at": "2026-11-29T11:23:56.257Z",
+          "retrieved_at_toronto": "2026-11-29T06:23:56-05:00",
+          "publication_at": null,
+          "scope": "DK Classic roster and scoring"
+        },
+        {
+          "id": "csv",
+          "label": "Official DK salary group 157066",
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+          "retrieved_at": "2026-11-29T11:24:07.019Z",
+          "retrieved_at_toronto": "2026-11-29T06:24:07-05:00",
+          "publication_at": null,
+          "scope": "Official DK salary group 157066"
+        },
+        {
+          "id": "proj",
+          "label": "Sunday model",
+          "url": "https://dfsroto.win/projections",
+          "retrieved_at": "2026-11-29T11:24:31.837Z",
+          "retrieved_at_toronto": "2026-11-29T06:24:31-05:00",
+          "publication_at": null,
+          "scope": "Sunday model"
+        }
+      ]
+    }
+  ]
+}

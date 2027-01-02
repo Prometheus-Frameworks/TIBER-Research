@@ -1,0 +1,130 @@
+{
+  "id": "2026-w17-20261229-p1",
+  "kind": "scheduled_research",
+  "recorded_at": "2026-12-29T11:09:32Z",
+  "recorded_at_toronto": "2026-12-29T06:09:32-05:00",
+  "research_at": "2026-12-29T11:08:59Z",
+  "origin": "agent_chosen",
+  "origin_note": "Claude chose three challenges after reading Codex v1. Codex checked the evidence and made the Tuesday decision. No operator football input.",
+  "title": "Does Wilson need Smith to keep drawing targets?",
+  "question": "Does the QB uncertainty justify moving Wilson, or are the Rams pair and Wallace the more useful places to revisit?",
+  "why_it_matters": "The $6,500 Wilson slot and $10,200 Rams pair have different dependencies on availability.",
+  "snapshot_ids": [
+    "2026-w17-2026-12-28-codex-v1",
+    "2026-w17-2026-12-29-daily"
+  ],
+  "lineup_records": [
+    {
+      "snapshot_id": "2026-w17-2026-12-28-codex-v1",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/388726d79b9886a06e9aab7fa3f94e4276ef7f25/docs/weekly-dfs/codex/2026/week-17/daily/2026-12-28.json"
+    },
+    {
+      "snapshot_id": "2026-w17-2026-12-29-daily",
+      "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/ddea9446ffe0d6978abf1497d0e2b68fa6933845/docs/weekly-dfs/codex/2026/week-17/daily/2026-12-29.json"
+    }
+  ],
+  "findings": [
+    "Accept the nine and hold Hubbard, Jeanty, Shakir, Warren and Steelers. No selected export flag. Team totals alone would not justify changing RBs; look for restricted workloads.",
+    "Qualify the Geno trigger: recheck his knee, but do not automatically move Wilson if Klubnik starts. The gamebook credits seven catches on eight targets; Klubnik completed short and deep balls to him on distinct drives.",
+    "Accept the Adams trigger. Monday coaching comments favor continued opportunity. The Rams team injury table is for Seattle, not a Week 17 OUT ruling. Keep one Rams receiver.",
+    "Decline Tre Tucker today. His last three receiving lines were 5/87, 2/10 and 1/8. Wallace had seven targets with Beck. Tucker saves $600 ($49,300/$700 left), retains the LV–ARI game but puts both slots on Vegas with Jeanty. Reopen on actual participation or QB change."
+  ],
+  "interpretation": "All nine held after Claude’s P-1. Klubnik repeatedly targeted Wilson in relief; McVay’s update supports Mumpfield’s opportunity without resolving Adams’s status.",
+  "alternatives": [
+    "Decline Tre Tucker today. His last three receiving lines were 5/87, 2/10 and 1/8. Wallace had seven targets with Beck. Tucker saves $600 ($49,300/$700 left), retains the LV–ARI game but puts both slots on Vegas with Jeanty. Reopen on actual participation or QB change."
+  ],
+  "uncertainty": [
+    "Stafford managed 191 yards on 41 attempts last week. Even if Adams misses, passing efficiency and Mumpfield’s target volume can fall together; Minnesota need not defend Wilson as New England did.",
+    "No verified Week 17 final injury report or coherent projection."
+  ],
+  "lineup_effect": "Nine unchanged, $49,900 / $100 left.",
+  "change_triggers": [
+    "Adams activated, Mumpfield first-team involvement reduced or Rams QB changes",
+    "Wilson usage or health changes, rather than a QB label alone",
+    "Wallace limited, Beck replaced, or Raiders materially expand Tucker’s targets"
+  ],
+  "carry_forward": [
+    "Check team reps and activation for Adams; distinguish Wilson targets from conversion if Klubnik starts."
+  ],
+  "sources": [
+    {
+      "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=155989",
+      "retrieved_at": "2026-12-29T11:07:35Z",
+      "retrieved_at_toronto": "2026-12-29T06:07:35-05:00",
+      "publication_at": null,
+      "source_clock_display": null
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-17",
+      "retrieved_at": "2026-12-29T11:07:38Z",
+      "retrieved_at_toronto": "2026-12-29T06:07:38-05:00",
+      "publication_at": null,
+      "source_clock_display": null
+    },
+    {
+      "url": "https://www.draftkings.com/help/rules/nfl/classic",
+      "retrieved_at": "2026-12-29T11:07:37Z",
+      "retrieved_at_toronto": "2026-12-29T06:07:37-05:00",
+      "publication_at": null,
+      "source_clock_display": null
+    },
+    {
+      "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=16",
+      "retrieved_at": "2026-12-29T11:07:27Z",
+      "retrieved_at_toronto": "2026-12-29T06:07:27-05:00",
+      "publication_at": null,
+      "source_clock_display": "updated Dec 29 06:07:24 ET"
+    },
+    {
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-mcvay-its-less-likely-than-likely-davante-adams-will-return-vs-bucs-on-sunday",
+      "retrieved_at": "2026-12-29T11:07:57Z",
+      "retrieved_at_toronto": "2026-12-29T06:07:57-05:00",
+      "publication_at": null,
+      "source_clock_display": "Dec 28 12:36 PM"
+    },
+    {
+      "url": "https://abc7ny.com/post/glenn-says-smith-is-jets-qb1-healthy-despite-klubniks-strong-showing/20202127/",
+      "retrieved_at": "2026-12-29T11:07:56Z",
+      "retrieved_at_toronto": "2026-12-29T06:07:56-05:00",
+      "publication_at": null,
+      "source_clock_display": "Dec 28 7:25 PM on retrieved page (search indexed 5:39 PM)"
+    },
+    {
+      "url": "https://static.www.nfl.com/image/upload/v1798405451/gamecenter/ac9e4134-4feb-11f1-abca-2c54536568a9.pdf",
+      "retrieved_at": "2026-12-29T11:07:56Z",
+      "retrieved_at_toronto": "2026-12-29T06:07:56-05:00",
+      "publication_at": null,
+      "source_clock_display": "Dec 27 game; publication clock unknown"
+    },
+    {
+      "url": "https://www.raiders.com/team/players-roster/tre-tucker/logs/",
+      "retrieved_at": "2026-12-29T11:07:56Z",
+      "retrieved_at_toronto": "2026-12-29T06:07:56-05:00",
+      "publication_at": null,
+      "source_clock_display": null
+    },
+    {
+      "url": "https://www.therams.com/team/injury-report/",
+      "retrieved_at": "2026-12-29T11:07:56Z",
+      "retrieved_at_toronto": "2026-12-29T06:07:56-05:00",
+      "publication_at": null,
+      "source_clock_display": null
+    }
+  ],
+  "expectations": [
+    {
+      "id": "w17-tue-wilson-with-klubnik",
+      "recorded_at": "2026-12-29T11:09:32Z",
+      "subject": "Garrett Wilson with Cade Klubnik",
+      "statement": "If Klubnik starts and Wilson plays unrestricted, expect Wilson to draw targets across multiple drives.",
+      "support": "Klubnik found Wilson on separate drives at short and deep levels in relief against New England.",
+      "uncertainty": "A relief appearance does not establish the Minnesota game plan; Smith retains starting priority if healthy.",
+      "challenge": "Both conditions hold but Wilson is targeted only on one possession or not at all.",
+      "observe": "Confirm starter and participation, then chart intended receiver by drive from the official gamebook. Mark the conditional test unassessable if Smith starts.",
+      "source_urls": [
+        "https://static.www.nfl.com/image/upload/v1798405451/gamecenter/ac9e4134-4feb-11f1-abca-2c54536568a9.pdf",
+        "https://abc7ny.com/post/glenn-says-smith-is-jets-qb1-healthy-despite-klubniks-strong-showing/20202127/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,847 @@
+{
+  "id": "2026-w16-postgame-20261228",
+  "season": 2026,
+  "week": 16,
+  "slate_date": "2026-12-27",
+  "draft_group_id": 158533,
+  "recorded_at": "2026-12-28T11:56:40Z",
+  "recorded_at_toronto": "2026-12-28T06:56:40-05:00",
+  "scoring_status": "provisional",
+  "predecessor": null,
+  "method": "Published DraftKings FP column, selected main slate, 0 live / 8 final / 0 upcoming. Matched priced rows, aliases KC Concepcion and LAC DST. Freiermuth is absent from the table and confirmed inactive by NFL gamebook, hence zero. No platform settlement or stat-correction finality claimed. LAC DST: four sacks + two INT + one point for 20 allowed = 9.",
+  "sources": [
+    {
+      "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=16",
+      "retrieved_at": "2026-12-28T11:53:10Z",
+      "retrieved_at_toronto": "2026-12-28T06:53:10-05:00",
+      "publication_at": null,
+      "publication_display": "Updated Dec 28, 2026, 06:53:08 ET"
+    },
+    {
+      "url": "https://www.draftkings.com/help/rules/nfl",
+      "retrieved_at": "2026-12-28T11:53:25Z",
+      "retrieved_at_toronto": "2026-12-28T06:53:25-05:00",
+      "publication_at": null,
+      "publication_display": null
+    },
+    {
+      "url": "https://static.www.nfl.com/image/upload/v1798406351/gamecenter/ac9e330f-4feb-11f1-abca-2c54536568a9.pdf",
+      "retrieved_at": "2026-12-28T11:54:47Z",
+      "retrieved_at_toronto": "2026-12-28T06:54:47-05:00",
+      "publication_at": null,
+      "publication_display": null
+    },
+    {
+      "url": "https://www.panthers.com/news/week-16-inactives-at-pittsburgh-jalen-coker-active-but-darren-waller-s-out-again",
+      "retrieved_at": "2026-12-28T11:54:48Z",
+      "retrieved_at_toronto": "2026-12-28T06:54:48-05:00",
+      "publication_at": null,
+      "publication_display": "Dec 27, 2026 at 11:33 AM, team display"
+    },
+    {
+      "url": "https://static.www.nfl.com/image/upload/v1798406351/gamecenter/ac9e3e14-4feb-11f1-abca-2c54536568a9.pdf",
+      "retrieved_at": "2026-12-28T11:54:54Z",
+      "retrieved_at_toronto": "2026-12-28T06:54:54-05:00",
+      "publication_at": null,
+      "publication_display": null
+    },
+    {
+      "url": "https://static.www.nfl.com/image/upload/v1798406231/gamecenter/ac9e3acb-4feb-11f1-abca-2c54536568a9.pdf",
+      "retrieved_at": "2026-12-28T11:55:52Z",
+      "retrieved_at_toronto": "2026-12-28T06:55:52-05:00",
+      "publication_at": null,
+      "publication_display": null
+    },
+    {
+      "url": "https://static.www.nfl.com/image/upload/v1798405451/gamecenter/ac9e4134-4feb-11f1-abca-2c54536568a9.pdf",
+      "retrieved_at": "2026-12-28T11:55:32Z",
+      "retrieved_at_toronto": "2026-12-28T06:55:32-05:00",
+      "publication_at": null,
+      "publication_display": null
+    },
+    {
+      "url": "https://www.raiders.com/team/players-roster/ashton-jeanty/logs/",
+      "retrieved_at": "2026-12-28T11:54:48Z",
+      "retrieved_at_toronto": "2026-12-28T06:54:48-05:00",
+      "publication_at": null,
+      "publication_display": null
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "2026-w16-2026-12-21-codex-v1",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a7fa531790731d07e35ea1037075a2e1fd66922c/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-21.json",
+      "salary_total": 49700,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Justin Herbert",
+          "salary": 5600,
+          "actual_points": 19.92
+        },
+        {
+          "slot": "RB",
+          "player": "Chuba Hubbard",
+          "salary": 8200,
+          "actual_points": 22.7
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 6400,
+          "actual_points": 29.7
+        },
+        {
+          "slot": "WR",
+          "player": "Ladd McConkey",
+          "salary": 6100,
+          "actual_points": 10.2
+        },
+        {
+          "slot": "WR",
+          "player": "Chris Olave",
+          "salary": 6900,
+          "actual_points": 16.9
+        },
+        {
+          "slot": "WR",
+          "player": "KC Concepcion Jr.",
+          "salary": 5300,
+          "actual_points": 5.5
+        },
+        {
+          "slot": "TE",
+          "player": "Pat Freiermuth",
+          "salary": 3500,
+          "actual_points": 0
+        },
+        {
+          "slot": "FLEX",
+          "player": "Harrison Wallace III",
+          "salary": 4700,
+          "actual_points": 9
+        },
+        {
+          "slot": "DST",
+          "player": "Chargers",
+          "salary": 3000,
+          "actual_points": 9
+        }
+      ],
+      "total": 122.92,
+      "replacements": [],
+      "classification": "new_evidence"
+    },
+    {
+      "id": "2026-w16-2026-12-22-daily",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/00765d9bf9e190b20b40ffdbd460751c88de4d39/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-22.json",
+      "salary_total": 48700,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Justin Herbert",
+          "salary": 5600,
+          "actual_points": 19.92
+        },
+        {
+          "slot": "RB",
+          "player": "Chuba Hubbard",
+          "salary": 8200,
+          "actual_points": 22.7
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 6400,
+          "actual_points": 29.7
+        },
+        {
+          "slot": "WR",
+          "player": "Quentin Johnston",
+          "salary": 4600,
+          "actual_points": 15.4
+        },
+        {
+          "slot": "WR",
+          "player": "Chris Olave",
+          "salary": 6900,
+          "actual_points": 16.9
+        },
+        {
+          "slot": "WR",
+          "player": "KC Concepcion Jr.",
+          "salary": 5300,
+          "actual_points": 5.5
+        },
+        {
+          "slot": "TE",
+          "player": "Hunter Henry",
+          "salary": 4000,
+          "actual_points": 3.7
+        },
+        {
+          "slot": "FLEX",
+          "player": "Harrison Wallace III",
+          "salary": 4700,
+          "actual_points": 9
+        },
+        {
+          "slot": "DST",
+          "player": "Chargers",
+          "salary": 3000,
+          "actual_points": 9
+        }
+      ],
+      "total": 131.82,
+      "replacements": [
+        {
+          "out": "Ladd McConkey",
+          "in": "Quentin Johnston",
+          "out_points": 10.2,
+          "in_points": 15.4,
+          "delta": 5.2
+        },
+        {
+          "out": "Pat Freiermuth",
+          "in": "Hunter Henry",
+          "out_points": 0,
+          "in_points": 3.7,
+          "delta": 3.7
+        }
+      ],
+      "classification": "new_evidence"
+    },
+    {
+      "id": "2026-w16-2026-12-23-daily",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/2fc39bb80f5eb9827b737880cf1a4eae28c4dc75/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-23.json",
+      "salary_total": 48700,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Justin Herbert",
+          "salary": 5600,
+          "actual_points": 19.92
+        },
+        {
+          "slot": "RB",
+          "player": "Chuba Hubbard",
+          "salary": 8200,
+          "actual_points": 22.7
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 6400,
+          "actual_points": 29.7
+        },
+        {
+          "slot": "WR",
+          "player": "Quentin Johnston",
+          "salary": 4600,
+          "actual_points": 15.4
+        },
+        {
+          "slot": "WR",
+          "player": "Chris Olave",
+          "salary": 6900,
+          "actual_points": 16.9
+        },
+        {
+          "slot": "WR",
+          "player": "KC Concepcion Jr.",
+          "salary": 5300,
+          "actual_points": 5.5
+        },
+        {
+          "slot": "TE",
+          "player": "Hunter Henry",
+          "salary": 4000,
+          "actual_points": 3.7
+        },
+        {
+          "slot": "FLEX",
+          "player": "Harrison Wallace III",
+          "salary": 4700,
+          "actual_points": 9
+        },
+        {
+          "slot": "DST",
+          "player": "Chargers",
+          "salary": 3000,
+          "actual_points": 9
+        }
+      ],
+      "total": 131.82,
+      "replacements": [],
+      "classification": "unchanged"
+    },
+    {
+      "id": "2026-w16-2026-12-24-daily",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/771861b2dd2b2b67361c5300b103eaa31811d2de/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-24.json",
+      "salary_total": 49400,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Justin Herbert",
+          "salary": 5600,
+          "actual_points": 19.92
+        },
+        {
+          "slot": "RB",
+          "player": "Chuba Hubbard",
+          "salary": 8200,
+          "actual_points": 22.7
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 6400,
+          "actual_points": 29.7
+        },
+        {
+          "slot": "WR",
+          "player": "Quentin Johnston",
+          "salary": 4600,
+          "actual_points": 15.4
+        },
+        {
+          "slot": "WR",
+          "player": "Chris Olave",
+          "salary": 6900,
+          "actual_points": 16.9
+        },
+        {
+          "slot": "WR",
+          "player": "Garrett Wilson",
+          "salary": 6000,
+          "actual_points": 28.6
+        },
+        {
+          "slot": "TE",
+          "player": "Hunter Henry",
+          "salary": 4000,
+          "actual_points": 3.7
+        },
+        {
+          "slot": "FLEX",
+          "player": "Harrison Wallace III",
+          "salary": 4700,
+          "actual_points": 9
+        },
+        {
+          "slot": "DST",
+          "player": "Chargers",
+          "salary": 3000,
+          "actual_points": 9
+        }
+      ],
+      "total": 154.92,
+      "replacements": [
+        {
+          "out": "KC Concepcion Jr.",
+          "in": "Garrett Wilson",
+          "out_points": 5.5,
+          "in_points": 28.6,
+          "delta": 23.1
+        }
+      ],
+      "classification": "new_evidence"
+    },
+    {
+      "id": "2026-w16-2026-12-25-daily",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/c430593d08dda5ba0cc97a3ecc517481ba4c5758/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-25.json",
+      "salary_total": 49400,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Justin Herbert",
+          "salary": 5600,
+          "actual_points": 19.92
+        },
+        {
+          "slot": "RB",
+          "player": "Chuba Hubbard",
+          "salary": 8200,
+          "actual_points": 22.7
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 6400,
+          "actual_points": 29.7
+        },
+        {
+          "slot": "WR",
+          "player": "Quentin Johnston",
+          "salary": 4600,
+          "actual_points": 15.4
+        },
+        {
+          "slot": "WR",
+          "player": "Chris Olave",
+          "salary": 6900,
+          "actual_points": 16.9
+        },
+        {
+          "slot": "WR",
+          "player": "Garrett Wilson",
+          "salary": 6000,
+          "actual_points": 28.6
+        },
+        {
+          "slot": "TE",
+          "player": "Hunter Henry",
+          "salary": 4000,
+          "actual_points": 3.7
+        },
+        {
+          "slot": "FLEX",
+          "player": "Harrison Wallace III",
+          "salary": 4700,
+          "actual_points": 9
+        },
+        {
+          "slot": "DST",
+          "player": "Chargers",
+          "salary": 3000,
+          "actual_points": 9
+        }
+      ],
+      "total": 154.92,
+      "replacements": [],
+      "classification": "unchanged"
+    },
+    {
+      "id": "2026-w16-2026-12-26-daily",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/ba2705e5f4734899bd863d0bc2a32253cf57ffdf/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-26.json",
+      "salary_total": 49800,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Justin Herbert",
+          "salary": 5600,
+          "actual_points": 19.92
+        },
+        {
+          "slot": "RB",
+          "player": "Chuba Hubbard",
+          "salary": 8200,
+          "actual_points": 22.7
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 6400,
+          "actual_points": 29.7
+        },
+        {
+          "slot": "WR",
+          "player": "Quentin Johnston",
+          "salary": 4600,
+          "actual_points": 15.4
+        },
+        {
+          "slot": "WR",
+          "player": "Chris Olave",
+          "salary": 6900,
+          "actual_points": 16.9
+        },
+        {
+          "slot": "WR",
+          "player": "Garrett Wilson",
+          "salary": 6000,
+          "actual_points": 28.6
+        },
+        {
+          "slot": "TE",
+          "player": "Tommy Tremble",
+          "salary": 4400,
+          "actual_points": -0.1
+        },
+        {
+          "slot": "FLEX",
+          "player": "Harrison Wallace III",
+          "salary": 4700,
+          "actual_points": 9
+        },
+        {
+          "slot": "DST",
+          "player": "Chargers",
+          "salary": 3000,
+          "actual_points": 9
+        }
+      ],
+      "total": 151.12,
+      "replacements": [
+        {
+          "out": "Hunter Henry",
+          "in": "Tommy Tremble",
+          "out_points": 3.7,
+          "in_points": -0.1,
+          "delta": -3.8
+        }
+      ],
+      "classification": "new_evidence"
+    },
+    {
+      "id": "2026-w16-2026-12-27-daily",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/691fb9f062c9f9aed56df8a3f4a2dfe1853c4a5d/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-27.json",
+      "salary_total": 49800,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Justin Herbert",
+          "salary": 5600,
+          "actual_points": 19.92
+        },
+        {
+          "slot": "RB",
+          "player": "Chuba Hubbard",
+          "salary": 8200,
+          "actual_points": 22.7
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 6400,
+          "actual_points": 29.7
+        },
+        {
+          "slot": "WR",
+          "player": "Quentin Johnston",
+          "salary": 4600,
+          "actual_points": 15.4
+        },
+        {
+          "slot": "WR",
+          "player": "Chris Olave",
+          "salary": 6900,
+          "actual_points": 16.9
+        },
+        {
+          "slot": "WR",
+          "player": "Garrett Wilson",
+          "salary": 6000,
+          "actual_points": 28.6
+        },
+        {
+          "slot": "TE",
+          "player": "Tommy Tremble",
+          "salary": 4400,
+          "actual_points": -0.1
+        },
+        {
+          "slot": "FLEX",
+          "player": "Harrison Wallace III",
+          "salary": 4700,
+          "actual_points": 9
+        },
+        {
+          "slot": "DST",
+          "player": "Chargers",
+          "salary": 3000,
+          "actual_points": 9
+        }
+      ],
+      "total": 151.12,
+      "replacements": [],
+      "classification": "unchanged"
+    },
+    {
+      "id": "2026-w16-2026-12-27-freeze",
+      "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/b7f6d10aed598f49eb2bccfbfeb58af8a6539c37/docs/weekly-dfs/codex/2026/week-16/freeze/20261227T161558Z.json",
+      "salary_total": 49800,
+      "picks": [
+        {
+          "slot": "QB",
+          "player": "Justin Herbert",
+          "salary": 5600,
+          "actual_points": 19.92
+        },
+        {
+          "slot": "RB",
+          "player": "Chuba Hubbard",
+          "salary": 8200,
+          "actual_points": 22.7
+        },
+        {
+          "slot": "RB",
+          "player": "Ashton Jeanty",
+          "salary": 6400,
+          "actual_points": 29.7
+        },
+        {
+          "slot": "WR",
+          "player": "Quentin Johnston",
+          "salary": 4600,
+          "actual_points": 15.4
+        },
+        {
+          "slot": "WR",
+          "player": "Chris Olave",
+          "salary": 6900,
+          "actual_points": 16.9
+        },
+        {
+          "slot": "WR",
+          "player": "Garrett Wilson",
+          "salary": 6000,
+          "actual_points": 28.6
+        },
+        {
+          "slot": "TE",
+          "player": "Tommy Tremble",
+          "salary": 4400,
+          "actual_points": -0.1
+        },
+        {
+          "slot": "FLEX",
+          "player": "Harrison Wallace III",
+          "salary": 4700,
+          "actual_points": 9
+        },
+        {
+          "slot": "DST",
+          "player": "Chargers",
+          "salary": 3000,
+          "actual_points": 9
+        }
+      ],
+      "total": 151.12,
+      "replacements": [],
+      "classification": "unchanged"
+    }
+  ],
+  "claude_counterproposals": [
+    {
+      "id": "2026-w16-r1-claude-counter-p1",
+      "receipt": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/05c062416177cff5fc7d88345a4d7f212c4d99e0/docs/weekly-dfs/codex/2026/week-16/collaboration/20261222T120012Z-claude-p1-received.json",
+      "salary_total": 49000,
+      "picks": [
+        {
+          "player": "Justin Herbert",
+          "actual_points": 19.92
+        },
+        {
+          "player": "Chuba Hubbard",
+          "actual_points": 22.7
+        },
+        {
+          "player": "Ashton Jeanty",
+          "actual_points": 29.7
+        },
+        {
+          "player": "Jalen Coker",
+          "actual_points": 14.8
+        },
+        {
+          "player": "Chris Olave",
+          "actual_points": 16.9
+        },
+        {
+          "player": "KC Concepcion Jr.",
+          "actual_points": 5.5
+        },
+        {
+          "player": "Pat Freiermuth",
+          "actual_points": 0
+        },
+        {
+          "player": "Harrison Wallace III",
+          "actual_points": 9
+        },
+        {
+          "player": "Chargers DST",
+          "actual_points": 9
+        }
+      ],
+      "total": 127.52,
+      "relative_to_supplied_input": "Coker 14.8 minus McConkey 10.2 = +4.60",
+      "independent_v1": false
+    },
+    {
+      "id": "2026-w16-r1-claude-counter-p2",
+      "receipt": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/05c062416177cff5fc7d88345a4d7f212c4d99e0/docs/weekly-dfs/codex/2026/week-16/collaboration/20261225T114850Z-claude-p2-receipt.json",
+      "salary_total": 48900,
+      "picks": [
+        {
+          "player": "Justin Herbert",
+          "actual_points": 19.92
+        },
+        {
+          "player": "Chuba Hubbard",
+          "actual_points": 22.7
+        },
+        {
+          "player": "Ashton Jeanty",
+          "actual_points": 29.7
+        },
+        {
+          "player": "Quentin Johnston",
+          "actual_points": 15.4
+        },
+        {
+          "player": "Chris Olave",
+          "actual_points": 16.9
+        },
+        {
+          "player": "KC Concepcion Jr.",
+          "actual_points": 5.5
+        },
+        {
+          "player": "Hunter Henry",
+          "actual_points": 3.7
+        },
+        {
+          "player": "Emeka Egbuka",
+          "actual_points": 22.9
+        },
+        {
+          "player": "Chargers",
+          "actual_points": 9
+        }
+      ],
+      "total": 145.72,
+      "relative_to_supplied_input": "Egbuka 22.9 minus Wallace 9 = +13.90",
+      "independent_v1": false
+    }
+  ],
+  "expectation_binding": {
+    "locator": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/5eb0aa63f4fdbdf1b930ae1afd4076cd998f1030/docs/weekly-dfs/codex/2026/week-16/freeze/20261227T161558Z-expectations.json",
+    "ids": [
+      "w16-tue-johnston-passing-role",
+      "w16-wed-wallace-beck-role",
+      "w16-thu-wilson-receiving-role",
+      "w16-sat-tremble-receiving-role",
+      "w16-freeze-hubbard-lead"
+    ],
+    "existing_records": [
+      {
+        "id": "w16-tue-johnston-passing-role",
+        "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/c82194dab026234f5f98a51e931afb65318443c7/docs/weekly-dfs/codex/journal/20261222T120100Z.json"
+      },
+      {
+        "id": "w16-wed-wallace-beck-role",
+        "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a44e7d21d78370b3975e33eadee3991dd655f989/docs/weekly-dfs/codex/journal/20261223T111503Z.json"
+      },
+      {
+        "id": "w16-thu-wilson-receiving-role",
+        "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/5055a33e06d679d76d79ce4f698d540e2c5da549/docs/weekly-dfs/codex/journal/20261224T120242Z.json"
+      },
+      {
+        "id": "w16-sat-tremble-receiving-role",
+        "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/bab16c3662acad035b06958a39fdef28bb1a5fc2/docs/weekly-dfs/codex/journal/20261226T113941Z.json"
+      }
+    ]
+  },
+  "outcomes": [
+    {
+      "id": "outcome-w16-mon-mcconkey-role",
+      "expectation_id": "w16-mon-mcconkey-role",
+      "expectation": "If healthy and starting, expect McConkey to remain involved as a receiver; no assumption of a leading target share or another TD.",
+      "original_record": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/174ab0fd1e328755a003c7f7448cb00bcd68b8b8/docs/weekly-dfs/codex/journal/20261221T114934Z.json",
+      "opportunity_assessment": "supported: six targets on 31 Herbert attempts; five catches.",
+      "conditions_assessment": "McConkey played alongside Johnston, Harris inactive.",
+      "score_explanation": "52 yards and five catches, no TD: 10.2.",
+      "cutoff_judgment": "Paying up had role support. Johnston ultimately offered similar opportunity for less.",
+      "status": "provisional",
+      "source_urls": [
+        "https://static.www.nfl.com/image/upload/v1798406231/gamecenter/ac9e3acb-4feb-11f1-abca-2c54536568a9.pdf"
+      ]
+    },
+    {
+      "id": "outcome-w16-tue-johnston-passing-role",
+      "expectation_id": "w16-tue-johnston-passing-role",
+      "expectation": "If healthy, expect Johnston to have a regular receiving role alongside McConkey; his selection does not require him to lead in routes or targets.",
+      "original_record": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/c82194dab026234f5f98a51e931afb65318443c7/docs/weekly-dfs/codex/journal/20261222T120100Z.json",
+      "opportunity_assessment": "supported: seven targets on 31 attempts; six catches.",
+      "conditions_assessment": "Harris inactive; McConkey also drew six.",
+      "score_explanation": "34 yards and a TD: 15.4; TD accounted for six points.",
+      "cutoff_judgment": "A regular role at the cheaper salary was supported without assuming target dominance.",
+      "status": "provisional",
+      "source_urls": [
+        "https://static.www.nfl.com/image/upload/v1798406231/gamecenter/ac9e3acb-4feb-11f1-abca-2c54536568a9.pdf"
+      ]
+    },
+    {
+      "id": "outcome-w16-tue-henry-role",
+      "expectation_id": "w16-tue-henry-role",
+      "expectation": "If available, expect Henry to stay involved as a receiver without relying on another touchdown.",
+      "original_record": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/c82194dab026234f5f98a51e931afb65318443c7/docs/weekly-dfs/codex/journal/20261222T120100Z.json",
+      "opportunity_assessment": "supported, modest involvement: three targets, two catches.",
+      "conditions_assessment": "New England used multiple QBs in a shutout; DeVito had 13 attempts.",
+      "score_explanation": "17 yards, no TD: 3.7.",
+      "cutoff_judgment": "The receiving role was plausible; a substantial scoring floor was not.",
+      "status": "provisional",
+      "source_urls": [
+        "https://static.www.nfl.com/image/upload/v1798405451/gamecenter/ac9e4134-4feb-11f1-abca-2c54536568a9.pdf"
+      ]
+    },
+    {
+      "id": "outcome-w16-wed-wallace-beck-role",
+      "expectation_id": "w16-wed-wallace-beck-role",
+      "expectation": "If Beck starts and Wallace is available, expect Wallace to be involved as a receiving option beyond a single deep shot.",
+      "original_record": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a44e7d21d78370b3975e33eadee3991dd655f989/docs/weekly-dfs/codex/journal/20261223T111503Z.json",
+      "opportunity_assessment": "supported: seven targets on 32 Beck attempts; four catches, longest 21.",
+      "conditions_assessment": "Beck started; Wallace caught passes in both halves.",
+      "score_explanation": "42 receiving yards, four catches and eight rushing yards: 9.0.",
+      "cutoff_judgment": "The role concern justified scrutiny, but treating the QB change as lost volume would have been too strong.",
+      "status": "provisional",
+      "source_urls": [
+        "https://static.www.nfl.com/image/upload/v1798406351/gamecenter/ac9e3e14-4feb-11f1-abca-2c54536568a9.pdf"
+      ]
+    },
+    {
+      "id": "outcome-w16-thu-wilson-receiving-role",
+      "expectation_id": "w16-thu-wilson-receiving-role",
+      "expectation": "If available, expect recurrent receiving opportunities even without another long scoring play.",
+      "original_record": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/5055a33e06d679d76d79ce4f698d540e2c5da549/docs/weekly-dfs/codex/journal/20261224T120242Z.json",
+      "opportunity_assessment": "supported: eight targets of 30 team passes, with five before halftime.",
+      "conditions_assessment": "Wilson played with Klubnik and Smith both attempting passes for NYJ.",
+      "score_explanation": "Seven for 126, one TD; 100-yard bonus included: 28.6.",
+      "cutoff_judgment": "The repeated-target case held independently of his touchdown.",
+      "status": "provisional",
+      "source_urls": [
+        "https://static.www.nfl.com/image/upload/v1798405451/gamecenter/ac9e4134-4feb-11f1-abca-2c54536568a9.pdf"
+      ]
+    },
+    {
+      "id": "outcome-w16-sat-tremble-receiving-role",
+      "expectation_id": "w16-sat-tremble-receiving-role",
+      "expectation": "If Tremble plays and Waller is absent or limited, expect recurring receiving opportunities for Tremble beyond a single scoring play.",
+      "original_record": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/bab16c3662acad035b06958a39fdef28bb1a5fc2/docs/weekly-dfs/codex/journal/20261226T113941Z.json",
+      "opportunity_assessment": "supported narrowly: three targets on 34 attempts across separate possessions; none caught. Prior seven-target volume did not persist.",
+      "conditions_assessment": "Waller inactive, Coker active with nine targets. Tremble started.",
+      "score_explanation": "One rush for minus one yard; minus 0.1 DK. Henry outscored him by 3.8.",
+      "cutoff_judgment": "Testing repeated involvement was reasonable; Waller being absent was insufficient evidence for a receiving floor.",
+      "status": "provisional",
+      "source_urls": [
+        "https://static.www.nfl.com/image/upload/v1798406351/gamecenter/ac9e330f-4feb-11f1-abca-2c54536568a9.pdf",
+        "https://www.panthers.com/news/week-16-inactives-at-pittsburgh-jalen-coker-active-but-darren-waller-s-out-again"
+      ]
+    },
+    {
+      "id": "outcome-w16-freeze-hubbard-lead",
+      "expectation_id": "w16-freeze-hubbard-lead",
+      "expectation": "If active without restriction, expect Hubbard to lead Carolina running backs in rushing attempts.",
+      "original_record": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/5eb0aa63f4fdbdf1b930ae1afd4076cd998f1030/docs/weekly-dfs/codex/2026/week-16/freeze/20261227T161558Z-expectations.json",
+      "opportunity_assessment": "supported: 27 carries versus six for Brooks.",
+      "conditions_assessment": "Hubbard played and led Carolina backs; no inference about underlying health.",
+      "score_explanation": "124 rushing yards, TD, 100-yard bonus, two catches for 13, two lost fumbles: 22.7.",
+      "cutoff_judgment": "The lead-role expectation held despite two lost fumbles; do not equate a secure workload with secure points.",
+      "status": "provisional",
+      "source_urls": [
+        "https://static.www.nfl.com/image/upload/v1798406351/gamecenter/ac9e330f-4feb-11f1-abca-2c54536568a9.pdf"
+      ]
+    }
+  ],
+  "scorecard": [
+    "Freeze 151.12; first draft 122.92; projection-only unavailable, no pinned model.",
+    "No Grok questions or attributable change.",
+    "Operator football input/override absent; unchanged retained pre-freeze candidate, S4 = 0.",
+    "Codex v1, Claude counters P-1/P-2, Codex replies, exchange and shared freeze completed; separate Claude v1, Grok questions and exact joint endorsement absent.",
+    "Egbuka beat Wallace by 13.90 on Claude’s P-2 swap; Wallace still had seven targets with Beck. The score favors Claude’s alternative without falsifying the role case."
+  ],
+  "older_recovery": "Weeks 6–15 complete snapshots already have scores; six historical partial boards do not have a legal team total.",
+  "limitations": "Route counts not checked. No causal or agent-skill inference; compare exact submitted versions only."
+}

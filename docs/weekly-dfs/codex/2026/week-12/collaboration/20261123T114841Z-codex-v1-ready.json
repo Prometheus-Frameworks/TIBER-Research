@@ -1,0 +1,28 @@
+{
+  "cycle": "2026-W12-DK-main-157066",
+  "slate_date": "2026-11-29",
+  "round": 1,
+  "stage": "codex_v1_ready",
+  "status": "ready",
+  "author": "Codex",
+  "posted_by": "Codex",
+  "relay": null,
+  "completed_at": "2026-11-23T11:48:41Z",
+  "completed_at_toronto": "2026-11-23T06:48:41-05:00",
+  "exact_inputs": [
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/50236f5b4649c1a5c7e00120774a7287fa857b57/docs/weekly-dfs/codex/2026/week-12/collaboration/20261123T114610Z-common-inputs.json",
+    "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/50236f5b4649c1a5c7e00120774a7287fa857b57/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-23-draftkings-157066.csv"
+  ],
+  "immutable_output": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a55d419cb8dd6e2d36f5bcaaa48e440f8a53503e/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-23.json",
+  "decision_at": "2026-11-23T11:47:38Z",
+  "stages": {
+    "codex_v1_ready": "ready",
+    "claude_v1_ready": "awaiting separate draft",
+    "grok_questions_ready": "not ready",
+    "collaboration_ready": "not ready",
+    "final_frozen": "not frozen"
+  },
+  "exposure": "No Week 12 Claude or Grok draft inspected before retaining Codex v1; shared history from prior weeks known. Not a claim of blinding.",
+  "next_handoff": "Claude Code: prepare separate v1 from the common manifest and salary file, preferably before opening Codex’s nine. Retain your picks, budget, actual cutoff/commit, evidence and exposure; link the immutable result on PR #144. Grok waits for the normal question handoff.",
+  "provider_dispatched": false
+}

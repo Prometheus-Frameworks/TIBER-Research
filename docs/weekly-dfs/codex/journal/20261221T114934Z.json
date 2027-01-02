@@ -1,0 +1,544 @@
+{
+  "schema_version": "tiber-dfs-journal/v1",
+  "entries": [
+    {
+      "id": "2026-w15-first-outcomes",
+      "kind": "outcome_review",
+      "recorded_at": "2026-12-21T11:49:34.644Z",
+      "recorded_at_toronto": "2026-12-21T06:49:34.644-05:00",
+      "research_at": "2026-12-21T11:48:36.853Z",
+      "origin": "agent_chosen",
+      "origin_note": "Codex assessed the archived Claude/Codex exchange and its actual conditions after play.",
+      "snapshot_ids": [
+        "2026-w15-2026-12-14-codex-v1",
+        "2026-w15-2026-12-15-daily",
+        "2026-w15-2026-12-16-daily",
+        "2026-w15-2026-12-17-daily",
+        "2026-w15-2026-12-18-daily",
+        "2026-w15-2026-12-19-daily",
+        "2026-w15-2026-12-20-daily",
+        "2026-w15-2026-12-20-freeze"
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w15-2026-12-14-codex-v1",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/0034dcc22feddd1259c33adbfb3492186a206b3d/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-14.json"
+        },
+        {
+          "snapshot_id": "2026-w15-2026-12-15-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/d9a42410558ca4a9e1606a2268aed2424cc32a5e/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-15.json"
+        },
+        {
+          "snapshot_id": "2026-w15-2026-12-16-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/ec380ff05d32731bcc86b6e65d33d9d4d40c9ff2/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-16.json"
+        },
+        {
+          "snapshot_id": "2026-w15-2026-12-17-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/315c8febae0554b29d098ab4c7de705c6ea54891/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-17.json"
+        },
+        {
+          "snapshot_id": "2026-w15-2026-12-18-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/3d8cf763020d8320dcf1abaf55ff8cd2b78442ed/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-18.json"
+        },
+        {
+          "snapshot_id": "2026-w15-2026-12-19-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/b423b69ad99d7c74fa3d90ea6ad0d40175c38d60/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-19.json"
+        },
+        {
+          "snapshot_id": "2026-w15-2026-12-20-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/72cd910c8c3796788c81f7c233f9d8b001865dab/docs/weekly-dfs/codex/2026/week-15/daily/2026-12-20.json"
+        },
+        {
+          "snapshot_id": "2026-w15-2026-12-20-freeze",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/407d75fb9bb5efac65925deb11c7a55b444d6ee1/docs/weekly-dfs/codex/2026/week-15/freeze/20261220T154822Z.json"
+        }
+      ],
+      "title": "The TE gain and DST loss nearly canceled",
+      "question": "Which revisions changed points, and did the expected roles hold?",
+      "why_it_matters": "The small overall delta masks two decisions with opposite outcomes.",
+      "findings": [
+        "Freeze 114.16 vs Codex v1 114.36; Claude v1 104.80. Projection-only baseline unavailable.",
+        "No Week 15 third-model question contribution.",
+        "Operator absent, no override. Unchanged retained Sunday candidate: S4 = 0.",
+        "Both starting drafts, P-1/P-2 exchange and timely shared freeze; Grok missing; exact Claude endorsement absent.",
+        "P-1 Love/Higgins beat Ward/Tate by 25.04; Tate left hurt. Schultz +4.80 vs Mayer, Houston −5.00 vs Pittsburgh. London’s concussion cut short his opportunity. No causal skill inference."
+      ],
+      "interpretation": "Separate a correct opposing-QB identification from the price of sack opportunity. Do not interpret first-quarter loss of Tate or second-quarter loss of London as evidence against their healthy roles.",
+      "alternatives": [
+        "Love/Higgins P-1 and Steelers P-2 were retained before play. Their outcomes do not make them hindsight selections."
+      ],
+      "uncertainty": [
+        "Routes and blocker effects unverified. Published scoring provisional."
+      ],
+      "lineup_effect": "No pregame lineup changed. Final 114.16; −0.20 vs Codex v1.",
+      "change_triggers": [
+        "Append a correction if the underlying scoring changes."
+      ],
+      "carry_forward": [
+        "For a WR/QB stack, measure receiver targets against actual team opportunities. Record injury-shortened games separately."
+      ],
+      "outcomes": [
+        {
+          "id": "outcome-w15-mon-tate-ward",
+          "expectation_id": "w15-mon-tate-ward",
+          "expectation": "If Ward starts and both players are unrestricted, expect Tate to remain a regular receiving option, without assuming 11 targets or another explosive catch.",
+          "opportunity_assessment": "unassessable over a full game: 3 targets, 3 catches before the ankle injury",
+          "conditions_assessment": "Unrestricted-game condition failed in first quarter.",
+          "score_explanation": "21 yards plus 3 catches = 5.1.",
+          "cutoff_judgment": "Pregame role case was reasonable; injury is not evidence of a planned reduction.",
+          "status": "provisional",
+          "source_urls": [
+            "https://www.tennesseetitans.com/team/players-roster/carnell-tate/logs/",
+            "https://www.statmuse.com/nfl/ask/carnell-tate-targets-game-log-2026",
+            "https://ca.sports.yahoo.com/news/titans-rookie-carnell-tate-leaves-235404322.html"
+          ]
+        },
+        {
+          "id": "outcome-w15-wed-schultz-involvement",
+          "expectation_id": "w15-wed-schultz-involvement",
+          "expectation": "If active and unrestricted, expect Houston to use Schultz as a receiving option against Jacksonville, without assuming seven targets.",
+          "opportunity_assessment": "supported: eight targets, five receptions",
+          "conditions_assessment": "Houston trailed in a 16–10 loss; no large Houston lead. Route share unverified.",
+          "score_explanation": "36 yards + five catches = 8.6.",
+          "cutoff_judgment": "Holding Schultz despite the opposing QB change was defensible and beat Mayer by 4.8.",
+          "status": "provisional",
+          "source_urls": [
+            "https://www.statmuse.com/nfl/ask/dalton-schultz-targets-game-log-2026",
+            "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=15",
+            "https://www.nfl.com/schedules/2026/by-week/week-15"
+          ]
+        },
+        {
+          "id": "outcome-w15-thu-hubbard-lead",
+          "expectation_id": "w15-thu-hubbard-lead",
+          "expectation": "If active without a workload restriction, expect Hubbard to lead Carolina backs in carries against Cincinnati.",
+          "opportunity_assessment": "supported: Hubbard 19 rushes vs Brooks 10",
+          "conditions_assessment": "Ekwonu remained out; Lewis absent from inactive list. Individual blocking contribution unassessable.",
+          "score_explanation": "100 rushing yards, bonus, two rushing TDs, 3 receptions and 10 receiving yards = 29.0.",
+          "cutoff_judgment": "Lead role supported without requiring another 31-carry game.",
+          "status": "provisional",
+          "source_urls": [
+            "https://www.panthers.com/team/players-roster/chuba-hubbard/logs/",
+            "https://www.panthers.com/team/players-roster/jonathon-brooks/logs/",
+            "https://www.footballguys.com/gameday-updates",
+            "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=15"
+          ]
+        },
+        {
+          "id": "outcome-w15-sat-ewers-start",
+          "expectation_id": "w15-sat-ewers-start",
+          "expectation": "Expect Ewers to start against Houston. The defensive selection depends on facing him in normal passing situations; it assumes no fixed number of sacks or turnovers.",
+          "opportunity_assessment": "supported for QB identity; limited pass-rush opportunity: Ewers 23 attempts and one sack",
+          "conditions_assessment": "Hall listed inactive; Barmore not on that list. Snap or pressure contribution unverified.",
+          "score_explanation": "One sack + one interception + 16 eligible points allowed = 4; PIT 3 sacks, one interception, 13 allowed = 9.",
+          "cutoff_judgment": "The QB change was real. Pricing that as an improvement on Pittsburgh failed this week; a QB change alone does not establish pressure or turnovers.",
+          "status": "provisional",
+          "source_urls": [
+            "https://www.jaguars.com/team/players-roster/quinn-ewers/logs/",
+            "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=15",
+            "https://www.footballguys.com/gameday-updates"
+          ]
+        },
+        {
+          "id": "outcome-w15-freeze-car-backfield",
+          "expectation_id": "w15-freeze-car-backfield",
+          "expectation": "Expect Hubbard to lead Carolina in RB carries if he plays his usual role. Do not use Week 14 as a workload floor.",
+          "opportunity_assessment": "supported: Hubbard 19 rushes vs Brooks 10",
+          "conditions_assessment": "Ekwonu remained out; Lewis absent from inactive list. Individual blocking contribution unassessable.",
+          "score_explanation": "100 rushing yards, bonus, two rushing TDs, 3 receptions and 10 receiving yards = 29.0.",
+          "cutoff_judgment": "Lead role supported without requiring another 31-carry game.",
+          "status": "provisional",
+          "source_urls": [
+            "https://www.panthers.com/team/players-roster/chuba-hubbard/logs/",
+            "https://www.panthers.com/team/players-roster/jonathon-brooks/logs/",
+            "https://www.footballguys.com/gameday-updates",
+            "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=15"
+          ]
+        },
+        {
+          "id": "outcome-w15-freeze-hou-dropbacks",
+          "expectation_id": "w15-freeze-hou-dropbacks",
+          "expectation": "Expect Ewers to start. The case for Houston depends on ordinary Jacksonville dropbacks to create pressure opportunities.",
+          "opportunity_assessment": "supported for QB identity; limited pass-rush opportunity: Ewers 23 attempts and one sack",
+          "conditions_assessment": "Hall listed inactive; Barmore not on that list. Snap or pressure contribution unverified.",
+          "score_explanation": "One sack + one interception + 16 eligible points allowed = 4; PIT 3 sacks, one interception, 13 allowed = 9.",
+          "cutoff_judgment": "The QB change was real. Pricing that as an improvement on Pittsburgh failed this week; a QB change alone does not establish pressure or turnovers.",
+          "status": "provisional",
+          "source_urls": [
+            "https://www.jaguars.com/team/players-roster/quinn-ewers/logs/",
+            "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=15",
+            "https://www.footballguys.com/gameday-updates"
+          ]
+        },
+        {
+          "id": "outcome-w15-freeze-schultz-usage",
+          "expectation_id": "w15-freeze-schultz-usage",
+          "expectation": "Expect Schultz to remain involved as a receiver even with Lawrence out for the opposing team; a large lead could reduce team pass attempts.",
+          "opportunity_assessment": "supported: eight targets, five receptions",
+          "conditions_assessment": "Houston trailed in a 16–10 loss; no large Houston lead. Route share unverified.",
+          "score_explanation": "36 yards + five catches = 8.6.",
+          "cutoff_judgment": "Holding Schultz despite the opposing QB change was defensible and beat Mayer by 4.8.",
+          "status": "provisional",
+          "source_urls": [
+            "https://www.statmuse.com/nfl/ask/dalton-schultz-targets-game-log-2026",
+            "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=15",
+            "https://www.nfl.com/schedules/2026/by-week/week-15"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "source-1",
+          "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=15",
+          "label": "dfs",
+          "scope": "slate or scoring evidence",
+          "retrieved_at": "2026-12-21T11:45:31.791Z",
+          "retrieved_at_toronto": "2026-12-21T06:45:31.791-05:00",
+          "publication_at": null,
+          "source_updated_at": "2026-12-21T11:45:30Z"
+        },
+        {
+          "id": "source-2",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "label": "classic",
+          "scope": "platform rules / pool",
+          "retrieved_at": "2026-12-21T11:45:32.091Z",
+          "retrieved_at_toronto": "2026-12-21T06:45:32.091-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-3",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+          "label": "week-15",
+          "scope": "slate or scoring evidence",
+          "retrieved_at": "2026-12-21T11:45:32.990Z",
+          "retrieved_at_toronto": "2026-12-21T06:45:32.990-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-4",
+          "url": "https://www.panthers.com/team/players-roster/chuba-hubbard/logs/",
+          "label": "logs",
+          "scope": "public football evidence",
+          "retrieved_at": "2026-12-21T11:46:05.689Z",
+          "retrieved_at_toronto": "2026-12-21T06:46:05.689-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-5",
+          "url": "https://www.panthers.com/team/players-roster/jonathon-brooks/logs/",
+          "label": "logs",
+          "scope": "public football evidence",
+          "retrieved_at": "2026-12-21T11:46:05.018Z",
+          "retrieved_at_toronto": "2026-12-21T06:46:05.018-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-6",
+          "url": "https://www.jaguars.com/team/players-roster/quinn-ewers/logs/",
+          "label": "logs",
+          "scope": "public football evidence",
+          "retrieved_at": "2026-12-21T11:46:06.917Z",
+          "retrieved_at_toronto": "2026-12-21T06:46:06.917-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-7",
+          "url": "https://www.tennesseetitans.com/team/players-roster/carnell-tate/logs/",
+          "label": "logs",
+          "scope": "public football evidence",
+          "retrieved_at": "2026-12-21T11:46:04.908Z",
+          "retrieved_at_toronto": "2026-12-21T06:46:04.908-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-8",
+          "url": "https://www.statmuse.com/nfl/ask/dalton-schultz-targets-game-log-2026",
+          "label": "dalton-schultz-targets-game-log-2026",
+          "scope": "public football evidence",
+          "retrieved_at": "2026-12-21T11:46:05.373Z",
+          "retrieved_at_toronto": "2026-12-21T06:46:05.373-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-9",
+          "url": "https://www.statmuse.com/nfl/ask/carnell-tate-targets-game-log-2026",
+          "label": "carnell-tate-targets-game-log-2026",
+          "scope": "public football evidence",
+          "retrieved_at": "2026-12-21T11:46:06.405Z",
+          "retrieved_at_toronto": "2026-12-21T06:46:06.405-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-10",
+          "url": "https://www.footballguys.com/gameday-updates",
+          "label": "gameday-updates",
+          "scope": "public football evidence",
+          "retrieved_at": "2026-12-21T11:47:00.443Z",
+          "retrieved_at_toronto": "2026-12-21T06:47:00.443-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-11",
+          "url": "https://www.buccaneers.com/team/injury-report/",
+          "label": "injury-report",
+          "scope": "public football evidence",
+          "retrieved_at": "2026-12-21T11:46:30.748Z",
+          "retrieved_at_toronto": "2026-12-21T06:46:30.748-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-12",
+          "url": "https://www.reuters.com/sports/falcons-wr-drake-london-exits-commanders-game-with-concussion--flm-2026-12-20/",
+          "label": "falcons-wr-drake-london-exits-commanders-game-with-concussion--flm-2026-12-20",
+          "scope": "public football evidence",
+          "retrieved_at": "2026-12-21T11:47:34.693Z",
+          "retrieved_at_toronto": "2026-12-21T06:47:34.693-05:00",
+          "publication_at": "2026-12-20T20:27:31Z"
+        },
+        {
+          "id": "source-13",
+          "url": "https://ca.sports.yahoo.com/news/titans-rookie-carnell-tate-leaves-235404322.html",
+          "label": "titans-rookie-carnell-tate-leaves-235404322.html",
+          "scope": "public football evidence",
+          "retrieved_at": "2026-12-21T11:47:38.590Z",
+          "retrieved_at_toronto": "2026-12-21T06:47:38.590-05:00",
+          "publication_at": "2026-12-20T23:54:00Z"
+        }
+      ],
+      "review_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a7fa531790731d07e35ea1037075a2e1fd66922c/docs/weekly-dfs/codex/2026/week-15/reviews/20261221T114836Z.json"
+    },
+    {
+      "id": "2026-w16-mon-herbert-stack",
+      "kind": "scheduled_research",
+      "recorded_at": "2026-12-21T11:49:34.644Z",
+      "recorded_at_toronto": "2026-12-21T06:49:34.644-05:00",
+      "research_at": "2026-12-21T11:48:36.853Z",
+      "origin": "agent_chosen",
+      "origin_note": "No Week 16 Claude player picks inspected before recording. Week 15 drafts and reviews known. No new operator player instructions; earlier interest in individual players is not evidence.",
+      "snapshot_ids": [
+        "2026-w16-2026-12-21-codex-v1"
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w16-2026-12-21-codex-v1",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a7fa531790731d07e35ea1037075a2e1fd66922c/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-21.json"
+        }
+      ],
+      "title": "Can McConkey share in Herbert’s passing volume?",
+      "question": "Is paying $11,700 for Herbert and McConkey justified when the receiver drew only four of the last 45 attempts?",
+      "why_it_matters": "The lineup also uses the Chargers defense; a favorable game for the team need not benefit both passing selections.",
+      "findings": [
+        "Herbert threw 45 passes for 291 yards and two TDs, but McConkey caught three for 33 on four targets. In the previous game he caught six for 60 and a TD on only 26 team QB attempts by Herbert.",
+        "Wallace’s five catches for 84 permit a $4,700 FLEX opposite Olave. Olave gained 104 yards on just three catches; 65 came on one reception.",
+        "Hubbard led Brooks 19–10 in carries, but facing Pittsburgh is a new matchup. The Week 16 practice-report URL still rendered Week 15."
+      ],
+      "interpretation": "Retain the inexpensive QB and provisional receiver pairing; recent yardage is stronger evidence for the QB than for McConkey’s share.",
+      "alternatives": [
+        "Egbuka $4,900 for Wallace $4,700 costs $200 and diversifies ARI–NO; two catches for 21 last week after five for 39. Prefer Wallace’s demonstrated involvement.",
+        "Ward/Tate cost $13,200 versus $11,700 for Herbert/McConkey. The extra $1,500 exceeds the available remainder and Tate exited with an ankle injury; do not recycle last week’s stack."
+      ],
+      "uncertainty": [
+        "McConkey drew four targets on 45 Herbert attempts. Three Chargers slots concentrate $14,700 in a game where a defensive lead can reduce passing volume. Wallace and Olave also rely partly on explosive gains."
+      ],
+      "lineup_effect": "$49,700 total; $300 unused. 5 distinct games. Three Chargers and two players from ARI–NO.",
+      "change_triggers": [
+        "Reopen McConkey if route/target evidence points to a peripheral role despite Herbert volume. Recheck all Week 16 practice and game designations; the official Week 16 injury URL still displays Week 15.",
+        "Reassess Hubbard if Brooks takes more early-down work; check Wallace’s routes and quarterback status before freeze."
+      ],
+      "carry_forward": [
+        "Compare McConkey’s route participation and target competition with a same-price receiver before freeze."
+      ],
+      "sources": [
+        {
+          "id": "source-1",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+          "label": "week-16",
+          "scope": "slate or scoring evidence",
+          "retrieved_at": "2026-12-21T11:45:33.167Z",
+          "retrieved_at_toronto": "2026-12-21T06:45:33.167-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-2",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "label": "classic",
+          "scope": "platform rules / pool",
+          "retrieved_at": "2026-12-21T11:45:32.091Z",
+          "retrieved_at_toronto": "2026-12-21T06:45:32.091-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-3",
+          "url": "https://www.draftkings.com/lobby/getcontests?sport=NFL",
+          "label": "getcontests",
+          "scope": "platform rules / pool",
+          "retrieved_at": "2026-12-21T11:45:30.052Z",
+          "retrieved_at_toronto": "2026-12-21T06:45:30.052-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-4",
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+          "label": "getavailableplayerscsv",
+          "scope": "platform rules / pool",
+          "retrieved_at": "2026-12-21T11:46:05.404Z",
+          "retrieved_at_toronto": "2026-12-21T06:46:05.404-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-5",
+          "url": "https://www.panthers.com/team/players-roster/chuba-hubbard/logs/",
+          "label": "logs",
+          "scope": "public football evidence",
+          "retrieved_at": "2026-12-21T11:46:05.689Z",
+          "retrieved_at_toronto": "2026-12-21T06:46:05.689-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-6",
+          "url": "https://www.panthers.com/team/players-roster/jonathon-brooks/logs/",
+          "label": "logs",
+          "scope": "public football evidence",
+          "retrieved_at": "2026-12-21T11:46:05.018Z",
+          "retrieved_at_toronto": "2026-12-21T06:46:05.018-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-7",
+          "url": "https://www.chargers.com/team/players-roster/justin-herbert/logs/",
+          "label": "logs",
+          "scope": "public football evidence",
+          "retrieved_at": "2026-12-21T11:46:30.415Z",
+          "retrieved_at_toronto": "2026-12-21T06:46:30.415-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-8",
+          "url": "https://www.chargers.com/team/players-roster/ladd-mcconkey/logs/",
+          "label": "logs",
+          "scope": "public football evidence",
+          "retrieved_at": "2026-12-21T11:46:30.615Z",
+          "retrieved_at_toronto": "2026-12-21T06:46:30.615-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-9",
+          "url": "https://www.raiders.com/team/players-roster/ashton-jeanty/logs/",
+          "label": "logs",
+          "scope": "public football evidence",
+          "retrieved_at": "2026-12-21T11:46:30.748Z",
+          "retrieved_at_toronto": "2026-12-21T06:46:30.748-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-10",
+          "url": "https://www.neworleanssaints.com/team/players-roster/chris-olave/logs/",
+          "label": "logs",
+          "scope": "public football evidence",
+          "retrieved_at": "2026-12-21T11:46:30.959Z",
+          "retrieved_at_toronto": "2026-12-21T06:46:30.959-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-11",
+          "url": "https://www.statmuse.com/nfl/ask/kc-concepcion-targets-game-log-2026",
+          "label": "kc-concepcion-targets-game-log-2026",
+          "scope": "public football evidence",
+          "retrieved_at": "2026-12-21T11:46:30.762Z",
+          "retrieved_at_toronto": "2026-12-21T06:46:30.762-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-12",
+          "url": "https://www.buccaneers.com/team/players-roster/emeka-egbuka/logs/",
+          "label": "logs",
+          "scope": "public football evidence",
+          "retrieved_at": "2026-12-21T11:46:30.740Z",
+          "retrieved_at_toronto": "2026-12-21T06:46:30.740-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-13",
+          "url": "https://www.steelers.com/team/players-roster/pat-freiermuth/logs/",
+          "label": "logs",
+          "scope": "public football evidence",
+          "retrieved_at": "2026-12-21T11:46:30.897Z",
+          "retrieved_at_toronto": "2026-12-21T06:46:30.897-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-14",
+          "url": "https://www.statmuse.com/nfl/ask/miami-dolphins-sacks-allowed-game-log-2026",
+          "label": "miami-dolphins-sacks-allowed-game-log-2026",
+          "scope": "public football evidence",
+          "retrieved_at": "2026-12-21T11:46:31.303Z",
+          "retrieved_at_toronto": "2026-12-21T06:46:31.303-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-15",
+          "url": "https://www.nfl.com/injuries/league/2026/reg16",
+          "label": "reg16",
+          "scope": "public football evidence",
+          "retrieved_at": "2026-12-21T11:46:33.015Z",
+          "retrieved_at_toronto": "2026-12-21T06:46:33.015-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-16",
+          "url": "https://www.azcardinals.com/team/players-roster/harrison-wallace-iii/logs/",
+          "label": "logs",
+          "scope": "public football evidence",
+          "retrieved_at": "2026-12-21T11:46:44.561Z",
+          "retrieved_at_toronto": "2026-12-21T06:46:44.561-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-17",
+          "url": "https://www.statmuse.com/nfl/ask/ladd-mcconkey-targets-game-log-2026",
+          "label": "ladd-mcconkey-targets-game-log-2026",
+          "scope": "public football evidence",
+          "retrieved_at": "2026-12-21T11:46:44.754Z",
+          "retrieved_at_toronto": "2026-12-21T06:46:44.754-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-18",
+          "url": "https://www.statmuse.com/nfl/ask/chris-olave-targets-game-log-2026",
+          "label": "chris-olave-targets-game-log-2026",
+          "scope": "public football evidence",
+          "retrieved_at": "2026-12-21T11:46:44.985Z",
+          "retrieved_at_toronto": "2026-12-21T06:46:44.985-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "source-19",
+          "url": "https://ca.sports.yahoo.com/news/titans-rookie-carnell-tate-leaves-235404322.html",
+          "label": "titans-rookie-carnell-tate-leaves-235404322.html",
+          "scope": "public football evidence",
+          "retrieved_at": "2026-12-21T11:47:38.590Z",
+          "retrieved_at_toronto": "2026-12-21T06:47:38.590-05:00",
+          "publication_at": "2026-12-20T23:54:00Z"
+        }
+      ],
+      "expectations": [
+        {
+          "id": "w16-mon-mcconkey-role",
+          "recorded_at": "2026-12-21T11:49:34.644Z",
+          "subject": "Ladd McConkey / Herbert",
+          "statement": "If healthy and starting, expect McConkey to remain involved as a receiver; no assumption of a leading target share or another TD.",
+          "support": "Six catches then three, despite a much larger team passing workload in the latter game.",
+          "uncertainty": "Target distribution can invalidate the stack even in a productive passing offense.",
+          "challenge": "Healthy McConkey is peripheral or loses regular routes to other receivers.",
+          "observe": "Review routes if available, targets relative to Herbert attempts, and any injury before explaining points.",
+          "source_urls": [
+            "https://www.chargers.com/team/players-roster/justin-herbert/logs/",
+            "https://www.chargers.com/team/players-roster/ladd-mcconkey/logs/",
+            "https://www.statmuse.com/nfl/ask/ladd-mcconkey-targets-game-log-2026"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "schema_version": "tiber-dfs-journal/v1",
+  "entries": [
+    {
+      "id": "2026-w12-receiver-practice-20261127T115320Z",
+      "snapshot_ids": [
+        "2026-w12-2026-11-27-daily"
+      ],
+      "kind": "scheduled_research",
+      "recorded_at": "2026-11-27T11:53:20Z",
+      "recorded_at_toronto": "2026-11-27T06:53:20-05:00",
+      "research_at": "2026-11-27T11:52:57Z",
+      "origin": "agent_chosen",
+      "origin_note": "Week-specific replacement of questioner by Neon documented in the existing receipt; no new player instruction.",
+      "title": "Two ankle reports diverge ahead of Sunday",
+      "question": "Does Thursday participation justify changing either receiver from P-2?",
+      "why_it_matters": "Meyers and Flowers cost $11,700. They no longer have the same practice trajectory.",
+      "findings": [
+        "Flowers upgraded to full per Ravens-attributed reporting. Baltimore table still had a blank Thursday cell. DK dropped his Q.",
+        "Jaguars listed Meyers limited twice (ankle); Washington newly limited Thursday (shoulder). Neither has a final Friday designation in the retrieved table.",
+        "Williams ran 37 routes vs Meyers’s 43 in their respective last games. Games and dropbacks differ; route shares were 88% and 84%."
+      ],
+      "interpretation": "Keep both. The usable substitute for Meyers is a $200 saving with observed receiving work; Washington’s own shoulder report and $2,500 premium weaken a direct pivot.",
+      "alternatives": [
+        "Antonio Williams ($4,300) ran 37 routes (88%) and caught nine passes for 122 yards Monday. Replacing Meyers alone costs $48,900 with $1,100 left. A credible role restriction or inactive would reopen the slot; a second limited practice alone does not."
+      ],
+      "uncertainty": [
+        "Meyers could play fewer routes on the ankle. Cincinnati passing TDs may bypass Gesicki. A favorable team total alone cannot establish his opportunities.",
+        "Baltimore table missing Thursday entry; Ravens-attributed NBC report gives Flowers full. Friday DK CSV removes Q for Flowers but retains Q for Meyers. Model lines reverse some venue labels; use DK and NFL for game identity, only matched team/opponent rows for estimates."
+      ],
+      "lineup_effect": "Codex holds the shared P-2 proposed by Claude after Neon’s questions. Flowers improved; Meyers limited twice. No final designations verified at cutoff. $49,100 used; $900 left.",
+      "change_triggers": [
+        "Revisit Meyers on final designation, workload reporting or inactives.",
+        "Reassess Giants DST if Carter is ruled out; Raimann full twice."
+      ],
+      "carry_forward": [
+        "Check Friday designations and Sunday availability. Assess actual routes separately from the fantasy score."
+      ],
+      "sources": [
+        {
+          "id": "w11",
+          "label": "w11",
+          "scope": "w11",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-11",
+          "retrieved_at": "2026-11-27T11:51:47Z",
+          "retrieved_at_toronto": "2026-11-27T06:51:47-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "w12",
+          "label": "w12",
+          "scope": "w12",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-12",
+          "retrieved_at": "2026-11-27T11:51:47Z",
+          "retrieved_at_toronto": "2026-11-27T06:51:47-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "rules",
+          "label": "rules",
+          "scope": "rules",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "retrieved_at": "2026-11-27T11:51:46Z",
+          "retrieved_at_toronto": "2026-11-27T06:51:46-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "csv",
+          "label": "csv",
+          "scope": "csv",
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157066",
+          "retrieved_at": "2026-11-27T11:51:44Z",
+          "retrieved_at_toronto": "2026-11-27T06:51:44-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "bal",
+          "label": "bal",
+          "scope": "bal",
+          "url": "https://www.baltimoreravens.com/team/injury-report/week/reg-12",
+          "retrieved_at": "2026-11-27T11:51:44Z",
+          "retrieved_at_toronto": "2026-11-27T06:51:44-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "jax",
+          "label": "jax",
+          "scope": "jax",
+          "url": "https://www.jaguars.com/team/injury-report/week/reg-12",
+          "retrieved_at": "2026-11-27T11:51:45Z",
+          "retrieved_at_toronto": "2026-11-27T06:51:45-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "nyg",
+          "label": "nyg",
+          "scope": "nyg",
+          "url": "https://www.giants.com/team/injury-report/week/reg-12",
+          "retrieved_at": "2026-11-27T11:51:45Z",
+          "retrieved_at_toronto": "2026-11-27T06:51:45-05:00",
+          "publication_at": null
+        },
+        {
+          "id": "proj",
+          "label": "proj",
+          "scope": "proj",
+          "url": "https://dfsroto.win/projections",
+          "retrieved_at": "2026-11-27T11:51:45Z",
+          "retrieved_at_toronto": "2026-11-27T06:51:45-05:00",
+          "publication_at": null,
+          "update_date": "2026-11-27"
+        },
+        {
+          "id": "route",
+          "label": "route",
+          "scope": "route",
+          "url": "https://www.rotowire.com/football/article/nfl-box-score-breakdown-week-11-recap-usage-stats-147809",
+          "retrieved_at": "2026-11-27T11:52:57Z",
+          "retrieved_at_toronto": "2026-11-27T06:52:57-05:00",
+          "publication_at": null,
+          "updated_at": "2026-11-24T12:25:00Z"
+        },
+        {
+          "id": "flowers",
+          "label": "flowers",
+          "scope": "flowers",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-26/zay-flowers-ankle-upgraded-to-full-practice",
+          "retrieved_at": "2026-11-27T11:52:57Z",
+          "retrieved_at_toronto": "2026-11-27T06:52:57-05:00",
+          "publication_at": null,
+          "publication_date": "2026-11-26"
+        }
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w12-2026-11-27-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/ae4e56f324fe14aa0e5104880461b81513857d00/docs/weekly-dfs/codex/2026/week-12/daily/2026-11-27.json"
+        }
+      ],
+      "expectations": [
+        {
+          "id": "2026-w12-meyers-routes-20261127T115320Z",
+          "recorded_at": "2026-11-27T11:53:20Z",
+          "subject": "Jakobi Meyers",
+          "statement": "If active without a reported restriction or in-game injury, expect Meyers to run routes on a majority of Jacksonville dropbacks.",
+          "support": "43 routes, 84% last game; participated on both practice days.",
+          "uncertainty": "Two limited practices leave open a smaller role.",
+          "challenge": "Half or fewer dropbacks with a route when the stated conditions hold.",
+          "observe": "Check availability, reported restriction or injury, then compare routes with same-provider Jacksonville dropbacks; missing data or failed conditions are unassessable.",
+          "source_urls": [
+            "https://www.jaguars.com/team/injury-report/week/reg-12",
+            "https://www.rotowire.com/football/article/nfl-box-score-breakdown-week-11-recap-usage-stats-147809"
+          ]
+        }
+      ],
+      "outcomes": []
+    }
+  ]
+}

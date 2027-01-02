@@ -1,0 +1,169 @@
+{
+  "schema_version": "tiber-dfs-journal/v1",
+  "entries": [
+    {
+      "id": "2026-w16-freeze",
+      "kind": "scheduled_research",
+      "recorded_at": "2026-12-27T16:17:01.530Z",
+      "recorded_at_toronto": "2026-12-27T11:17:01.530-05:00",
+      "research_at": "2026-12-27T16:16:33.721Z",
+      "origin": "agent_chosen",
+      "origin_note": "Codex final editor; Claude's P-1 and P-2 materially informed the receiver comparisons. No new operator lineup direction.",
+      "snapshot_ids": [
+        "2026-w16-2026-12-27-daily",
+        "2026-w16-2026-12-27-freeze"
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w16-2026-12-27-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/691fb9f062c9f9aed56df8a3f4a2dfe1853c4a5d/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-27.json"
+        },
+        {
+          "snapshot_id": "2026-w16-2026-12-27-freeze",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/b7f6d10aed598f49eb2bccfbfeb58af8a6539c37/docs/weekly-dfs/codex/2026/week-16/freeze/20261227T161558Z.json"
+        }
+      ],
+      "title": "Week 16 · shared final and conditions to review",
+      "question": "Does final evidence warrant changing the morning nine, especially the Carolina pair?",
+      "why_it_matters": "A late switch would change the scored selection and game concentration.",
+      "findings": [
+        "Official NFL/team reports retain Waller doubtful, Harris out, Shough out, Slovis out and Hubbard with no designation. Beck was named Arizona starter; no replacement assumed from a salary tag.",
+        "The official export recheck confirmed all chosen IDs, prices and slots, five games represented on the eight-game slate, $49,800. No selected player showed an out tag.",
+        "Wallace's gamebook work with Beck and Rattler's 65-yard TD to Olave support both existing receiving options without establishing a repeat of the explosive plays."
+      ],
+      "interpretation": "All nine held from Sunday morning. Freeze as shared Claude–Codex research, with no independent Claude v1, Grok questions or endorsement of the exact final nine. Codex made the final edit.",
+      "alternatives": [
+        "Johnson for Tremble saves $800: $49,000/$1,000 left; $15,200 in Olave, Wallace and Johnson. Keep five games but now allocate three positions to ARI–NO. Holding Tremble retains $49,800/$200."
+      ],
+      "uncertainty": [
+        "The $12,600 Hubbard–Tremble pair depends on Carolina sustaining drives and Tremble seeing receiving work if Waller plays. Wallace's best plays with Beck came in a multi-score deficit.",
+        "Official game-day inactives not yet verified at cutoff: the candidate uses final practice reports and the current official pool. Waller doubtful is not inactive; Coker and DeVito questionable. Export cannot certify participation."
+      ],
+      "lineup_effect": "Nine held at $49,800; $200 unused, five represented games.",
+      "change_triggers": [
+        "No further lineup changes: any late news is recorded separately."
+      ],
+      "carry_forward": [
+        "Assess Waller's actual availability and Tremble's targets by drive; check Hubbard's share of RB carries. Separate Wallace's and Johnston's opportunities from explosive gains or TDs.",
+        "Compare every retained draft and the freeze after the slate using exact DK rules; record missing contributions separately from scoring."
+      ],
+      "sources": [
+        {
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+          "retrieved_at": "2026-12-27T16:14:51.016Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-27T11:14:51.016-05:00"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+          "retrieved_at": "2026-12-27T16:14:55.053Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-27T11:14:55.053-05:00"
+        },
+        {
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "retrieved_at": "2026-12-27T16:14:53.546Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-27T11:14:53.546-05:00"
+        },
+        {
+          "url": "https://www.nfl.com/injuries/league/2026/reg16",
+          "retrieved_at": "2026-12-27T16:14:54.924Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-27T11:14:54.924-05:00"
+        },
+        {
+          "url": "https://www.chargers.com/team/injury-report/",
+          "retrieved_at": "2026-12-27T16:14:52.695Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-27T11:14:52.695-05:00"
+        },
+        {
+          "url": "https://www.patriots.com/team/injury-report/",
+          "retrieved_at": "2026-12-27T16:14:53.030Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-27T11:14:53.030-05:00"
+        },
+        {
+          "url": "https://www.panthers.com/team/injury-report/",
+          "retrieved_at": "2026-12-27T16:14:53.700Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-27T11:14:53.700-05:00"
+        },
+        {
+          "url": "https://www.nfl.com/news/nfl-week-16-inactives-players-ruled-out-sunday-2026-season",
+          "retrieved_at": "2026-12-27T16:14:54.034Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-27T11:14:54.034-05:00",
+          "result": "404; no inactive list obtained"
+        },
+        {
+          "url": "https://www.neworleanssaints.com/team/injury-report/",
+          "retrieved_at": "2026-12-27T16:14:53.828Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-27T11:14:53.828-05:00"
+        },
+        {
+          "url": "https://www.azcardinals.com/news/injury-report-week-16-vs-saints",
+          "retrieved_at": "2026-12-27T16:14:53.328Z",
+          "publication_at": null,
+          "source_updated_at": null,
+          "retrieved_at_toronto": "2026-12-27T11:14:53.328-05:00",
+          "publication_display": "Dec 25, 2026 at 02:57 PM (as shown)"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797812274/gamecenter/ac60617b-4feb-11f1-abca-2c54536568a9.pdf",
+          "retrieved_at": "2026-12-27T16:15:58.188Z",
+          "retrieved_at_toronto": "2026-12-27T11:15:58.188-05:00",
+          "retrieval_precision": "recorded receipt after inspection",
+          "publication_at": null
+        },
+        {
+          "url": "https://www.nflgsis.com/2026/reg/15/60394/Gamebook.pdf#page=17",
+          "retrieved_at": "2026-12-27T16:15:58.188Z",
+          "retrieved_at_toronto": "2026-12-27T11:15:58.188-05:00",
+          "retrieval_precision": "recorded receipt after inspection",
+          "publication_at": null
+        }
+      ],
+      "expectations": [],
+      "expectation_binding": {
+        "locator": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/5eb0aa63f4fdbdf1b930ae1afd4076cd998f1030/docs/weekly-dfs/codex/2026/week-16/freeze/20261227T161558Z-expectations.json",
+        "ids": [
+          "w16-tue-johnston-passing-role",
+          "w16-wed-wallace-beck-role",
+          "w16-thu-wilson-receiving-role",
+          "w16-sat-tremble-receiving-role",
+          "w16-freeze-hubbard-lead"
+        ],
+        "existing_records": [
+          {
+            "id": "w16-tue-johnston-passing-role",
+            "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/c82194dab026234f5f98a51e931afb65318443c7/docs/weekly-dfs/codex/journal/20261222T120100Z.json"
+          },
+          {
+            "id": "w16-wed-wallace-beck-role",
+            "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a44e7d21d78370b3975e33eadee3991dd655f989/docs/weekly-dfs/codex/journal/20261223T111503Z.json"
+          },
+          {
+            "id": "w16-thu-wilson-receiving-role",
+            "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/5055a33e06d679d76d79ce4f698d540e2c5da549/docs/weekly-dfs/codex/journal/20261224T120242Z.json"
+          },
+          {
+            "id": "w16-sat-tremble-receiving-role",
+            "archive_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/bab16c3662acad035b06958a39fdef28bb1a5fc2/docs/weekly-dfs/codex/journal/20261226T113941Z.json"
+          }
+        ]
+      }
+    }
+  ]
+}

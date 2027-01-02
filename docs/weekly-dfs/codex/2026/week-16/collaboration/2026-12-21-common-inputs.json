@@ -1,0 +1,40 @@
+{
+  "cycle": "2026-W16",
+  "round": 1,
+  "group": 158533,
+  "slate_date": "2026-12-27",
+  "platform": "DraftKings NFL Classic",
+  "first_kickoff": "2026-12-27T18:00:00Z",
+  "freeze_before": "2026-12-27T17:30:00Z",
+  "freeze_before_toronto": "2026-12-27T12:30:00-05:00",
+  "games": [
+    "ARI@NO 12/27/2026 01:00PM ET",
+    "CAR@PIT 12/27/2026 01:00PM ET",
+    "CLE@BAL 12/27/2026 01:00PM ET",
+    "LAC@MIA 12/27/2026 01:00PM ET",
+    "NE@NYJ 12/27/2026 01:00PM ET",
+    "SF@KC 12/27/2026 04:25PM ET",
+    "TB@ATL 12/27/2026 01:00PM ET",
+    "TEN@LV 12/27/2026 04:05PM ET"
+  ],
+  "csv_path": "docs/weekly-dfs/codex/2026/week-16/collaboration/2026-12-21-group-158533.csv",
+  "csv_source": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+  "salary_retrieved_at": "2026-12-21T11:46:05.404Z",
+  "pool_rows": 420,
+  "salary_cap": 50000,
+  "slots": [
+    "QB",
+    "RB",
+    "RB",
+    "WR",
+    "WR",
+    "WR",
+    "TE",
+    "FLEX",
+    "DST"
+  ],
+  "rules_url": "https://www.draftkings.com/help/rules/nfl/classic",
+  "nfl_schedule": "https://www.nfl.com/schedules/2026/by-week/week-16",
+  "platform_listing": "https://www.draftkings.com/lobby/getcontests?sport=NFL",
+  "coverage": "Eight Sunday afternoon games; Christmas, Saturday, Sunday night JAX–DAL and Monday excluded."
+}

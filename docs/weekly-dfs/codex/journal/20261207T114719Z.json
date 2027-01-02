@@ -1,0 +1,546 @@
+{
+  "recorded_at": "2026-12-07T11:47:19.149Z",
+  "entries": [
+    {
+      "recorded_at": "2026-12-07T11:47:19.149Z",
+      "recorded_at_toronto": "2026-12-07T06:47:19.149-05:00",
+      "research_at": "2026-12-07T11:44:35.341Z",
+      "origin": "agent_chosen",
+      "origin_note": "Standing operator protocol; Codex selected the questions. No new player direction.",
+      "id": "2026-w13-outcomes-20261207T114719Z",
+      "kind": "outcome_review",
+      "snapshot_ids": [
+        "2026-w13-2026-11-30-codex-v1",
+        "2026-w13-2026-12-01-daily",
+        "2026-w13-2026-12-02-daily",
+        "2026-w13-2026-12-03-daily",
+        "2026-w13-2026-12-04-daily",
+        "2026-w13-2026-12-05-daily",
+        "2026-w13-2026-12-06-daily",
+        "2026-w13-2026-12-06-freeze"
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w13-2026-11-30-codex-v1",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1ae34792c73c1a92c104e90e772d5bfdfe9b07fb/docs/weekly-dfs/codex/2026/week-13/daily/2026-11-30.json"
+        },
+        {
+          "snapshot_id": "2026-w13-2026-12-01-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/1d8f537976d7ce7bc1085d20bdd0def8ca2604e8/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-01.json"
+        },
+        {
+          "snapshot_id": "2026-w13-2026-12-02-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/66078441bf4833999c87fce13e058f5aa589ed04/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-02.json"
+        },
+        {
+          "snapshot_id": "2026-w13-2026-12-03-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/f053591be2a108bb9e0fab4cadfe4d9d90862e23/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-03.json"
+        },
+        {
+          "snapshot_id": "2026-w13-2026-12-04-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/7fd1969cfbb8799f2149679341504c5f69e85c0a/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-04.json"
+        },
+        {
+          "snapshot_id": "2026-w13-2026-12-05-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/fcb15e95399bda92e15a578d13d434831388a2ff/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-05.json"
+        },
+        {
+          "snapshot_id": "2026-w13-2026-12-06-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/4590b0c3bf9d50b5900aa380d416a7820bf66adc/docs/weekly-dfs/codex/2026/week-13/daily/2026-12-06.json"
+        },
+        {
+          "snapshot_id": "2026-w13-2026-12-06-freeze",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/84292f86d7ce8ac6742e74d13b077412a51898aa/docs/weekly-dfs/codex/2026/week-13/freeze/20261206T153752Z.json"
+        }
+      ],
+      "title": "Week 13: Pollard got the work; Detroit’s passing points went elsewhere",
+      "question": "Which revisions changed the score, and did the assumptions behind the freeze hold?",
+      "why_it_matters": "Separate a good read on opportunity from a high-scoring outcome.",
+      "findings": [
+        "Codex Monday 84.00; Tuesday 99.32; Wednesday through Sunday's shared freeze 102.82.",
+        "Unselected Claude v1 124.62 and conditional P-1 129.82. P-1's three changes would have netted +27.00.",
+        "Penix started but exited after the opening series. London had 11 targets. Williams had two. Pollard led with 37 carries."
+      ],
+      "interpretation": "Avoiding two unavailable players helped the daily trajectory. The freeze still gave up Bryant’s production. There is no evidence here that collaboration generally raises scores.",
+      "alternatives": [
+        "P-1 bought Gibbs and Bryant at the cost of established Meyers usage. Fields lost 12.90 to Meyers; that partially offset the other two gains."
+      ],
+      "uncertainty": "Unofficial DK-format scoring; routes for Meyers and Cameron not verified. No claims of settled platform scores.",
+      "lineup_effect": "Results only; every pregame selection and original price is retained.",
+      "change_triggers": [
+        "Verified scoring correction or comparable route counts."
+      ],
+      "carry_forward": [
+        "A backup entering after one series and a backup starting are different conditions. A verified target count cannot answer a route-count question."
+      ],
+      "sources": [
+        {
+          "id": "o0",
+          "label": "NFL WAS–TEN gamebook",
+          "url": "https://static.www.nfl.com/image/upload/v1796590919/gamecenter/ac016953-4feb-11f1-abca-2c54536568a9.pdf#page=3",
+          "retrieved_at": "2026-12-07T11:40:46.523Z",
+          "retrieved_at_toronto": "2026-12-07T06:40:46.523-05:00",
+          "publication_at": null,
+          "publication_note": null,
+          "scope": "NFL WAS–TEN gamebook"
+        },
+        {
+          "id": "o1",
+          "label": "NFL DET–ATL gamebook",
+          "url": "https://static.www.nfl.com/image/upload/v1796591880/gamecenter/ac014f46-4feb-11f1-abca-2c54536568a9.pdf#page=2",
+          "retrieved_at": "2026-12-07T11:40:46.523Z",
+          "retrieved_at_toronto": "2026-12-07T06:40:46.523-05:00",
+          "publication_at": null,
+          "publication_note": null,
+          "scope": "NFL DET–ATL gamebook"
+        },
+        {
+          "id": "o2",
+          "label": "FantasyData JAX–CHI",
+          "url": "https://fantasydata.com/nfl/boxscore/19636-jacksonville-jaguars-vs-chicago-bears-week-13-2026",
+          "retrieved_at": "2026-12-07T11:40:46.523Z",
+          "retrieved_at_toronto": "2026-12-07T06:40:46.523-05:00",
+          "publication_at": null,
+          "publication_note": null,
+          "scope": "FantasyData JAX–CHI"
+        },
+        {
+          "id": "o3",
+          "label": "Saints Week 13 inactives",
+          "url": "https://www.neworleanssaints.com/news/new-orleans-saints-inactives-green-bay-packers-2026-nfl-week-13",
+          "retrieved_at": "2026-12-07T11:40:46.523Z",
+          "retrieved_at_toronto": "2026-12-07T06:40:46.523-05:00",
+          "publication_at": null,
+          "publication_note": "Dec 6 at 10:32 AM, as displayed",
+          "scope": "Saints Week 13 inactives"
+        },
+        {
+          "id": "o4",
+          "label": "Browns Week 13 box",
+          "url": "https://www.clevelandbrowns.com/game-day/2026/reg-week13/browns-vs-bengals/box-score",
+          "retrieved_at": "2026-12-07T11:40:46.523Z",
+          "retrieved_at_toronto": "2026-12-07T06:40:46.523-05:00",
+          "publication_at": null,
+          "publication_note": null,
+          "scope": "Browns Week 13 box"
+        },
+        {
+          "id": "oo0",
+          "label": "Titans IR transaction",
+          "url": "https://www.tennesseetitans.com/news/titans-activate-g-fernando-carmona-from-injured-reserve-place-wr-returner-chimere-dike-on-ir",
+          "retrieved_at": "2026-12-07T11:40:46.523Z",
+          "retrieved_at_toronto": "2026-12-07T06:40:46.523-05:00",
+          "publication_at": null,
+          "publication_note": "Dec 5 at 02:55 PM, as displayed",
+          "scope": "Titans IR transaction"
+        },
+        {
+          "id": "oo1",
+          "label": "Falcons game breakdown",
+          "url": "https://www.atlantafalcons.com/news/game-breakdown-falcons-lions-score-takeaways",
+          "retrieved_at": "2026-12-07T11:40:46.523Z",
+          "retrieved_at_toronto": "2026-12-07T06:40:46.523-05:00",
+          "publication_at": null,
+          "publication_note": "Dec 6 at 04:11 PM, as displayed",
+          "scope": "Falcons game breakdown"
+        },
+        {
+          "id": "a1",
+          "label": "NFL PHI–ARI gamebook",
+          "url": "https://static.www.nfl.com/image/upload/v1796602503/gamecenter/ac016c40-4feb-11f1-abca-2c54536568a9.pdf#page=3",
+          "retrieved_at": "2026-12-07T11:43:59.343Z",
+          "retrieved_at_toronto": "2026-12-07T06:43:59.343-05:00",
+          "publication_at": null,
+          "publication_note": null,
+          "scope": "NFL PHI–ARI gamebook"
+        },
+        {
+          "id": "w0",
+          "label": "NFL Week 13 schedule",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+          "retrieved_at": "2026-12-07T11:39:11.761Z",
+          "retrieved_at_toronto": "2026-12-07T06:39:11.761-05:00",
+          "publication_at": null,
+          "publication_note": null,
+          "scope": "NFL Week 13 schedule"
+        },
+        {
+          "id": "w2",
+          "label": "DraftKings NFL Classic rules",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "retrieved_at": "2026-12-07T11:39:11.761Z",
+          "retrieved_at_toronto": "2026-12-07T06:39:11.761-05:00",
+          "publication_at": null,
+          "publication_note": null,
+          "scope": "DraftKings NFL Classic rules"
+        },
+        {
+          "id": "score",
+          "label": "Plain Text NFL DK Classic",
+          "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=13",
+          "retrieved_at": "2026-12-07T11:39:38.087Z",
+          "retrieved_at_toronto": "2026-12-07T06:39:38.087-05:00",
+          "publication_at": "2026-12-07T11:31:07Z",
+          "publication_note": "provider data update; site render at 06:39:26 ET",
+          "scope": "Plain Text NFL DK Classic"
+        }
+      ],
+      "outcomes": [
+        {
+          "id": "review-2026-w13-pollard-lead-20261130T114325Z",
+          "expectation_id": "2026-w13-pollard-lead-20261130T114325Z",
+          "expectation": "If both Pollard and Spears play without an in-game limitation, Pollard is expected to lead Tennessee RBs in carries.",
+          "original_journal": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/c3d98d44d68b41593a5eb3578eebdbc76c931cba/docs/weekly-dfs/codex/journal/20261130T114325Z.json",
+          "assessment": "unassessable",
+          "opportunity_assessment": "37 carries, next Titans RB one.",
+          "conditions_assessment": "The earlier two-healthy-backs condition was not established; that conditional claim is unassessable. Freeze claim only required the lead.",
+          "score_explanation": "105 rushing yards, 1/2 receiving, no TD; +3 rushing bonus = 14.70.",
+          "cutoff_judgment": "A lead-role hold was sound; the raw carry count overstates efficiency.",
+          "status": "provisional",
+          "source_urls": [
+            "https://static.www.nfl.com/image/upload/v1796590919/gamecenter/ac016953-4feb-11f1-abca-2c54536568a9.pdf#page=3"
+          ]
+        },
+        {
+          "id": "review-2026-w13-exp-dec03-goff-williams",
+          "expectation_id": "2026-w13-exp-dec03-goff-williams",
+          "expectation": "The retained Goff–Williams pairing depends on Williams continuing to participate in Detroit’s passing volume; rushing production alone cannot support the pair.",
+          "original_journal": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/8bc886fcd05747ce2939e8d87af79c6ca7251db0/docs/weekly-dfs/codex/journal/20261203T112947Z.json",
+          "assessment": "contradicted",
+          "opportunity_assessment": "Williams had two targets, one catch for 28, and a rush for minus four; little realized passing involvement.",
+          "conditions_assessment": "Detroit won 20–12. Gibbs scored on the ground; Goff threw one TD, so it was not an all-rushing explanation.",
+          "score_explanation": "Williams 3.40; Goff 15.32. The chosen receiver caught no TD.",
+          "cutoff_judgment": "Prior target volume justified considering the pair; its weak link was which receiver benefited.",
+          "status": "provisional",
+          "source_urls": [
+            "https://static.www.nfl.com/image/upload/v1796591880/gamecenter/ac014f46-4feb-11f1-abca-2c54536568a9.pdf#page=2"
+          ]
+        },
+        {
+          "id": "review-2026-w13-exp-dec04-meyers-routes",
+          "expectation_id": "2026-w13-exp-dec04-meyers-routes",
+          "expectation": "Conditional on Meyers playing his usual role, expect him to run more routes than Cameron. The hold depends more on that opportunity than on repeating eight targets.",
+          "original_journal": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/e57621b46c244aeb608eeb17cbb132a0cad9a181/docs/weekly-dfs/codex/journal/20261204T115238Z.json",
+          "assessment": "unassessable",
+          "opportunity_assessment": "15 targets to Cameron’s six; comparable route counts unverified.",
+          "conditions_assessment": "Both played; targets do not establish route order or absence of a limitation.",
+          "score_explanation": "9/83 and 17.30 versus Cameron 2/15. Secondary abbreviated recap conflicted; full box and DK-format score agree.",
+          "cutoff_judgment": "Pregame full practice and prior routes supported a conditional hold; realized route claim remains open.",
+          "status": "provisional",
+          "source_urls": [
+            "https://fantasydata.com/nfl/boxscore/19636-jacksonville-jaguars-vs-chicago-bears-week-13-2026"
+          ]
+        },
+        {
+          "id": "review-2026-w13-exp-dec05-london",
+          "expectation_id": "2026-w13-exp-dec05-london",
+          "expectation": "The hold assumes London remains a primary Atlanta target even with uncertainty at quarterback.",
+          "original_journal": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/789e04ab36b3d0835539a136bb2e6dde329541f4/docs/weekly-dfs/codex/journal/20261205T112833Z.json",
+          "assessment": "supported",
+          "opportunity_assessment": "11 targets, eight catches, 88 yards and a TD.",
+          "conditions_assessment": "Penix started, then injured his shoulder on the first series; Dalton finished. A full-game Penix environment did not hold.",
+          "score_explanation": "22.80 came despite the quarterback change.",
+          "cutoff_judgment": "Target evidence justified holding, independently of who threw the TD.",
+          "status": "provisional",
+          "source_urls": [
+            "https://www.atlantafalcons.com/news/game-breakdown-falcons-lions-score-takeaways",
+            "https://static.www.nfl.com/image/upload/v1796591880/gamecenter/ac014f46-4feb-11f1-abca-2c54536568a9.pdf#page=2"
+          ]
+        },
+        {
+          "id": "review-2026-w13-exp-dec06-gibbs-rotation",
+          "expectation_id": "2026-w13-exp-dec06-gibbs-rotation",
+          "expectation": "Gibbs should continue to lead Detroit backs in carries; Pacheco’s absence alone supplies no incremental volume relative to Week 12.",
+          "original_journal": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/9750eb3cb52bcc15f958986c2d38c05482c4031e/docs/weekly-dfs/codex/journal/20261206T115842Z.json",
+          "assessment": "supported",
+          "opportunity_assessment": "Gibbs led Detroit backs with 17 carries plus five catches.",
+          "conditions_assessment": "No basis to attribute extra volume to Pacheco; usage included Vaki.",
+          "score_explanation": "34 rushing yards and a rushing TD plus 91 receiving yards: 23.50.",
+          "cutoff_judgment": "A lead-role expectation was reasonable without a manufactured injury bump.",
+          "status": "provisional",
+          "source_urls": [
+            "https://static.www.nfl.com/image/upload/v1796591880/gamecenter/ac014f46-4feb-11f1-abca-2c54536568a9.pdf#page=2"
+          ]
+        },
+        {
+          "id": "review-2026-w13-freeze-pollard-opportunity",
+          "expectation_id": "2026-w13-freeze-pollard-opportunity",
+          "expectation": "Expect Pollard to lead Tennessee backs in opportunities; the hold does not require repeating Week 12’s near monopoly.",
+          "original_journal": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/194e07838d930d3c56b6606b6c2990459467bed0/docs/weekly-dfs/codex/journal/20261206T153719Z.json",
+          "assessment": "supported",
+          "opportunity_assessment": "37 carries, next Titans RB one.",
+          "conditions_assessment": "The earlier two-healthy-backs condition was not established; that conditional claim is unassessable. Freeze claim only required the lead.",
+          "score_explanation": "105 rushing yards, 1/2 receiving, no TD; +3 rushing bonus = 14.70.",
+          "cutoff_judgment": "A lead-role hold was sound; the raw carry count overstates efficiency.",
+          "status": "provisional",
+          "source_urls": [
+            "https://static.www.nfl.com/image/upload/v1796590919/gamecenter/ac016953-4feb-11f1-abca-2c54536568a9.pdf#page=3"
+          ]
+        },
+        {
+          "id": "review-2026-w13-freeze-london-quarterback",
+          "expectation_id": "2026-w13-freeze-london-quarterback",
+          "expectation": "If Penix starts, expect London to remain a primary Atlanta target. If Dalton starts, assess that prerequisite separately.",
+          "original_journal": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/194e07838d930d3c56b6606b6c2990459467bed0/docs/weekly-dfs/codex/journal/20261206T153719Z.json",
+          "assessment": "supported",
+          "opportunity_assessment": "11 targets, eight catches, 88 yards and a TD.",
+          "conditions_assessment": "Penix started, then injured his shoulder on the first series; Dalton finished. A full-game Penix environment did not hold.",
+          "score_explanation": "22.80 came despite the quarterback change.",
+          "cutoff_judgment": "Target evidence justified holding, independently of who threw the TD.",
+          "status": "provisional",
+          "source_urls": [
+            "https://www.atlantafalcons.com/news/game-breakdown-falcons-lions-score-takeaways",
+            "https://static.www.nfl.com/image/upload/v1796591880/gamecenter/ac014f46-4feb-11f1-abca-2c54536568a9.pdf#page=2"
+          ]
+        },
+        {
+          "id": "review-2026-w13-freeze-meyers-routes",
+          "expectation_id": "2026-w13-freeze-meyers-routes",
+          "expectation": "If Meyers is active without a role limitation, expect more routes than Cameron.",
+          "original_journal": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/194e07838d930d3c56b6606b6c2990459467bed0/docs/weekly-dfs/codex/journal/20261206T153719Z.json",
+          "assessment": "unassessable",
+          "opportunity_assessment": "15 targets to Cameron’s six; comparable route counts unverified.",
+          "conditions_assessment": "Both played; targets do not establish route order or absence of a limitation.",
+          "score_explanation": "9/83 and 17.30 versus Cameron 2/15. Secondary abbreviated recap conflicted; full box and DK-format score agree.",
+          "cutoff_judgment": "Pregame full practice and prior routes supported a conditional hold; realized route claim remains open.",
+          "status": "provisional",
+          "source_urls": [
+            "https://fantasydata.com/nfl/boxscore/19636-jacksonville-jaguars-vs-chicago-bears-week-13-2026"
+          ]
+        },
+        {
+          "id": "review-2026-w13-freeze-detroit-scoring",
+          "expectation_id": "2026-w13-freeze-detroit-scoring",
+          "expectation": "The lineup benefits if Williams retains a meaningful passing role; touchdowns concentrated on Gibbs’s rushes threaten the pairing.",
+          "original_journal": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/194e07838d930d3c56b6606b6c2990459467bed0/docs/weekly-dfs/codex/journal/20261206T153719Z.json",
+          "assessment": "contradicted",
+          "opportunity_assessment": "Williams had two targets, one catch for 28, and a rush for minus four; little realized passing involvement.",
+          "conditions_assessment": "Detroit won 20–12. Gibbs scored on the ground; Goff threw one TD, so it was not an all-rushing explanation.",
+          "score_explanation": "Williams 3.40; Goff 15.32. The chosen receiver caught no TD.",
+          "cutoff_judgment": "Prior target volume justified considering the pair; its weak link was which receiver benefited.",
+          "status": "provisional",
+          "source_urls": [
+            "https://static.www.nfl.com/image/upload/v1796591880/gamecenter/ac014f46-4feb-11f1-abca-2c54536568a9.pdf#page=2"
+          ]
+        }
+      ],
+      "review_url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/92a88db38ea9d432c13ecd67214106a657a2e1c4/docs/weekly-dfs/codex/2026/week-13/reviews/20261207T114435Z.json"
+    },
+    {
+      "recorded_at": "2026-12-07T11:47:19.149Z",
+      "recorded_at_toronto": "2026-12-07T06:47:19.149-05:00",
+      "research_at": "2026-12-07T11:44:35.341Z",
+      "origin": "agent_chosen",
+      "origin_note": "Standing operator protocol; Codex selected the questions. No new player direction.",
+      "id": "2026-w14-opening-research-20261207T114719Z",
+      "kind": "scheduled_research",
+      "snapshot_ids": [
+        "2026-w14-2026-12-07-codex-v1"
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w14-2026-12-07-codex-v1",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/92a88db38ea9d432c13ecd67214106a657a2e1c4/docs/weekly-dfs/codex/2026/week-14/daily/2026-12-07.json"
+        }
+      ],
+      "title": "Week 14: buy reception roles before paying for last week’s touchdowns",
+      "question": "Can a Purdy–Evans pairing leave room for two lead-back candidates and receivers with evidenced targets?",
+      "why_it_matters": "A concentrated stack and an inexpensive TE can each look safer than their recent usage warrants.",
+      "findings": [
+        "SF produced 308 passing yards and four passing TDs; Evans saw six targets and caught four for 54.",
+        "Pollard had 37 carries for 105; the next Titans back carried once. Tennessee plays at Detroit rather than at home versus Washington.",
+        "Downs had eight catches for 86. Same-price Bryant went 8/115/2. Waller’s 3/31/1 depended heavily on the touchdown."
+      ],
+      "interpretation": "Keep the two-player SF pairing and spend at FLEX for London’s receiving role. Favor Downs at the equal salary; Bryant’s strong game is evidence to investigate his routes, not an automatic switch.",
+      "alternatives": [
+        "Bryant for Downs changes the game exposure, not total salary. Moving money out of London could fund a TE upgrade and reduce dependence on Waller’s scoring."
+      ],
+      "uncertainty": "Waller needed a touchdown on three catches; moving down from one expensive WR could buy more TE targets. Evans drew only six targets even in Purdy’s four-TD game.",
+      "lineup_effect": "Week 14 Codex first draft; $49,900 across seven games; no same-slate baseline or prior freeze.",
+      "change_triggers": [
+        "Week 14 QB and practice reports, especially Atlanta and New Orleans; Carolina route split; evidence of a changed Tennessee backfield."
+      ],
+      "carry_forward": [
+        "Check Waller's routes before treating three catches as a weekly floor. Update volume assumptions independently of TD results."
+      ],
+      "sources": [
+        {
+          "id": "o0",
+          "label": "NFL WAS–TEN gamebook",
+          "url": "https://static.www.nfl.com/image/upload/v1796590919/gamecenter/ac016953-4feb-11f1-abca-2c54536568a9.pdf#page=3",
+          "retrieved_at": "2026-12-07T11:40:46.523Z",
+          "retrieved_at_toronto": "2026-12-07T06:40:46.523-05:00",
+          "publication_at": null,
+          "publication_note": null,
+          "scope": "NFL WAS–TEN gamebook"
+        },
+        {
+          "id": "o1",
+          "label": "NFL DET–ATL gamebook",
+          "url": "https://static.www.nfl.com/image/upload/v1796591880/gamecenter/ac014f46-4feb-11f1-abca-2c54536568a9.pdf#page=2",
+          "retrieved_at": "2026-12-07T11:40:46.523Z",
+          "retrieved_at_toronto": "2026-12-07T06:40:46.523-05:00",
+          "publication_at": null,
+          "publication_note": null,
+          "scope": "NFL DET–ATL gamebook"
+        },
+        {
+          "id": "o2",
+          "label": "FantasyData JAX–CHI",
+          "url": "https://fantasydata.com/nfl/boxscore/19636-jacksonville-jaguars-vs-chicago-bears-week-13-2026",
+          "retrieved_at": "2026-12-07T11:40:46.523Z",
+          "retrieved_at_toronto": "2026-12-07T06:40:46.523-05:00",
+          "publication_at": null,
+          "publication_note": null,
+          "scope": "FantasyData JAX–CHI"
+        },
+        {
+          "id": "o3",
+          "label": "Saints Week 13 inactives",
+          "url": "https://www.neworleanssaints.com/news/new-orleans-saints-inactives-green-bay-packers-2026-nfl-week-13",
+          "retrieved_at": "2026-12-07T11:40:46.523Z",
+          "retrieved_at_toronto": "2026-12-07T06:40:46.523-05:00",
+          "publication_at": null,
+          "publication_note": "Dec 6 at 10:32 AM, as displayed",
+          "scope": "Saints Week 13 inactives"
+        },
+        {
+          "id": "o4",
+          "label": "Browns Week 13 box",
+          "url": "https://www.clevelandbrowns.com/game-day/2026/reg-week13/browns-vs-bengals/box-score",
+          "retrieved_at": "2026-12-07T11:40:46.523Z",
+          "retrieved_at_toronto": "2026-12-07T06:40:46.523-05:00",
+          "publication_at": null,
+          "publication_note": null,
+          "scope": "Browns Week 13 box"
+        },
+        {
+          "id": "oo0",
+          "label": "Titans IR transaction",
+          "url": "https://www.tennesseetitans.com/news/titans-activate-g-fernando-carmona-from-injured-reserve-place-wr-returner-chimere-dike-on-ir",
+          "retrieved_at": "2026-12-07T11:40:46.523Z",
+          "retrieved_at_toronto": "2026-12-07T06:40:46.523-05:00",
+          "publication_at": null,
+          "publication_note": "Dec 5 at 02:55 PM, as displayed",
+          "scope": "Titans IR transaction"
+        },
+        {
+          "id": "oo1",
+          "label": "Falcons game breakdown",
+          "url": "https://www.atlantafalcons.com/news/game-breakdown-falcons-lions-score-takeaways",
+          "retrieved_at": "2026-12-07T11:40:46.523Z",
+          "retrieved_at_toronto": "2026-12-07T06:40:46.523-05:00",
+          "publication_at": null,
+          "publication_note": "Dec 6 at 04:11 PM, as displayed",
+          "scope": "Falcons game breakdown"
+        },
+        {
+          "id": "oo2",
+          "label": "StatPro SF–NYG",
+          "url": "https://www.statpro.io/reference/nfl/games/2026-12-06-sf-nyg",
+          "retrieved_at": "2026-12-07T11:40:46.523Z",
+          "retrieved_at_toronto": "2026-12-07T06:40:46.523-05:00",
+          "publication_at": null,
+          "publication_note": null,
+          "scope": "StatPro SF–NYG"
+        },
+        {
+          "id": "a1",
+          "label": "NFL PHI–ARI gamebook",
+          "url": "https://static.www.nfl.com/image/upload/v1796602503/gamecenter/ac016c40-4feb-11f1-abca-2c54536568a9.pdf#page=3",
+          "retrieved_at": "2026-12-07T11:43:59.343Z",
+          "retrieved_at_toronto": "2026-12-07T06:43:59.343-05:00",
+          "publication_at": null,
+          "publication_note": null,
+          "scope": "NFL PHI–ARI gamebook"
+        },
+        {
+          "id": "a2",
+          "label": "NFL CAR–MIN gamebook",
+          "url": "https://static.www.nfl.com/image/upload/v1796633330/gamecenter/ac017212-4feb-11f1-abca-2c54536568a9.pdf#page=3",
+          "retrieved_at": "2026-12-07T11:43:59.343Z",
+          "retrieved_at_toronto": "2026-12-07T06:43:59.343-05:00",
+          "publication_at": null,
+          "publication_note": null,
+          "scope": "NFL CAR–MIN gamebook"
+        },
+        {
+          "id": "a3",
+          "label": "NFL Josh Downs game log",
+          "url": "https://www.nfl.com/players/josh-downs/stats/logs/",
+          "retrieved_at": "2026-12-07T11:43:59.343Z",
+          "retrieved_at_toronto": "2026-12-07T06:43:59.343-05:00",
+          "publication_at": null,
+          "publication_note": null,
+          "scope": "NFL Josh Downs game log"
+        },
+        {
+          "id": "w0",
+          "label": "NFL Week 13 schedule",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+          "retrieved_at": "2026-12-07T11:39:11.761Z",
+          "retrieved_at_toronto": "2026-12-07T06:39:11.761-05:00",
+          "publication_at": null,
+          "publication_note": null,
+          "scope": "NFL Week 13 schedule"
+        },
+        {
+          "id": "w1",
+          "label": "NFL Week 14 schedule",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+          "retrieved_at": "2026-12-07T11:39:11.761Z",
+          "retrieved_at_toronto": "2026-12-07T06:39:11.761-05:00",
+          "publication_at": null,
+          "publication_note": null,
+          "scope": "NFL Week 14 schedule"
+        },
+        {
+          "id": "w2",
+          "label": "DraftKings NFL Classic rules",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "retrieved_at": "2026-12-07T11:39:11.761Z",
+          "retrieved_at_toronto": "2026-12-07T06:39:11.761-05:00",
+          "publication_at": null,
+          "publication_note": null,
+          "scope": "DraftKings NFL Classic rules"
+        },
+        {
+          "id": "score",
+          "label": "Plain Text NFL DK Classic",
+          "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=13",
+          "retrieved_at": "2026-12-07T11:39:38.087Z",
+          "retrieved_at_toronto": "2026-12-07T06:39:38.087-05:00",
+          "publication_at": "2026-12-07T11:31:07Z",
+          "publication_note": "provider data update; site render at 06:39:26 ET",
+          "scope": "Plain Text NFL DK Classic"
+        },
+        {
+          "id": "dk",
+          "label": "DraftKings 157848 CSV",
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157848",
+          "retrieved_at": "2026-12-07T11:39:38.087Z",
+          "retrieved_at_toronto": "2026-12-07T06:39:38.087-05:00",
+          "publication_at": null,
+          "publication_note": null,
+          "scope": "DraftKings 157848 CSV"
+        }
+      ],
+      "expectations": [
+        {
+          "id": "2026-w14-pollard-lead-dec07",
+          "subject": "Tony Pollard",
+          "statement": "If available and unrestricted, expect Pollard to lead Tennessee backs in carries against Detroit.",
+          "support": "37 carries versus one for the next RB against Washington.",
+          "uncertainty": "Detroit game script, health and the availability of other backs can change the split.",
+          "challenge": "Another healthy Titans back leads the carries while Pollard plays without a reported limitation.",
+          "observe": "Game status, carries by back and any reported in-game injury.",
+          "source_urls": [
+            "https://static.www.nfl.com/image/upload/v1796590919/gamecenter/ac016953-4feb-11f1-abca-2c54536568a9.pdf#page=3",
+            "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=157848"
+          ],
+          "recorded_at": "2026-12-07T11:47:19.149Z"
+        }
+      ]
+    }
+  ]
+}

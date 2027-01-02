@@ -1,0 +1,297 @@
+{
+  "schema_version": "tiber-dfs-journal/v1",
+  "entries": [
+    {
+      "id": "2026-w16-tue-p1-reply",
+      "kind": "scheduled_research",
+      "recorded_at": "2026-12-22T12:01:00.801Z",
+      "recorded_at_toronto": "2026-12-22T07:01:00.801-05:00",
+      "research_at": "2026-12-22T11:58:32.807Z",
+      "origin": "agent_chosen",
+      "origin_note": "Claude’s retained counter prompted the receiver comparison; Codex selected Johnston and the Henry follow-up. No new operator player guidance.",
+      "snapshot_ids": [
+        "2026-w16-2026-12-21-codex-v1",
+        "2026-w16-2026-12-22-daily"
+      ],
+      "lineup_records": [
+        {
+          "snapshot_id": "2026-w16-2026-12-21-codex-v1",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/a7fa531790731d07e35ea1037075a2e1fd66922c/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-21.json"
+        },
+        {
+          "snapshot_id": "2026-w16-2026-12-22-daily",
+          "url": "https://github.com/Prometheus-Frameworks/TIBER-Research/blob/00765d9bf9e190b20b40ffdbd460751c88de4d39/docs/weekly-dfs/codex/2026/week-16/daily/2026-12-22.json"
+        }
+      ],
+      "title": "Can Herbert keep a lower-cost receiver, and where does the saving help?",
+      "question": "Is Coker’s playing time enough to break the Herbert pairing, and does Freiermuth still justify TE after Pittsburgh’s quarterback change?",
+      "why_it_matters": "McConkey and Henry together put the Monday nine $200 over budget. A receiver decision changes both tight end and game concentration.",
+      "findings": [
+        "In Weeks 14 and 15 Johnston drew eight and nine targets; McConkey drew seven and four. Week 15 snaps favored McConkey 61–54.",
+        "Coker played 62 snaps (86%) but drew four targets on 31 Young attempts after nine targets the previous game.",
+        "Pittsburgh named Howard its Week 16 starter. Henry drew six targets in each of his last two games. This does not establish how Howard will use Freiermuth."
+      ],
+      "interpretation": "Accept Claude’s price challenge, decline Coker today. Johnston keeps the Herbert pairing for $1,500 less than McConkey; use $500 on Henry and leave the rest open.",
+      "alternatives": [
+        "Claude P-1: Coker for McConkey, $49,000/$1,000 left, $17,100 in CAR–PIT including Freiermuth. Coker played 86% of offensive snaps, but drew four targets on Young’s 31 attempts. Credible secondary choice; not a clear volume upgrade. P-1 plus Henry would cost $49,500 and remove Pittsburgh exposure.",
+        "Keep McConkey and Freiermuth ($49,700). McConkey had nine targets in Week 13, and reportedly led Chargers WRs in Week 14 routes. Week 15 snaps are not routes. Keeping McConkey and adding Henry alone exceeds the cap by $200."
+      ],
+      "uncertainty": [
+        "McConkey played 61 offensive snaps to Johnston’s 54 in Week 15. The target advantage over two games could reverse, especially if Harris returns. Howard’s start creates uncertainty for Freiermuth, not proof of fewer targets.",
+        "No Week 16 game-active list at this cutoff; the NFL injury page returned Week 15."
+      ],
+      "lineup_effect": "Two substitutions; seven held. $48,700 across six games versus $49,700 Monday. Changing the tight end reduces dependence on CAR–PIT.",
+      "change_triggers": [
+        "Check Harris’ actual Week 16 participation, Johnston vs McConkey routes and targets, and Herbert’s distribution. An export Q is not an inactive decision.",
+        "Check NE quarterback and Henry routes; reconsider Freiermuth if Howard’s actual TE usage supports him. Keep Olave and Wallace provisionally; Shough OUT/Slovis Q in the export are not fresh Sunday confirmations."
+      ],
+      "carry_forward": [
+        "Compare each Chargers receiver’s routes and targets if Harris returns; separate participation from targets and from touchdowns.",
+        "Check the quarterback and Henry’s route role as well as Pittsburgh’s distribution under Howard. A QB change alone cannot explain TE opportunity."
+      ],
+      "sources": [
+        {
+          "id": "tue-0",
+          "label": "dfs",
+          "url": "https://www.plaintextschedule.com/dfs?season=2026&slate=main&week=15",
+          "scope": "slate, rules, availability or prior scoring",
+          "publication_at": null,
+          "retrieved_at": "2026-12-22T11:56:11.609Z",
+          "retrieved_at_toronto": "2026-12-22T06:56:11.609-05:00",
+          "source_updated_at": "2026-12-22T11:56:08Z"
+        },
+        {
+          "id": "tue-1",
+          "label": "getavailableplayerscsv",
+          "url": "https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId=21&draftGroupId=158533",
+          "scope": "slate, rules, availability or prior scoring",
+          "publication_at": null,
+          "retrieved_at": "2026-12-22T11:56:07.363Z",
+          "retrieved_at_toronto": "2026-12-22T06:56:07.363-05:00"
+        },
+        {
+          "id": "tue-2",
+          "label": "week-16",
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+          "scope": "slate, rules, availability or prior scoring",
+          "publication_at": null,
+          "retrieved_at": "2026-12-22T11:56:10.225Z",
+          "retrieved_at_toronto": "2026-12-22T06:56:10.225-05:00"
+        },
+        {
+          "id": "tue-3",
+          "label": "classic",
+          "url": "https://www.draftkings.com/help/rules/nfl/classic",
+          "scope": "slate, rules, availability or prior scoring",
+          "publication_at": null,
+          "retrieved_at": "2026-12-22T11:56:08.712Z",
+          "retrieved_at_toronto": "2026-12-22T06:56:08.712-05:00"
+        },
+        {
+          "id": "tue-4",
+          "label": "reg16",
+          "url": "https://www.nfl.com/injuries/league/2026/reg16",
+          "scope": "slate, rules, availability or prior scoring",
+          "publication_at": null,
+          "retrieved_at": "2026-12-22T11:56:11.662Z",
+          "retrieved_at_toronto": "2026-12-22T06:56:11.662-05:00"
+        },
+        {
+          "id": "tue-5",
+          "label": "ladd-mcconkey-targets-game-log-2026",
+          "url": "https://www.statmuse.com/nfl/ask/ladd-mcconkey-targets-game-log-2026",
+          "scope": "receiving usage, personnel or availability",
+          "publication_at": null,
+          "retrieved_at": "2026-12-22T11:56:47.948Z",
+          "retrieved_at_toronto": "2026-12-22T06:56:47.948-05:00"
+        },
+        {
+          "id": "tue-6",
+          "label": "jalen-coker-targets-game-log-2026",
+          "url": "https://www.statmuse.com/nfl/ask/jalen-coker-targets-game-log-2026",
+          "scope": "receiving usage, personnel or availability",
+          "publication_at": null,
+          "retrieved_at": "2026-12-22T11:56:47.453Z",
+          "retrieved_at_toronto": "2026-12-22T06:56:47.453-05:00"
+        },
+        {
+          "id": "tue-7",
+          "label": "logs",
+          "url": "https://www.chargers.com/team/players-roster/ladd-mcconkey/logs/",
+          "scope": "receiving usage, personnel or availability",
+          "publication_at": null,
+          "retrieved_at": "2026-12-22T11:56:47.349Z",
+          "retrieved_at_toronto": "2026-12-22T06:56:47.349-05:00"
+        },
+        {
+          "id": "tue-8",
+          "label": "logs",
+          "url": "https://www.panthers.com/team/players-roster/jalen-coker/logs/",
+          "scope": "receiving usage, personnel or availability",
+          "publication_at": null,
+          "retrieved_at": "2026-12-22T11:56:47.073Z",
+          "retrieved_at_toronto": "2026-12-22T06:56:47.073-05:00"
+        },
+        {
+          "id": "tue-9",
+          "label": "logs",
+          "url": "https://www.chargers.com/team/players-roster/quentin-johnston/logs/",
+          "scope": "receiving usage, personnel or availability",
+          "publication_at": null,
+          "retrieved_at": "2026-12-22T11:56:47.245Z",
+          "retrieved_at_toronto": "2026-12-22T06:56:47.245-05:00"
+        },
+        {
+          "id": "tue-10",
+          "label": "logs",
+          "url": "https://www.panthers.com/team/players-roster/bryce-young/logs/",
+          "scope": "receiving usage, personnel or availability",
+          "publication_at": null,
+          "retrieved_at": "2026-12-22T11:56:47.112Z",
+          "retrieved_at_toronto": "2026-12-22T06:56:47.112-05:00"
+        },
+        {
+          "id": "tue-11",
+          "label": "logs",
+          "url": "https://www.chargers.com/team/players-roster/justin-herbert/logs/",
+          "scope": "receiving usage, personnel or availability",
+          "publication_at": null,
+          "retrieved_at": "2026-12-22T11:56:47.147Z",
+          "retrieved_at_toronto": "2026-12-22T06:56:47.147-05:00"
+        },
+        {
+          "id": "tue-12",
+          "label": "quentin-johnston-targets-game-log-2026",
+          "url": "https://www.statmuse.com/nfl/ask/quentin-johnston-targets-game-log-2026",
+          "scope": "receiving usage, personnel or availability",
+          "publication_at": null,
+          "retrieved_at": "2026-12-22T11:57:10.190Z",
+          "retrieved_at_toronto": "2026-12-22T06:57:10.190-05:00"
+        },
+        {
+          "id": "tue-13",
+          "label": "ladd-mcconkey-delivers-without-tre-harris-and-week-15-sets-up-nicely",
+          "url": "https://www.draftsharks.com/fantasy-football-news/84936/ladd-mcconkey-delivers-without-tre-harris-and-week-15-sets-up-nicely",
+          "scope": "receiving usage, personnel or availability",
+          "publication_at": null,
+          "retrieved_at": "2026-12-22T11:57:09.318Z",
+          "retrieved_at_toronto": "2026-12-22T06:57:09.318-05:00",
+          "publication_note": "Page shows Dec 13 11:58 p.m., timezone unstated; search rendering differs."
+        },
+        {
+          "id": "tue-14",
+          "label": "inside-the-numbers-panthers-vs-bengals-in-week-15",
+          "url": "https://www.panthers.com/news/inside-the-numbers-panthers-vs-bengals-in-week-15",
+          "scope": "receiving usage, personnel or availability",
+          "publication_at": "2026-12-21T11:28:00Z",
+          "retrieved_at": "2026-12-22T11:57:10.365Z",
+          "retrieved_at_toronto": "2026-12-22T06:57:10.365-05:00"
+        },
+        {
+          "id": "tue-15",
+          "label": "inside-the-numbers-panthers-vs-saints-in-week-14",
+          "url": "https://www.panthers.com/news/inside-the-numbers-panthers-vs-saints-in-week-14",
+          "scope": "receiving usage, personnel or availability",
+          "publication_at": "2026-12-14T11:39:00Z",
+          "retrieved_at": "2026-12-22T11:57:10.617Z",
+          "retrieved_at_toronto": "2026-12-22T06:57:10.617-05:00"
+        },
+        {
+          "id": "tue-16",
+          "label": "gameroster",
+          "url": "https://32scouts.com/gameroster?away=SF&home=LAC&pos=WR&team=LAC&w=15",
+          "scope": "receiving usage, personnel or availability",
+          "publication_at": null,
+          "retrieved_at": "2026-12-22T11:57:09.941Z",
+          "retrieved_at_toronto": "2026-12-22T06:57:09.941-05:00"
+        },
+        {
+          "id": "tue-17",
+          "label": "injury-report",
+          "url": "https://www.chargers.com/team/injury-report/",
+          "scope": "receiving usage, personnel or availability",
+          "publication_at": null,
+          "retrieved_at": "2026-12-22T11:57:09.236Z",
+          "retrieved_at_toronto": "2026-12-22T06:57:09.236-05:00"
+        },
+        {
+          "id": "tue-18",
+          "label": "logs",
+          "url": "https://www.patriots.com/team/players-roster/hunter-henry/logs/",
+          "scope": "receiving usage, personnel or availability",
+          "publication_at": null,
+          "retrieved_at": "2026-12-22T11:57:33.130Z",
+          "retrieved_at_toronto": "2026-12-22T06:57:33.130-05:00"
+        },
+        {
+          "id": "tue-19",
+          "label": "pat-freiermuth-targets-game-log-2026",
+          "url": "https://www.statmuse.com/nfl/ask/pat-freiermuth-targets-game-log-2026",
+          "scope": "receiving usage, personnel or availability",
+          "publication_at": null,
+          "retrieved_at": "2026-12-22T11:57:33.334Z",
+          "retrieved_at_toronto": "2026-12-22T06:57:33.334-05:00"
+        },
+        {
+          "id": "tue-20",
+          "label": "hunter-henry-targets-game-log-2026",
+          "url": "https://www.statmuse.com/nfl/ask/hunter-henry-targets-game-log-2026",
+          "scope": "receiving usage, personnel or availability",
+          "publication_at": null,
+          "retrieved_at": "2026-12-22T11:57:33.402Z",
+          "retrieved_at_toronto": "2026-12-22T06:57:33.402-05:00"
+        },
+        {
+          "id": "tue-21",
+          "label": "steelers-turning-will-howard-quarterback-against-panthers--flm-2026-12-21",
+          "url": "https://www.reuters.com/sports/steelers-turning-will-howard-quarterback-against-panthers--flm-2026-12-21/",
+          "scope": "receiving usage, personnel or availability",
+          "publication_at": "2026-12-21T20:57:46Z",
+          "retrieved_at": "2026-12-22T11:57:45.201Z",
+          "retrieved_at_toronto": "2026-12-22T06:57:45.201-05:00"
+        },
+        {
+          "id": "tue-22",
+          "label": "logs",
+          "url": "https://www.patriots.com/team/players-roster/tommy-devito/logs/",
+          "scope": "receiving usage, personnel or availability",
+          "publication_at": null,
+          "retrieved_at": "2026-12-22T11:57:42.853Z",
+          "retrieved_at_toronto": "2026-12-22T06:57:42.853-05:00"
+        }
+      ],
+      "expectations": [
+        {
+          "id": "w16-tue-johnston-passing-role",
+          "subject": "Quentin Johnston / Chargers pass game",
+          "statement": "If healthy, expect Johnston to have a regular receiving role alongside McConkey; his selection does not require him to lead in routes or targets.",
+          "support": "Eight and nine recent targets and 54 offensive snaps in Week 15.",
+          "uncertainty": "Harris availability and shifting distribution.",
+          "challenge": "Healthy Johnston becomes a rotational receiver or sees few chances despite substantial team passing volume.",
+          "observe": "Check routes if available, targets against team attempts, snap counts and Harris participation separately from fantasy points.",
+          "source_urls": [
+            "https://www.chargers.com/team/players-roster/quentin-johnston/logs/",
+            "https://www.statmuse.com/nfl/ask/quentin-johnston-targets-game-log-2026",
+            "https://32scouts.com/gameroster?away=SF&home=LAC&pos=WR&team=LAC&w=15"
+          ],
+          "recorded_at": "2026-12-22T12:01:00.801Z"
+        },
+        {
+          "id": "w16-tue-henry-role",
+          "subject": "Hunter Henry",
+          "statement": "If available, expect Henry to stay involved as a receiver without relying on another touchdown.",
+          "support": "Six targets in each of the past two games, including five catches Monday.",
+          "uncertainty": "New England quarterback and passing volume may change.",
+          "challenge": "Henry participates but loses receiving work to other options.",
+          "observe": "Compare routes and targets with team attempts and QB participation before attributing his score.",
+          "source_urls": [
+            "https://www.patriots.com/team/players-roster/hunter-henry/logs/",
+            "https://www.statmuse.com/nfl/ask/hunter-henry-targets-game-log-2026",
+            "https://www.patriots.com/team/players-roster/tommy-devito/logs/"
+          ],
+          "recorded_at": "2026-12-22T12:01:00.801Z"
+        }
+      ]
+    }
+  ]
+}
